@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "truth": null,
+  "receipts": {
+    "public": "1a77698337398247f559e03b2c88eb732bc6ca864682db16ae5967aca3eef536"
+  },
+  "workers": {
+    "trial": "bd1f55dcad91c1119a1ba51107183c5f7a469c97fa156b04d07ff89fc997eeb6"
+  },
+  "shots": {
+    "pilot": "2a1084f92ae009f7a5dd721bb386f993fd13e29404d6381bc0a3efce6bc3b0e4"
+  },
+  "files": {
+    "scores.csv": "19f73f1d7c4ddcb8627463ae52a0e17b20c50da072b20d6980cf39a632522bae",
+    "pairs.csv": "169c669fe200299c2bce969c81d2fe18b31a219976bf2b24002140279ba783a1",
+    "edges.csv": "d5465aebbb8c312c1aa33444d551e7ae9e52b9591a568a0d5c83ad9b5c2b8aa8"
+  }
+}

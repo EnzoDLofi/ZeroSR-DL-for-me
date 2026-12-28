@@ -1,0 +1,714 @@
+{
+  "attributed": false,
+  "complete": true,
+  "driver": {
+    "host_meter.py": "1fe6a039898da00f159b50e3fdcfafd5cfb80e3c800b1958874f48129e1736f7",
+    "repeat.py": "da841c37a5450f73aef5f4fd3633995999b727443d94d34e48d146458be97a8c"
+  },
+  "intervals": [
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673399685,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 4,
+        "graphics_clients": true,
+        "graphics_mhz": 1545,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            203815002768,
+            262143328850
+          ]
+        },
+        "sample_ns": 5952721,
+        "time_ns": 197602275498558
+      },
+      "arm": "zero-accum",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673373008,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 9,
+        "graphics_clients": true,
+        "graphics_mhz": 1545,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            203782238447,
+            262143328850
+          ]
+        },
+        "sample_ns": 2509819,
+        "time_ns": 197601821799374
+      },
+      "cpu_package_joules": 32.764321,
+      "cpu_package_watts": 72.21595752307988,
+      "dispatch_us": [
+        553.0,
+        556.0,
+        550.0,
+        538.0,
+        548.0,
+        553.0,
+        549.0,
+        671.0,
+        827.0,
+        839.0,
+        839.0,
+        854.0,
+        841.0,
+        844.0,
+        838.0,
+        846.0,
+        757.0,
+        747.0,
+        730.0,
+        730.0,
+        731.0,
+        735.0,
+        739.0,
+        726.0
+      ],
+      "frames": 24,
+      "gpu_joules": 26.677,
+      "gpu_watts": 58.7988714566434,
+      "observed_sha256": "b21975af7f2b7d7258a37f2185f6d85f2c7ed3a7cd81fe5ef844222ddc2f237a",
+      "repeat": 1,
+      "replay_and_validation_ns": 448728149,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 0.453699184
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673485290,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 12,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            203951285622,
+            262143328850
+          ]
+        },
+        "sample_ns": 2190138,
+        "time_ns": 197604164637132
+      },
+      "arm": "dlss-rgss",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673428941,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 26,
+        "graphics_clients": true,
+        "graphics_mhz": 1800,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            203850870657,
+            262143328850
+          ]
+        },
+        "sample_ns": 6480643,
+        "time_ns": 197602773737052
+      },
+      "cpu_package_joules": 100.414965,
+      "cpu_package_watts": 72.19423339166103,
+      "dispatch_us": [
+        669.824,
+        642.848,
+        640.384,
+        640.224,
+        637.824,
+        631.904,
+        639.936,
+        640.416,
+        641.408,
+        640.8,
+        636.992,
+        638.08,
+        637.376,
+        642.784,
+        639.776,
+        636.512,
+        651.84,
+        637.536,
+        638.848,
+        641.472,
+        638.048,
+        644.064,
+        640.032,
+        638.272
+      ],
+      "frames": 24,
+      "gpu_joules": 56.349,
+      "gpu_watts": 40.51261539937506,
+      "observed_sha256": "d23316a99a3f789530cff1f4c27119aaead926db72396370672f2a460aea133d",
+      "repeat": 1,
+      "replay_and_validation_ns": 1385824741,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 1.39090008
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673557262,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 30,
+        "graphics_clients": true,
+        "graphics_mhz": 1545,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204053303488,
+            262143328850
+          ]
+        },
+        "sample_ns": 2369108,
+        "time_ns": 197605534877828
+      },
+      "arm": "fsr4-rgss",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673519295,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 1,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            203992198237,
+            262143328850
+          ]
+        },
+        "sample_ns": 7689323,
+        "time_ns": 197604697208215
+      },
+      "cpu_package_joules": 61.105251,
+      "cpu_package_watts": 72.94672034378786,
+      "dispatch_us": [
+        1234.176,
+        1105.632,
+        1109.44,
+        1108.32,
+        1112.8,
+        1101.856,
+        1104.288,
+        1114.016,
+        1102.816,
+        1103.712,
+        1106.144,
+        1318.464,
+        1322.08,
+        1315.168,
+        1314.24,
+        1315.84,
+        1319.392,
+        1307.296,
+        1304.992,
+        2157.44,
+        1305.76,
+        1303.712,
+        1307.168,
+        1307.008
+      ],
+      "frames": 24,
+      "gpu_joules": 37.967,
+      "gpu_watts": 45.32455207969923,
+      "observed_sha256": "24d13e1c42c7df8034b3841c4ba66dabc7c5a306ea3dda9b6c8d26fd89004655",
+      "repeat": 1,
+      "replay_and_validation_ns": 832019272,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 0.837669613
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673647210,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 5,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204204504151,
+            262143328850
+          ]
+        },
+        "sample_ns": 1969022,
+        "time_ns": 197607633468869
+      },
+      "arm": "dlss-rgss",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673577263,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 3,
+        "graphics_clients": true,
+        "graphics_mhz": 1545,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204091647384,
+            262143328850
+          ]
+        },
+        "sample_ns": 2675614,
+        "time_ns": 197606037256036
+      },
+      "cpu_package_joules": 112.856767,
+      "cpu_package_watts": 70.70283151895947,
+      "dispatch_us": [
+        671.36,
+        637.92,
+        643.392,
+        654.464,
+        638.848,
+        640.992,
+        637.76,
+        639.104,
+        636.448,
+        641.696,
+        639.808,
+        638.592,
+        639.264,
+        639.168,
+        638.272,
+        639.232,
+        639.424,
+        643.296,
+        638.944,
+        638.464,
+        638.368,
+        640.48,
+        637.728,
+        637.408
+      ],
+      "frames": 24,
+      "gpu_joules": 69.947,
+      "gpu_watts": 43.82059745036519,
+      "observed_sha256": "d23316a99a3f789530cff1f4c27119aaead926db72396370672f2a460aea133d",
+      "repeat": 2,
+      "replay_and_validation_ns": 1593349295,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 1.596212833
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673711896,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 18,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204301564450,
+            262143328850
+          ]
+        },
+        "sample_ns": 2144059,
+        "time_ns": 197608943234267
+      },
+      "arm": "fsr4-rgss",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673669201,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 0,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204242442653,
+            262143328850
+          ]
+        },
+        "sample_ns": 3676350,
+        "time_ns": 197608131666270
+      },
+      "cpu_package_joules": 59.121797,
+      "cpu_package_watts": 72.84885212150621,
+      "dispatch_us": [
+        1185.92,
+        1074.848,
+        1076.96,
+        1078.56,
+        1077.024,
+        1078.976,
+        1088.096,
+        1081.728,
+        1969.952,
+        1077.696,
+        1079.776,
+        1090.208,
+        1090.56,
+        1076.32,
+        1079.872,
+        1076.352,
+        1077.184,
+        1080.0,
+        1421.952,
+        1119.072,
+        1116.96,
+        1106.176,
+        1548.512,
+        1114.592
+      ],
+      "frames": 24,
+      "gpu_joules": 42.695,
+      "gpu_watts": 52.60803796825912,
+      "observed_sha256": "24d13e1c42c7df8034b3841c4ba66dabc7c5a306ea3dda9b6c8d26fd89004655",
+      "repeat": 2,
+      "replay_and_validation_ns": 807977162,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 0.811567997
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673783723,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 40,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204371494690,
+            262143328850
+          ]
+        },
+        "sample_ns": 2165255,
+        "time_ns": 197609920516919
+      },
+      "arm": "zero-accum",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673743593,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 0,
+        "graphics_clients": true,
+        "graphics_mhz": 1950,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204339101158,
+            262143328850
+          ]
+        },
+        "sample_ns": 2152282,
+        "time_ns": 197609444646853
+      },
+      "cpu_package_joules": 32.393532,
+      "cpu_package_watts": 68.07222036949894,
+      "dispatch_us": [
+        449.0,
+        444.0,
+        449.0,
+        442.0,
+        451.0,
+        442.0,
+        445.0,
+        537.0,
+        678.0,
+        689.0,
+        690.0,
+        694.0,
+        693.0,
+        690.0,
+        717.0,
+        709.0,
+        691.0,
+        686.0,
+        684.0,
+        680.0,
+        684.0,
+        692.0,
+        688.0,
+        690.0
+      ],
+      "frames": 24,
+      "gpu_joules": 40.13,
+      "gpu_watts": 84.32974222841744,
+      "observed_sha256": "b21975af7f2b7d7258a37f2185f6d85f2c7ed3a7cd81fe5ef844222ddc2f237a",
+      "repeat": 2,
+      "replay_and_validation_ns": 473010649,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 0.475870066
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673859528,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 7,
+        "graphics_clients": true,
+        "graphics_mhz": 1545,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204462777599,
+            262143328850
+          ]
+        },
+        "sample_ns": 2369034,
+        "time_ns": 197611184239704
+      },
+      "arm": "fsr4-rgss",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673816756,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 12,
+        "graphics_clients": true,
+        "graphics_mhz": 1725,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204409050564,
+            262143328850
+          ]
+        },
+        "sample_ns": 2106957,
+        "time_ns": 197610445164334
+      },
+      "cpu_package_joules": 53.727035,
+      "cpu_package_watts": 72.69493367097323,
+      "dispatch_us": [
+        1379.392,
+        1268.672,
+        1271.616,
+        1267.552,
+        1267.232,
+        1270.848,
+        1273.696,
+        1270.144,
+        1273.76,
+        1275.872,
+        1273.28,
+        1276.576,
+        1271.296,
+        1275.872,
+        2260.768,
+        1309.888,
+        1310.752,
+        1312.672,
+        1310.592,
+        1316.992,
+        1322.752,
+        1314.272,
+        1312.384,
+        1313.472
+      ],
+      "frames": 24,
+      "gpu_joules": 42.772,
+      "gpu_watts": 57.87231145316072,
+      "observed_sha256": "24d13e1c42c7df8034b3841c4ba66dabc7c5a306ea3dda9b6c8d26fd89004655",
+      "repeat": 3,
+      "replay_and_validation_ns": 736312790,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 0.73907537
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673906016,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 17,
+        "graphics_clients": true,
+        "graphics_mhz": 1635,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204534094738,
+            262143328850
+          ]
+        },
+        "sample_ns": 2383581,
+        "time_ns": 197612153900988
+      },
+      "arm": "zero-accum",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673886629,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 0,
+        "graphics_clients": true,
+        "graphics_mhz": 1545,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204500610449,
+            262143328850
+          ]
+        },
+        "sample_ns": 2913511,
+        "time_ns": 197611680222754
+      },
+      "cpu_package_joules": 33.484289,
+      "cpu_package_watts": 70.68994645846446,
+      "dispatch_us": [
+        554.0,
+        550.0,
+        551.0,
+        517.0,
+        536.0,
+        510.0,
+        512.0,
+        622.0,
+        783.0,
+        797.0,
+        796.0,
+        803.0,
+        803.0,
+        799.0,
+        798.0,
+        798.0,
+        798.0,
+        806.0,
+        800.0,
+        793.0,
+        792.0,
+        796.0,
+        791.0,
+        810.0
+      ],
+      "frames": 24,
+      "gpu_joules": 19.387,
+      "gpu_watts": 40.92862751215206,
+      "observed_sha256": "b21975af7f2b7d7258a37f2185f6d85f2c7ed3a7cd81fe5ef844222ddc2f237a",
+      "repeat": 3,
+      "replay_and_validation_ns": 470399260,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 0.473678234
+    },
+    {
+      "after": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673998203,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 4,
+        "graphics_clients": true,
+        "graphics_mhz": 1920,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204679769902,
+            262143328850
+          ]
+        },
+        "sample_ns": 2038612,
+        "time_ns": 197614157046637
+      },
+      "arm": "dlss-rgss",
+      "before": {
+        "compute_clients": true,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_mj": 9673928223,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": 17,
+        "graphics_clients": true,
+        "graphics_mhz": 1635,
+        "nvml_devices": 1,
+        "packages": {
+          "package-0": [
+            204571167641,
+            262143328850
+          ]
+        },
+        "sample_ns": 2376492,
+        "time_ns": 197612650912410
+      },
+      "cpu_package_joules": 108.602261,
+      "cpu_package_watts": 72.1066283821993,
+      "dispatch_us": [
+        2885.184,
+        653.92,
+        652.736,
+        654.784,
+        648.608,
+        652.384,
+        648.32,
+        654.944,
+        658.624,
+        655.84,
+        639.136,
+        638.048,
+        636.96,
+        646.24,
+        637.248,
+        644.672,
+        635.968,
+        641.76,
+        637.056,
+        639.52,
+        637.568,
+        639.904,
+        641.664,
+        638.144
+      ],
+      "frames": 24,
+      "gpu_joules": 69.98,
+      "gpu_watts": 46.46332228926897,
+      "observed_sha256": "d23316a99a3f789530cff1f4c27119aaead926db72396370672f2a460aea133d",
+      "repeat": 3,
+      "replay_and_validation_ns": 1503229592,
+      "same_image": true,
+      "scope": "whole-device counters during replay and validation",
+      "seconds": 1.506134227
+    }
+  ],
+  "report_sha256": "a13bd596c1d92461e432258fbac71dec4b1bcfa56dd0b43f7a8c9faf4ccb69bf",
+  "schema": 1
+}

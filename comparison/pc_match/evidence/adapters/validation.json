@@ -1,0 +1,486 @@
+{
+  "schema": 1,
+  "clean": false,
+  "libraries": {
+    "dlss": "30982c937afed85c96b8d313323de9a650a2eec6de1bb0f714b21750f4ce98f6",
+    "fsr4": "9b9a775933388009a81464cd1de43a853d5964e04337ba3c2e98d4f69bf27c4a"
+  },
+  "rows": [
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        1280,
+        720,
+        1920,
+        1080
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "d0df8e0d35d8940f8a6f6c1f46b5a9e587e597757a9d35f075a3494d51dfc04b",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 4,
+      "clear_after_unlabelled_barrier": 4,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        1280,
+        720,
+        1920,
+        1080
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "3255ffdbe12774188844de68035d92a32925a09932a491e3f66ef3b2c9d54781",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        1280,
+        720,
+        1920,
+        1080
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "39f96433fa29683f41b8ad6d966d033b9aa1ba0d17716a8b6a46b82c9cd5650f",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        1280,
+        720,
+        1920,
+        1080
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "77f20a726e46bc924149a80dd0ac5d9550ab2c8f978f4edc0a8cad99952f4b00",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 2,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 2,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        960,
+        540,
+        1920,
+        1080
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "ca9b5eaa1ad733d69e8dde49ccbf3ca3be7e2b51ecbcb78b6881b21f399f1382",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 2,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 2,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        960,
+        540,
+        1920,
+        1080
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "d4051027d437db4f74dc8c5f6a8f78828963d80e92df737c58a1037a55257275",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        960,
+        540,
+        1920,
+        1080
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "afb711e234dd1904a32e3990a263a7cb42cae4fbe6b488f4c6ae820ce245b5aa",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        960,
+        540,
+        1920,
+        1080
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "876bdfbc229e01006ad2cff35fefd95c4391be99c95ed891c14f55fd5f8aa9cb",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        1600,
+        900,
+        1920,
+        1080
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "457cc6f27540c9ca595af1efff21ef01f7e7122355549341fbfdb273f556ccfc",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 4,
+      "clear_after_unlabelled_barrier": 4,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        1600,
+        900,
+        1920,
+        1080
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "e29ae77e65d9bd0b1e39fb05bc516724cc480fd973d11d8f881b46738529cc9d",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        1600,
+        900,
+        1920,
+        1080
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "b55e36104a5b5f96f8aebc2495131e05d45697215e9a7ec0a7987313cf10e771",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        1600,
+        900,
+        1920,
+        1080
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "a3db5821b15ae80798a09e025d7395d708b944d008a497760af7c1db746ef74c",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        1201,
+        675,
+        1920,
+        1080
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "cb3e84c4325534a16b79b199ec21653fa3e52bfbd5e1c653627a435ca4a63728",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 4,
+      "clear_after_unlabelled_barrier": 4,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        1201,
+        675,
+        1920,
+        1080
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "dac0f89f3fcb51023018b21fa88b9ef8f0c47719d006a193667a09b8d097291b",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        1201,
+        675,
+        1920,
+        1080
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "985db6ebf262710c267568a0e9ea56f2cd9cdc721a54df561fd7ab891b4dc914",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        1201,
+        675,
+        1920,
+        1080
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "ce278ffde76c2860743c87a7c473b9a3dbf7ccaa0417742da07595a51f3e930c",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        1920,
+        1080,
+        1920,
+        1080
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "ca04d5441f6c3c8fd6eb1f63b0a4a693c58672c2696983efb313361ea742529d",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 4,
+      "clear_after_unlabelled_barrier": 4,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        1920,
+        1080,
+        1920,
+        1080
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "1344dfebaafa23498f6fccc08199d76bac1aadc06dc3da3832e63f216d5d23c6",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        1920,
+        1080,
+        1920,
+        1080
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "07e85d85972eef9d7e3f8f2259adc858e0548fcebc9381fbb52e80ad895e7637",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        1920,
+        1080,
+        1920,
+        1080
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "0df1104e802bc84850d3267ffc5a311c287e8b51ac7922950ca2b447ebf9fa16",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 2,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 2,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        640,
+        360,
+        1280,
+        720
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "a168c8e5a6ac0a83a3fcd958f1b98bf29587aa00223d79fa31f8f6627ab74001",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 2,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 2,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        640,
+        360,
+        1280,
+        720
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "1af4a33447541baf6ee312985babb817174afe9c3d675be41b397d18755d8038",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        640,
+        360,
+        1280,
+        720
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "82b51275b2ceea0c4efc0087547062eafd60aa9d4f6884550e992f1eadbe463f",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        640,
+        360,
+        1280,
+        720
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "4209b3753432171c451e2dc56044e745ba575f9072fa672bbb297b49b8caa574",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "current",
+      "size": [
+        768,
+        432,
+        1152,
+        648
+      ],
+      "binary": "7e6ba2aa9c21982f5c6d37cabe6ec89efb1ff0b560333a975bee47326ec8dc10",
+      "stdout": "bb67ab075cb82de2a0471b970f53335123a180ccf5da05412c130ae53b64f331",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": false,
+      "alerts": 4,
+      "clear_after_unlabelled_barrier": 4,
+      "clear_after_ngx_barrier": 0,
+      "provider": "dlss",
+      "build": "before",
+      "size": [
+        768,
+        432,
+        1152,
+        648
+      ],
+      "binary": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+      "stdout": "833b21dadc25882b5327d2e778c4391aae4ae2fa48d520772795dedef8fe41e0",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "current",
+      "size": [
+        768,
+        432,
+        1152,
+        648
+      ],
+      "binary": "c0030df3a186098d9fa29f097d319c634cc04781e342ab1693e674c0cd98c44c",
+      "stdout": "993ece6766494f609105140f35a941c240c5fc033f28c7ec6fea9b7ee1dcb233",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    },
+    {
+      "clean": true,
+      "alerts": 0,
+      "clear_after_unlabelled_barrier": 0,
+      "clear_after_ngx_barrier": 0,
+      "provider": "fsr4",
+      "build": "before",
+      "size": [
+        768,
+        432,
+        1152,
+        648
+      ],
+      "binary": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+      "stdout": "aafbb8bf7ebc75a996661d55211ce48ec634cc2e6f33bdb6e536d4116276cd9a",
+      "stderr": "7db15fa2cd73b755a77b1f5b9e07bcb1d43da8495e0757f2a265c0a5d62cc76c"
+    }
+  ]
+}

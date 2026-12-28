@@ -1,0 +1,446 @@
+{
+  "active_runtime": true,
+  "actual_ranges": {
+    "actors": [
+      83,
+      115
+    ],
+    "clipped_input_channels": [
+      0,
+      0
+    ],
+    "clipped_output_channels": [
+      0,
+      0
+    ],
+    "far": [
+      25004.3008,
+      25004.3008
+    ],
+    "fov": [
+      0.857652187,
+      0.857652187
+    ],
+    "near": [
+      0.999999881,
+      0.999999881
+    ],
+    "nonzero_motion_ppm": [
+      1000000,
+      1000000
+    ],
+    "picture": [
+      7489,
+      7512
+    ],
+    "serial": [
+      66,
+      89
+    ]
+  },
+  "compute_omissions": {
+    "after_first_wait_marker": 0,
+    "logged": 31
+  },
+  "controller": {
+    "locked_frames": 17,
+    "phase_vote": {
+      "frames": 16,
+      "mean_runner_up_pct": 2.812500000000055,
+      "mean_winner_pct": 56.25,
+      "nonzero_vote": 0,
+      "rotated": 0
+    },
+    "voted": 17
+  },
+  "frames": 24,
+  "fsr_dispatches_traced": 3,
+  "graceful": true,
+  "input": {
+    "active.rgba": "f589a5c7b50f3686c16d101fddc895fba7886b8ad3f779da276a8d71d1981611",
+    "current.txt": "7a309de0caea0d4c4f410618d51426324e9533a5e5bb42244c2cffdb52f2370b",
+    "depth.r32f": "8a3986f7a7c02cb2a4cf484d56edb64cb72b0d5d46fbeaa8a3ea59dfa1cb77fd",
+    "in.rgba": "4eb2a4120e029b89fff003ef02c231f205ca9dbd4b248be8b750005abb1e6b81",
+    "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+    "motion.rg16f": "04bf77b0ead9e21ea8dab3d74b734052dfea5a624c2611ff9a053cc371c93dd2",
+    "source.txt": "ac00537d17b29f6c27a163c59fe2134489a254a1a209dd7c86c4ac3cbab8301d"
+  },
+  "jobs": 2,
+  "live_history": true,
+  "loopback_only": true,
+  "luma": {
+    "active": {
+      "1": {
+        "all": {
+          "gradient": 2.6204304023577203,
+          "live": 0.0,
+          "over16_ppm": 3228.6541600570013,
+          "p95": 4,
+          "pixels": 16138613,
+          "temporal": 1.0809096783646481
+        },
+        "moving": {
+          "gradient": 2.6203688503907703,
+          "live": 0.0,
+          "over16_ppm": 3228.4655209090265,
+          "p95": 4,
+          "pixels": 16138317,
+          "temporal": 1.080891309754028
+        },
+        "still": {
+          "gradient": 6.092300834655762,
+          "live": 0.0,
+          "over16_ppm": 0.0,
+          "p95": 3,
+          "pixels": 50,
+          "temporal": 1.2888594055175782
+        }
+      },
+      "8": {
+        "all": {
+          "gradient": 2.672996529388847,
+          "live": 0.0,
+          "over16_ppm": 2838.7055830550453,
+          "p95": 4,
+          "pixels": 11219198,
+          "temporal": 1.068090975752533
+        },
+        "moving": {
+          "gradient": 2.6729093741947816,
+          "live": 0.0,
+          "over16_ppm": 2838.423938456722,
+          "p95": 4,
+          "pixels": 11218902,
+          "temporal": 1.068064214417332
+        },
+        "still": {
+          "gradient": 6.092300834655762,
+          "live": 0.0,
+          "over16_ppm": 0.0,
+          "p95": 3,
+          "pixels": 50,
+          "temporal": 1.2888594055175782
+        }
+      }
+    },
+    "center": {
+      "1": {
+        "all": {
+          "gradient": 2.889935287412946,
+          "live": 3.7109090081533638,
+          "over16_ppm": 33512.04964144069,
+          "p95": 13,
+          "pixels": 16138613,
+          "temporal": 2.987427944548989
+        },
+        "moving": {
+          "gradient": 2.889859035734942,
+          "live": 3.710904331137575,
+          "over16_ppm": 33512.10662177475,
+          "p95": 13,
+          "pixels": 16138317,
+          "temporal": 2.987414966923249
+        },
+        "still": {
+          "gradient": 6.742860679626465,
+          "live": 3.418941116333008,
+          "over16_ppm": 0.0,
+          "p95": 6,
+          "pixels": 50,
+          "temporal": 2.027169494628906
+        }
+      },
+      "8": {
+        "all": {
+          "gradient": 2.936197669743409,
+          "live": 3.813035208937315,
+          "over16_ppm": 32634.418253425956,
+          "p95": 13,
+          "pixels": 11219198,
+          "temporal": 2.961310224037671
+        },
+        "moving": {
+          "gradient": 2.936089202793057,
+          "live": 3.813031175582894,
+          "over16_ppm": 32634.477063798222,
+          "p95": 13,
+          "pixels": 11218902,
+          "temporal": 2.9612908667170204
+        },
+        "still": {
+          "gradient": 6.742860679626465,
+          "live": 3.418941116333008,
+          "over16_ppm": 0.0,
+          "p95": 6,
+          "pixels": 50,
+          "temporal": 2.027169494628906
+        }
+      }
+    },
+    "dlss": {
+      "1": {
+        "all": {
+          "gradient": 2.5321945786115365,
+          "live": 1.7778367815214862,
+          "over16_ppm": 3534.6903727104677,
+          "p95": 4,
+          "pixels": 16138613,
+          "temporal": 1.0934770707634045
+        },
+        "moving": {
+          "gradient": 2.5321304811326444,
+          "live": 1.7778597688995839,
+          "over16_ppm": 3534.4453823778526,
+          "p95": 4,
+          "pixels": 16138317,
+          "temporal": 1.0934568697661817
+        },
+        "still": {
+          "gradient": 6.007350082397461,
+          "live": 0.6129407501220703,
+          "over16_ppm": 0.0,
+          "p95": 3,
+          "pixels": 50,
+          "temporal": 1.3449530792236328
+        }
+      },
+      "8": {
+        "all": {
+          "gradient": 2.5437701867063796,
+          "live": 1.5561081840997577,
+          "over16_ppm": 2918.3012903417875,
+          "p95": 4,
+          "pixels": 11219198,
+          "temporal": 1.0229680700263561
+        },
+        "moving": {
+          "gradient": 2.5436782883144278,
+          "live": 1.556135401195504,
+          "over16_ppm": 2917.9326105175,
+          "p95": 4,
+          "pixels": 11218902,
+          "temporal": 1.0229371507116927
+        },
+        "still": {
+          "gradient": 6.007350082397461,
+          "live": 0.6129407501220703,
+          "over16_ppm": 0.0,
+          "p95": 3,
+          "pixels": 50,
+          "temporal": 1.3449530792236328
+        }
+      }
+    },
+    "fsr4": {
+      "1": {
+        "all": {
+          "gradient": 2.398008914581809,
+          "live": 2.729435883827907,
+          "over16_ppm": 3641.8866974503944,
+          "p95": 4,
+          "pixels": 16138613,
+          "temporal": 1.105202393207607
+        },
+        "moving": {
+          "gradient": 2.3979279612571047,
+          "live": 2.729434975910004,
+          "over16_ppm": 3641.6436732529173,
+          "p95": 4,
+          "pixels": 16138317,
+          "temporal": 1.1051781692013596
+        },
+        "still": {
+          "gradient": 6.667340736389159,
+          "live": 2.6951013183593755,
+          "over16_ppm": 0.0,
+          "p95": 6,
+          "pixels": 50,
+          "temporal": 1.4995637512207032
+        }
+      },
+      "8": {
+        "all": {
+          "gradient": 2.505788239190776,
+          "live": 2.7732392078719594,
+          "over16_ppm": 3341.4153132870997,
+          "p95": 4,
+          "pixels": 11219198,
+          "temporal": 1.0740016483194785
+        },
+        "moving": {
+          "gradient": 2.5056746320181498,
+          "live": 2.77323905754682,
+          "over16_ppm": 3341.0577969216597,
+          "p95": 4,
+          "pixels": 11218902,
+          "temporal": 1.0739659790434375
+        },
+        "still": {
+          "gradient": 6.667340736389159,
+          "live": 2.6951013183593755,
+          "over16_ppm": 0.0,
+          "p95": 6,
+          "pixels": 50,
+          "temporal": 1.4995637512207032
+        }
+      }
+    },
+    "spatial": {
+      "1": {
+        "all": {
+          "gradient": 3.120109416758707,
+          "live": 4.124640345826039,
+          "over16_ppm": 49880.12290771208,
+          "p95": 16,
+          "pixels": 16138613,
+          "temporal": 3.785713817019267
+        },
+        "moving": {
+          "gradient": 3.1200354454288712,
+          "live": 4.124617224664415,
+          "over16_ppm": 49878.621172207735,
+          "p95": 16,
+          "pixels": 16138317,
+          "temporal": 3.7856493200490937
+        },
+        "still": {
+          "gradient": 7.723550758361817,
+          "live": 4.870440292358398,
+          "over16_ppm": 100000.0,
+          "p95": 32,
+          "pixels": 50,
+          "temporal": 4.920133438110351
+        }
+      },
+      "8": {
+        "all": {
+          "gradient": 3.1705333646567344,
+          "live": 4.237345723646288,
+          "over16_ppm": 49840.460966996034,
+          "p95": 16,
+          "pixels": 11219198,
+          "temporal": 3.795259016458473
+        },
+        "moving": {
+          "gradient": 3.1704282877712044,
+          "live": 4.237315437630431,
+          "over16_ppm": 49838.29968387281,
+          "p95": 16,
+          "pixels": 11218902,
+          "temporal": 3.7951664898305415
+        },
+        "still": {
+          "gradient": 7.723550758361817,
+          "live": 4.870440292358398,
+          "over16_ppm": 100000.0,
+          "p95": 32,
+          "pixels": 50,
+          "temporal": 4.920133438110351
+        }
+      }
+    },
+    "zero": {
+      "1": {
+        "all": {
+          "gradient": 3.2229307553737936,
+          "live": 3.735331374968391,
+          "over16_ppm": 30711.99489076292,
+          "p95": 12,
+          "pixels": 16138613,
+          "temporal": 2.916104539202334
+        },
+        "moving": {
+          "gradient": 3.2228648999630067,
+          "live": 3.7353314577426127,
+          "over16_ppm": 30711.814621066125,
+          "p95": 12,
+          "pixels": 16138317,
+          "temporal": 2.916093098414888
+        },
+        "still": {
+          "gradient": 6.245030059814455,
+          "live": 2.6627217864990236,
+          "over16_ppm": 0.0,
+          "p95": 5,
+          "pixels": 50,
+          "temporal": 1.9949656677246095
+        }
+      },
+      "8": {
+        "all": {
+          "gradient": 3.3206665572905587,
+          "live": 3.6970107191881016,
+          "over16_ppm": 22553.038104862753,
+          "p95": 10,
+          "pixels": 11219198,
+          "temporal": 2.5600067051771607
+        },
+        "moving": {
+          "gradient": 3.3205744033794113,
+          "live": 3.697009827204422,
+          "over16_ppm": 22552.563521813452,
+          "p95": 10,
+          "pixels": 11218902,
+          "temporal": 2.5599808523786067
+        },
+        "still": {
+          "gradient": 6.245030059814455,
+          "live": 2.6627217864990236,
+          "over16_ppm": 0.0,
+          "p95": 5,
+          "pixels": 50,
+          "temporal": 1.9949656677246095
+        }
+      }
+    }
+  },
+  "metrics_sha256": "ce339a35d6a9b8090d5f94bb397884f221c324a9b0c718a0e5b3fa1b6eec9db5",
+  "nominal_fps": 60,
+  "output": {
+    "active": "f589a5c7b50f3686c16d101fddc895fba7886b8ad3f779da276a8d71d1981611",
+    "center": "e883d357e832620be186a2bf7561b9ea961f490c7b7a235d708955e8c5497a97",
+    "dlss": "f02b891406ce8fce235a6d6067d58c13118aa946127c15090ca9cae1b4b6d2d1",
+    "fsr4": "f5db6f2de29624f089a35eec24636fe64d8e61baf78b01148d6a8a5274140d74",
+    "spatial": "ff36b18be74f1b928d6280f2d12e3952fdd0528ed378d126a9ea03c1aeb3978a",
+    "zero": "8c107687a230e19a02f592f42457df539c571c99464f9a9916b8775c565f1282"
+  },
+  "padded": [
+    1152,
+    648
+  ],
+  "pattern": "rgss",
+  "peak_sampled_bytes": 6822936576,
+  "provider": {
+    "landlock": true,
+    "quality_default": "K",
+    "seccomp": true,
+    "secure_load": "310.9.16",
+    "sha256": "44c27a909553e61d7c065f1ad01c9b788ab0aa811d5679ade345079e5b9ac213",
+    "strict": true
+  },
+  "read_only": true,
+  "repeats": 2,
+  "report_sha256": "23bbd470cfd46275cdbd91a05e99b5c9d2e4131ab000daad26102022215e8f4d",
+  "runtime_sha256": {
+    "dlss": "30982c937afed85c96b8d313323de9a650a2eec6de1bb0f714b21750f4ce98f6",
+    "fsr4": "9b9a775933388009a81464cd1de43a853d5964e04337ba3c2e98d4f69bf27c4a"
+  },
+  "schema": 1,
+  "size": [
+    768,
+    432,
+    1152,
+    648
+  ],
+  "skip": 64,
+  "take_sha256": "0bf4d1994eff8f4c17dc832bc9b8f64299715689680481ba07601d527a80f5fe",
+  "truth": null,
+  "verified_files": 57,
+  "vk_format": 97,
+  "workers": {
+    "dlss": "758e39fa6602d563f79ae380e639898c1c2ec244cba51a77dc361db174e4a2b9",
+    "fsr4": "8f82b725bd73e6d0bcece8366615d00659a3a262f60addf949b98e777ea92b60",
+    "recenter": "75e64e1ce4c758a9c023c44c9e28e7aea5d287b48d735b3010316fb5a9c6ee77",
+    "zero": "bba27e6fba0dd8c3b335822b87fceccbe70a9505bdfa50518da58e19d3543c67"
+  }
+}

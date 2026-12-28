@@ -1,0 +1,49 @@
+{
+  "source": "6a5cd434",
+  "control": {
+    "control": "bd93d7d586cca2747a9e094d156fa9b0956215faa220fa40cb0f0fbb6b72ac03",
+    "evidence": "1d5c45d6a33c792725f811af30e8816e4a2a7106450aba2447c0d344fe8e5378"
+  },
+  "receipts": {
+    "public": "7bd25462c0578c45f8db57e3652281755e1c47b01f2c6c751099ced9b44bab4f",
+    "meter": "462d76badd83d16293b909d17ed865e059fcedfaf93839efcfa9a997eb4f5e23",
+    "bounds": "6d7936240e6a0aded1961d7be59fb7bf27f1b937897b5c0c1c573b506eb119a0",
+    "resize": "8495f693ae05298e2fb6d3cb4301273fe93f3b4fae108c35607eea420d0b2ced",
+    "resize_qualification": "9d920b4c7537fd46e1b2b8d831f8791472316a828506b67ded1f4f87cf269735",
+    "peer": "b749acf9182d3fa1ff74e0b328cfc04b445314acbec84aee35dbe9d89743d3ac"
+  },
+  "fixed": "f2226497a5555ae464fcbd4e88e685bd0ba4f2d6d8734bb1fc1be0b1f8464719",
+  "peer": "ced70b327851e919dd9dd6f005d950e83973720f5bc008946348c97e014972d6",
+  "resize": {
+    "metrics": "ba42af45f7343d36eb21f468cd292e3fdf631f522dbf34a66f487e92a314e04a",
+    "phase": "69d588ca44e103e68a1b5afa5d932a3586de5c89f1112eb0445d5916c2852aac",
+    "recenter": "75e64e1ce4c758a9c023c44c9e28e7aea5d287b48d735b3010316fb5a9c6ee77",
+    "station": "038aed794238b5aad8d89ce1f3d4111e6d2bd516781f2fb6989b20b32f72d9f9",
+    "station-ev": "d90424a2912320ba12ce391d36b1bb364b2fc91f25b82752651e069ceeafa704",
+    "zero": "b4e55be013dd308f3f7660fc39f1bebfb18d91857b20b5a8399a08e5bfe54351",
+    "zero-drs": "e7c5d904be28fa2ad9462fb63163cf7e258d88a567a5faa5ec05884514dfe555"
+  },
+  "assets": {
+    "coverage.csv": "918db0e193ab00d537d56b382f20fd2c4e5741eeed9f37aaeb97ce0700114c1e",
+    "deltas.csv": "16c7d0bbcecd3f5860d51630fb9eacbebec655785b1bb32c854527a7c75a8e0a",
+    "edges.csv": "776835c8ee909f1aef592a91c56d48466781be1518a91eda3b05a8dbc708ffb6",
+    "footprints.csv": "9d79dd8384274e00114c755c25166ea12a023effd736609950b77ea221683cb9",
+    "meter.json": "51645d9b3bfe7f6081ed04510ce2fa5b8269bc9557d58cb3a48ca1081c569243",
+    "profiles.csv": "b9aba09d9046bdf0a793a21320a57bd7e0750fe0f5ded6f684edac25ba824e9d",
+    "resize.csv": "3491c30c7bcae1f4a1b4589d6f2f30639239eabd4a8fb73c654d71220ecdc4a4",
+    "rows.csv": "1f5fb3fbbaac78cf01afef18f0088cbd4b80e3964e7385ca18fdab1e8ff8377b",
+    "tail.csv": "79c3712a721845763c41f169a2e5adcccb53c6ccbcbfefea438c04ddd2fb5d5a",
+    "world.csv": "bc9ad1de7223e2e0f5db8617c8e82d265bebd10502b5d32352039698d76c4f8f"
+  },
+  "raw": {
+    "coverage.csv": "918db0e193ab00d537d56b382f20fd2c4e5741eeed9f37aaeb97ce0700114c1e",
+    "deltas.csv": "16c7d0bbcecd3f5860d51630fb9eacbebec655785b1bb32c854527a7c75a8e0a",
+    "resize.csv": "3491c30c7bcae1f4a1b4589d6f2f30639239eabd4a8fb73c654d71220ecdc4a4",
+    "rows.csv": "1f5fb3fbbaac78cf01afef18f0088cbd4b80e3964e7385ca18fdab1e8ff8377b",
+    "tail.csv": "79c3712a721845763c41f169a2e5adcccb53c6ccbcbfefea438c04ddd2fb5d5a",
+    "world.csv": "bc9ad1de7223e2e0f5db8617c8e82d265bebd10502b5d32352039698d76c4f8f",
+    "profiles.csv": "b9aba09d9046bdf0a793a21320a57bd7e0750fe0f5ded6f684edac25ba824e9d",
+    "edges.csv": "776835c8ee909f1aef592a91c56d48466781be1518a91eda3b05a8dbc708ffb6",
+    "footprints.csv": "9d79dd8384274e00114c755c25166ea12a023effd736609950b77ea221683cb9"
+  }
+}

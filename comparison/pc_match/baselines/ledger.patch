@@ -1,0 +1,224 @@
+--- a/compositor/jitter_sequence.h
++++ b/compositor/jitter_sequence.h
+@@ -18,6 +18,11 @@
+     uint64_t surface, serial, frame, stamp, committed, buffer, recorded;
+     uint32_t game, chain, uncertain, owner, resumed;
+     struct jsr_binding image[JITTER_IMAGE_LIMIT + 1];
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++    /* Part of the provisional identity, rolled back with a discarded draw. */
++    uint64_t present;
++    uint32_t thread;
++#endif
+ };
+ 
+ /* A draw while the driver is still in Present must not move the anchor.
+--- a/compositor/jitter_sr_hook.h
++++ b/compositor/jitter_sr_hook.h
+@@ -241,6 +241,9 @@
+ static int g_jsr_out_w = 0, g_jsr_out_h = 0;
+ static int g_jsr_head = 0;
+ static int g_jsr_slots;
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++#include "zero_match.h"
++#endif
+ static struct jsr_identity g_jsr_identity;
+ static struct jitter_attachment g_jsr_source;
+ static uint32_t g_jsr_foreground_pid;
+@@ -376,7 +379,11 @@
+     if (id->serial && id->owner && id->game == s->game_pid && id->chain == (s->pad1 & JITTER_CHAIN_MASK) &&
+         (id->owner != owner || id->surface != g_jsr_source.surface))
+         return JSR_NO_MATCH;
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++    enum jsr_match match = za_identify(id, &g_jsr_source, s, now, frame);
++#else
+     enum jsr_match match = jsr_identify(id, &g_jsr_source, s, now, frame);
++#endif
+     if (match != JSR_NO_MATCH) id->owner = owner;
+     return match;
+ }
+@@ -1938,7 +1945,13 @@
+ #endif
+     /* There is no latest-frame fallback on a guarded, unlabeled or
+      * unbound draw. A present through an older layer stays spatial. */
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++    /* Private direct-buffer trial. A missing mark, disabled tags or
++     * unsupported wrapper must never silently select the latest phase. */
++    const int guarded = !direct && g_jsr_cfg.temporal;
++#else
+     const int guarded = !direct && g_jsr_cfg.temporal && g_jsr_cfg.commit_phase;
++#endif
+     const int images = have_shm && (shm.pad1 & JITTER_IMAGES_PRESENT);
+     const int tagged = guarded || (images &&
+         (shm.flags & JITTER_SHM_FLAG_FEEDBACK) && (shm.flags & JITTER_SHM_FLAG_ACTIVE) &&
+@@ -1957,7 +1970,22 @@
+         uint64_t now = jsr_now_ns();
+         enum jsr_match match = JSR_LATEST;
+         if (guarded) match = jsr_guarded_commit(&shm, now, &use_f);
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++        if (guarded) {
++            static unsigned n, marked, head, late, replay, refused;
++            ++n;
++            marked += za_valid(&g_jsr_source.ticket);
++            head += match == JSR_LATEST;
++            late += match == JSR_BUFFER;
++            replay += match == JSR_SAME;
++            refused += match == JSR_NO_MATCH;
++            if (n <= 4 || !(n % 150))
++                droiddeck_log("effects", "ZA1 draws=%u marked=%u head=%u late=%u replay=%u refused=%u",
++                              n, marked, head, late, replay, refused);
++        }
++#else
+         else if (tagged) match = jsr_identify(&g_jsr_identity, &g_jsr_source, &shm, now, &use_f);
++#endif
+         const struct jitter_shm_slot *sl = &shm.slots[use_f % JITTER_SHM_RING];
+ #ifdef ZERO_LIVE_METRICS
+         /* A refused tag has no verified game or phase. Report the waiting
+--- a/layer/jitter_shm.h
++++ b/layer/jitter_shm.h
+@@ -124,9 +124,15 @@
+ }
+ 
+ /* Compositor-local metadata. Never part of the shared file. */
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++#include "zero_ticket.h"
++#endif
+ struct jitter_attachment {
+     uint64_t surface, serial, commit_ns, buffer;
+     uint32_t width, height;
++#if defined(ZERO_ATTACH) && ZERO_ATTACH
++    struct za_ticket ticket;
++#endif
+ };
+ 
+ /* Optional return channel immediately after the v1 ledger. Only the game
+--- a/temporal_bench/build_chain.sh
++++ b/temporal_bench/build_chain.sh
+@@ -1,7 +1,7 @@
+ #!/bin/sh
+ # build_chain.sh DROIDDECK_CPP OUT [COMMIT]: build chain_replay against a patched
+-# DroidDeck tree (…/app/src/main/cpp), with this checkout's compositor headers
+-# from the working tree, or from COMMIT (Zero 07 or later) to replay an earlier resolve. For the Thor:
++# DroidDeck tree (…/app/src/main/cpp), with this workspace's compositor headers
++# from the working tree, or from COMMIT to replay an earlier resolve. For the Thor:
+ # CC=…/aarch64-linux-android33-clang VULKAN=-lvulkan.
+ set -eu
+ here=$(cd "$(dirname "$0")" && pwd); src=$1; out=$2; rev=${3:-}
+@@ -10,11 +10,11 @@
+ echo 'typedef struct ANativeWindow ANativeWindow;' >"$work/stub/android/native_window.h"
+ echo 'typedef struct AHardwareBuffer AHardwareBuffer;' >"$work/stub/android/hardware_buffer.h"
+ if [ -n "$rev" ]; then
+-    top=$(git -C "$here" rev-parse --show-toplevel)
+-    at=integration/droiddeck-dev/zerosr
+-    git -C "$top" archive "$rev" "$at/compositor" | tar -x -C "$work"
+-    new="$work/$at/compositor"
+-    for wire in "$at/npu_sr/zsr_npu_proto.h" "$at/layer/jitter_shm.h"; do
++    top=$(git -C "$here" rev-parse --show-toplevel); at=tools/thor-npu/zerosr/compositor
++    git -C "$top" cat-file -e "$rev:$at" 2>/dev/null || at=tools/thor-npu/ideas/jitter_trial/compositor   # its place until 22 December 2026
++    git -C "$top" archive "$rev" "$at" | tar -x -C "$work"
++    new="$work/$at"
++    for wire in "${at%/*}/npu_sr/zsr_npu_proto.h" "${at%/*}/layer/jitter_shm.h"; do
+         if git -C "$top" cat-file -e "$rev:$wire" 2>/dev/null; then
+             git -C "$top" archive "$rev" "$wire" | tar -x -C "$work"
+         fi
+--- a/temporal_bench/chain_replay.c
++++ b/temporal_bench/chain_replay.c
+@@ -25,6 +25,9 @@
+ // state=FILE writes one record per input, with a state_frame row on stderr.
+ // Unwritten planes contain zeros. Check the row before interpreting flow.
+ // log=1 prints the compositor's own log.
++// history=FILE saves the RGBA8 history attachment once per voted frame.
++// The channels hold luma, two colour differences and curvature. This extra
++// readback invalidates the GPU timings. Use a fresh path for each replay.
+ // Anything else is written to compositor.conf as it stands. One line a frame goes
+ // to stdout: frame, phase, verify verdict, frames locked so far, GPU microseconds, and
+ // once the accumulator runs the detector's rotation, the vote and the vote's share.
+@@ -287,7 +290,7 @@
+ int main(int argc, char **argv) {
+     NEED(argc >= 4);
+     int w = 1280, h = 720, ow = 1920, oh = 1080, pattern = 1, drop = 0, ms = 33, loops = 0, lead = 0, slip = 0, then = 0;
+-    FILE *answers = NULL;
++    FILE *answers = NULL, *history = NULL;
+     const char *replies = NULL;
+     uint64_t matched = 0;
+     int acc_answers = 0, stock = 0;
+@@ -339,6 +342,10 @@
+             continue;
+         }
+         if (!strncmp(argv[i], "state=", 6)) { NEED(fstate = fopen(argv[i] + 6, "wb")); continue; }
++        if (!strncmp(argv[i], "history=", 8)) {
++            NEED(!history && (history = fopen(argv[i] + 8, "wbx")));
++            continue;
++        }
+         if (!strncmp(argv[i], "recenter=", 9))
+             NEED(!strcmp(argv[i], "recenter=0") || !strcmp(argv[i], "recenter=1"));
+         if (!strncmp(argv[i], "post_motion=", 12))
+@@ -349,6 +356,7 @@
+ #ifndef JSR_HAS_POST_EVIDENCE
+     NEED(!evidence);
+ #endif
++    NEED(!history || (pattern == 1 && !stock && !drop && !loops && !passes && (!answers || acc_answers)));
+     NEED(!replies || (answers && layout == KNOTS));
+     if (answers) {
+         NEED(!drop && !lead && !slip && !loops && !fstate && !passes && ms > 0 && ms < 100);
+@@ -361,7 +369,7 @@
+         fprintf(fc, "mode=1\ngrid=npu\nnpu_knots=%d\ntemporal=%d\nnpu_sync=0\n", layout == KNOTS, acc_answers);
+     }
+ #ifdef DD_ZERO_REPLAY
+-    NEED(!answers && !lead && !slip && !drop && !fstate);
++    NEED(!answers && !lead && !slip && !drop && !fstate && !history);
+     live_open(loops);
+ #endif
+     fclose(fc); start();
+@@ -383,6 +391,9 @@
+     }
+ #endif
+     VkBuffer ub, rb; VkDeviceMemory um, rm; size_t in = (size_t)w * h * 4, out = (size_t)ow * oh * 4;
++    VkBuffer hb = VK_NULL_HANDLE;
++    VkDeviceMemory hm = VK_NULL_HANDLE;
++    uint8_t *saved = history ? host_buffer(out, VK_BUFFER_USAGE_TRANSFER_DST_BIT, &hb, &hm) : NULL;
+     uint8_t *up = host_buffer(in, VK_BUFFER_USAGE_TRANSFER_SRC_BIT, &ub, &um), *down = host_buffer(out, VK_BUFFER_USAGE_TRANSFER_DST_BIT, &rb, &rm);
+     struct jsr_img scene;
+     const VkImageUsageFlags usage = VK_IMAGE_USAGE_TRANSFER_SRC_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT | VK_IMAGE_USAGE_SAMPLED_BIT;
+@@ -541,6 +552,18 @@
+                     VK_ACCESS_SHADER_READ_BIT | VK_ACCESS_SHADER_WRITE_BIT);
+         }
+ #endif
++        if (voted && history) {
++            // The draw binds main_fb[bank]. Read the new history, not
++            // the sampled previous bank or the display attachment.
++            VkImage im = g_acc.i.hist[g_acc.c.bank].img;
++            barrier(cmdb, im, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL, VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL,
++                    VK_PIPELINE_STAGE_COLOR_ATTACHMENT_OUTPUT_BIT, VK_ACCESS_COLOR_ATTACHMENT_WRITE_BIT,
++                    VK_PIPELINE_STAGE_TRANSFER_BIT, VK_ACCESS_TRANSFER_READ_BIT);
++            vkCmdCopyImageToBuffer(cmdb, im, VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL, hb, 1, &b);
++            barrier(cmdb, im, VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL, VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL,
++                    VK_PIPELINE_STAGE_TRANSFER_BIT, VK_ACCESS_TRANSFER_READ_BIT,
++                    VK_PIPELINE_STAGE_FRAGMENT_SHADER_BIT, VK_ACCESS_SHADER_READ_BIT);
++        }
+         if (voted && fstate) {
+             const VkImage im[7] = {g_acc.i.tile[g_acc.c.bank].img, g_acc.i.coarse.img, g_acc.i.pick.img, g_acc.i.fine.img, g_acc.i.flow[g_acc.c.bank].img, g_acc.i.box[g_acc.c.bank].img, g_acc.i.base[g_acc.c.bank].img};
+             for (int k = motion ? 0 : 4; k < 7; k++) {
+@@ -579,6 +602,7 @@
+             fputc('\n', stderr);
+         }
+ #endif
++        if (voted && history) NEED(fwrite(saved, 1, out, history) == out);
+         if (fstate) state_frame(state_row++, f, pid, 1, voted, motion, believe, at);
+         if (fstate) fwrite(believe, 1, at[7], fstate);
+         if (answers) {
+@@ -629,6 +653,7 @@
+     NEED(fclose(fo) == 0); fprintf(stderr, "%s: verdict %d, locked %llu, %.0f us a frame\n", argv[3], g_verify.verdict, (unsigned long long)g_jsr_frames_locked, cnt ? pass_us[RP_MAX][cnt / 2] : 0);
+     NEED(!ferror(fi) && !ferror(fl));
+     NEED(fclose(fi) == 0 && fclose(fl) == 0);
++    if (history) NEED(ftell(history) > 0 && !ferror(history) && fclose(history) == 0);
+     if (fstate) NEED(!ferror(fstate) && fclose(fstate) == 0);
+     /* The host validation layers and driver can still own threads at
+      * exit. Retire both the compositor and the harness before unloading
+@@ -643,6 +668,7 @@
+     { jsr_img_destroy(&scene); }
+     release_mapped_buffer(ub, um);
+     release_mapped_buffer(rb, rm);
++    if (history) release_mapped_buffer(hb, hm);
+     release_mapped_buffer(vb, vm);
+     release_mapped_buffer(sb, sm);
+     vkp_effects_destroy();

@@ -1,0 +1,1243 @@
+{
+  "schema": 1,
+  "program": "b37f6236eb5a780d6d5531e4d842c7b86120c5e6f068b33fc5d50667c1dccd00",
+  "workers": {
+    "base": "4dab33d362f031851ec5aba405ed7a3c5e07e93d64b8e5ad031e377422f7457a",
+    "trial": "944a2411e13a57c0fa8d17dfadc2917cb5839d3c6f3d131aacbd032e9db0a635"
+  },
+  "cases": [
+    {
+      "shot": "matched",
+      "size": [
+        512,
+        288
+      ],
+      "post": true,
+      "reference": "9c4e333eae90fc5c6b4ea0eeb5cf320e6498792e319da804dda3be81334f5556",
+      "source": "3d8f6f7ce326537b7626418702d32933771ca0fbfea6300f127bc391530e9431",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "086b73bf3e593ca074f8f9a384525f5dc512d98616997e4f4cb9db66c3b9839c",
+          "scores": {
+            "anchor": {
+              "error": 8.941368,
+              "change": 3.266197,
+              "peak": 3.639299,
+              "severe": 0
+            },
+            "flat": {
+              "error": 60.8523,
+              "change": 25.518479,
+              "peak": 34.148868,
+              "severe": 77884
+            },
+            "slats": {
+              "error": 13.743211,
+              "change": 15.603285,
+              "peak": 22.548168,
+              "severe": 696
+            },
+            "tilted": {
+              "error": 50.968572,
+              "change": 21.436659,
+              "peak": 27.246954,
+              "severe": 56135
+            },
+            "double": {
+              "error": 56.697038,
+              "change": 48.833641,
+              "peak": 50.76334,
+              "severe": 61614
+            },
+            "bright": {
+              "error": 56.534772,
+              "change": 32.987229,
+              "peak": 38.352997,
+              "severe": 52814
+            },
+            "light": {
+              "error": 18.362191,
+              "change": 35.812181,
+              "peak": 42.047945,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.161603,
+              "change": 0.18313,
+              "peak": 0.30609,
+              "severe": 0
+            },
+            "panel": {
+              "error": 17.368976,
+              "change": 19.962955,
+              "peak": 28.788504,
+              "severe": 3765
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "b10011c31820441b659abe5c00e40af5cd5591a52a0e77f1de8cfbd16763cd21",
+          "scores": {
+            "anchor": {
+              "error": 7.477106,
+              "change": 2.930173,
+              "peak": 3.25233,
+              "severe": 0
+            },
+            "flat": {
+              "error": 14.488541,
+              "change": 9.857476,
+              "peak": 18.669603,
+              "severe": 4305
+            },
+            "slats": {
+              "error": 13.378861,
+              "change": 15.011149,
+              "peak": 21.106025,
+              "severe": 219
+            },
+            "tilted": {
+              "error": 50.981138,
+              "change": 21.53347,
+              "peak": 27.868172,
+              "severe": 56734
+            },
+            "double": {
+              "error": 56.679905,
+              "change": 49.170573,
+              "peak": 51.481886,
+              "severe": 61672
+            },
+            "bright": {
+              "error": 56.482063,
+              "change": 32.893928,
+              "peak": 38.165154,
+              "severe": 52758
+            },
+            "light": {
+              "error": 18.362375,
+              "change": 35.812537,
+              "peak": 42.04938,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.162334,
+              "change": 0.184462,
+              "peak": 0.309837,
+              "severe": 0
+            },
+            "panel": {
+              "error": 17.159164,
+              "change": 19.773496,
+              "peak": 28.69939,
+              "severe": 3755
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "matched",
+      "size": [
+        384,
+        216
+      ],
+      "post": true,
+      "reference": "9c4e333eae90fc5c6b4ea0eeb5cf320e6498792e319da804dda3be81334f5556",
+      "source": "3d4d75f80e73e9b77cb152d82280a107cc68131334e37d656c2ac4092552db74",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "97547fc3485c793e8d6cac237f0488a8a58b6c62223b1f81e9221735fd1633cc",
+          "scores": {
+            "anchor": {
+              "error": 4.095682,
+              "change": 2.651932,
+              "peak": 2.720888,
+              "severe": 0
+            },
+            "flat": {
+              "error": 65.107298,
+              "change": 19.868845,
+              "peak": 34.157539,
+              "severe": 87792
+            },
+            "slats": {
+              "error": 22.930681,
+              "change": 22.628813,
+              "peak": 45.837627,
+              "severe": 5337
+            },
+            "tilted": {
+              "error": 54.894157,
+              "change": 40.689743,
+              "peak": 41.033656,
+              "severe": 49567
+            },
+            "double": {
+              "error": 59.061267,
+              "change": 55.059949,
+              "peak": 64.587493,
+              "severe": 62658
+            },
+            "bright": {
+              "error": 59.943496,
+              "change": 60.047259,
+              "peak": 60.69553,
+              "severe": 61988
+            },
+            "light": {
+              "error": 18.387962,
+              "change": 35.859615,
+              "peak": 42.094221,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.212146,
+              "change": 0.217325,
+              "peak": 0.246183,
+              "severe": 0
+            },
+            "panel": {
+              "error": 22.835972,
+              "change": 23.195202,
+              "peak": 34.258301,
+              "severe": 6538
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "a630b8bf355e498f1cbc3ce1fa867224dc93c103e2d6705b48ad590a746b2b4a",
+          "scores": {
+            "anchor": {
+              "error": 4.238683,
+              "change": 2.647969,
+              "peak": 2.770317,
+              "severe": 0
+            },
+            "flat": {
+              "error": 8.795079,
+              "change": 6.968804,
+              "peak": 8.238722,
+              "severe": 102
+            },
+            "slats": {
+              "error": 22.780101,
+              "change": 22.204155,
+              "peak": 45.002924,
+              "severe": 5316
+            },
+            "tilted": {
+              "error": 54.808766,
+              "change": 40.079739,
+              "peak": 40.56573,
+              "severe": 48799
+            },
+            "double": {
+              "error": 58.60945,
+              "change": 54.24214,
+              "peak": 64.299644,
+              "severe": 61879
+            },
+            "bright": {
+              "error": 59.927022,
+              "change": 60.065984,
+              "peak": 60.805056,
+              "severe": 61801
+            },
+            "light": {
+              "error": 18.388616,
+              "change": 35.860945,
+              "peak": 42.099838,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.213467,
+              "change": 0.219958,
+              "peak": 0.253293,
+              "severe": 0
+            },
+            "panel": {
+              "error": 22.878097,
+              "change": 23.332698,
+              "peak": 34.491206,
+              "severe": 6532
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "matched",
+      "size": [
+        455,
+        255
+      ],
+      "post": true,
+      "reference": "9c4e333eae90fc5c6b4ea0eeb5cf320e6498792e319da804dda3be81334f5556",
+      "source": "75c54a229732b4a38e716086c164c7509822a35fbd7ebc051d1c816003f32195",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "a21464cfe4605e027f8f3640c390298449b15bcde151585e1e798d7d98dcfcaa",
+          "scores": {
+            "anchor": {
+              "error": 7.808544,
+              "change": 3.405806,
+              "peak": 3.664864,
+              "severe": 0
+            },
+            "flat": {
+              "error": 62.390387,
+              "change": 23.162126,
+              "peak": 33.85631,
+              "severe": 81173
+            },
+            "slats": {
+              "error": 15.852259,
+              "change": 13.92466,
+              "peak": 20.685577,
+              "severe": 905
+            },
+            "tilted": {
+              "error": 51.55654,
+              "change": 27.965497,
+              "peak": 29.295555,
+              "severe": 53943
+            },
+            "double": {
+              "error": 56.023241,
+              "change": 32.598051,
+              "peak": 34.232013,
+              "severe": 59553
+            },
+            "bright": {
+              "error": 57.932171,
+              "change": 46.497673,
+              "peak": 49.845785,
+              "severe": 58436
+            },
+            "light": {
+              "error": 18.366341,
+              "change": 35.810376,
+              "peak": 42.077785,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.208452,
+              "change": 0.214897,
+              "peak": 0.259068,
+              "severe": 0
+            },
+            "panel": {
+              "error": 19.058769,
+              "change": 21.547126,
+              "peak": 29.655294,
+              "severe": 4494
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "a4ab30bbb9ae1c2e75883d6296e5d756c1eaf1fc261b0b490fcb1ed7994db1fb",
+          "scores": {
+            "anchor": {
+              "error": 7.12443,
+              "change": 3.108477,
+              "peak": 3.329715,
+              "severe": 0
+            },
+            "flat": {
+              "error": 14.154135,
+              "change": 12.845563,
+              "peak": 15.257103,
+              "severe": 3419
+            },
+            "slats": {
+              "error": 16.001368,
+              "change": 13.868135,
+              "peak": 20.289658,
+              "severe": 805
+            },
+            "tilted": {
+              "error": 51.612884,
+              "change": 27.972907,
+              "peak": 29.118055,
+              "severe": 54122
+            },
+            "double": {
+              "error": 55.888655,
+              "change": 32.454125,
+              "peak": 33.960181,
+              "severe": 59496
+            },
+            "bright": {
+              "error": 57.937406,
+              "change": 46.452189,
+              "peak": 49.800447,
+              "severe": 58452
+            },
+            "light": {
+              "error": 18.366357,
+              "change": 35.810275,
+              "peak": 42.07641,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.208191,
+              "change": 0.21368,
+              "peak": 0.236871,
+              "severe": 0
+            },
+            "panel": {
+              "error": 18.972995,
+              "change": 21.446412,
+              "peak": 29.534296,
+              "severe": 4499
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "drift",
+      "size": [
+        512,
+        288
+      ],
+      "post": true,
+      "reference": "0a92140f87237efa89c038b78a7858704a4b745564c10f41d0313ab2dcba3ed5",
+      "source": "fa8404830c3c201c98be51a0c51f7acecbe77e8603f11fe49070e22c4c0fc42a",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "51762b1bcddda88718d8226461dd72fbbd8b79136f0f6345b7419a656da643c2",
+          "scores": {
+            "anchor": {
+              "error": 8.592337,
+              "change": 3.265511,
+              "peak": 3.489539,
+              "severe": 0
+            },
+            "flat": {
+              "error": 37.71146,
+              "change": 42.119458,
+              "peak": 45.062119,
+              "severe": 27239
+            },
+            "slats": {
+              "error": 26.829063,
+              "change": 34.908589,
+              "peak": 44.1338,
+              "severe": 10613
+            },
+            "tilted": {
+              "error": 18.672309,
+              "change": 21.126683,
+              "peak": 26.786926,
+              "severe": 1271
+            },
+            "double": {
+              "error": 48.891579,
+              "change": 43.698414,
+              "peak": 75.654047,
+              "severe": 40827
+            },
+            "bright": {
+              "error": 49.733416,
+              "change": 45.311682,
+              "peak": 74.20783,
+              "severe": 41721
+            },
+            "light": {
+              "error": 18.363244,
+              "change": 35.814956,
+              "peak": 42.066186,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.165165,
+              "change": 0.189086,
+              "peak": 0.319245,
+              "severe": 0
+            },
+            "panel": {
+              "error": 17.41078,
+              "change": 19.947352,
+              "peak": 28.549737,
+              "severe": 3758
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "7f7649db4064265a2e8bd2b2dd525f277bcc4ff442d22f22320ddc8f61baddba",
+          "scores": {
+            "anchor": {
+              "error": 7.043666,
+              "change": 2.969933,
+              "peak": 3.116294,
+              "severe": 0
+            },
+            "flat": {
+              "error": 10.728844,
+              "change": 12.654039,
+              "peak": 16.691834,
+              "severe": 721
+            },
+            "slats": {
+              "error": 25.474692,
+              "change": 31.825598,
+              "peak": 41.402759,
+              "severe": 10926
+            },
+            "tilted": {
+              "error": 16.934601,
+              "change": 18.850838,
+              "peak": 24.281624,
+              "severe": 1104
+            },
+            "double": {
+              "error": 47.239618,
+              "change": 41.749994,
+              "peak": 71.417011,
+              "severe": 37077
+            },
+            "bright": {
+              "error": 48.652405,
+              "change": 44.262906,
+              "peak": 72.567054,
+              "severe": 39959
+            },
+            "light": {
+              "error": 18.362186,
+              "change": 35.812176,
+              "peak": 42.048782,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.164192,
+              "change": 0.187069,
+              "peak": 0.311457,
+              "severe": 0
+            },
+            "panel": {
+              "error": 17.200952,
+              "change": 19.790336,
+              "peak": 28.430293,
+              "severe": 3758
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "drift",
+      "size": [
+        384,
+        216
+      ],
+      "post": true,
+      "reference": "0a92140f87237efa89c038b78a7858704a4b745564c10f41d0313ab2dcba3ed5",
+      "source": "9b4789357d3800793bc213380e3bce56c172545da05c53e7d244279cc17a1665",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "77fbe730fbcee5db0b0bd717df6f15f66e49260d50d9b28fb4e0a997b88d7d75",
+          "scores": {
+            "anchor": {
+              "error": 4.252965,
+              "change": 3.01483,
+              "peak": 3.581541,
+              "severe": 0
+            },
+            "flat": {
+              "error": 43.513586,
+              "change": 47.411415,
+              "peak": 55.235169,
+              "severe": 38643
+            },
+            "slats": {
+              "error": 30.42272,
+              "change": 33.83777,
+              "peak": 53.460353,
+              "severe": 19277
+            },
+            "tilted": {
+              "error": 31.118489,
+              "change": 28.755395,
+              "peak": 36.726032,
+              "severe": 11163
+            },
+            "double": {
+              "error": 57.175896,
+              "change": 63.483259,
+              "peak": 80.535454,
+              "severe": 57625
+            },
+            "bright": {
+              "error": 53.090602,
+              "change": 68.522714,
+              "peak": 77.362337,
+              "severe": 47968
+            },
+            "light": {
+              "error": 18.386607,
+              "change": 35.856234,
+              "peak": 42.076649,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.217586,
+              "change": 0.225514,
+              "peak": 0.277169,
+              "severe": 0
+            },
+            "panel": {
+              "error": 23.028523,
+              "change": 23.487248,
+              "peak": 33.84737,
+              "severe": 6562
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "4c64b1039fdcc9f6f12a4b8276361a3ea38790d3543267ef39614f5c23baed83",
+          "scores": {
+            "anchor": {
+              "error": 4.352087,
+              "change": 2.96121,
+              "peak": 3.507729,
+              "severe": 0
+            },
+            "flat": {
+              "error": 10.992923,
+              "change": 10.295532,
+              "peak": 15.396958,
+              "severe": 1308
+            },
+            "slats": {
+              "error": 26.928598,
+              "change": 28.763383,
+              "peak": 53.676091,
+              "severe": 11357
+            },
+            "tilted": {
+              "error": 32.264945,
+              "change": 30.492303,
+              "peak": 36.406864,
+              "severe": 12467
+            },
+            "double": {
+              "error": 56.809239,
+              "change": 63.010217,
+              "peak": 78.785139,
+              "severe": 57727
+            },
+            "bright": {
+              "error": 52.702451,
+              "change": 67.801928,
+              "peak": 76.99086,
+              "severe": 46882
+            },
+            "light": {
+              "error": 18.387486,
+              "change": 35.858578,
+              "peak": 42.090158,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.220569,
+              "change": 0.23204,
+              "peak": 0.290922,
+              "severe": 0
+            },
+            "panel": {
+              "error": 23.054218,
+              "change": 23.509422,
+              "peak": 33.875923,
+              "severe": 6560
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "drift",
+      "size": [
+        455,
+        255
+      ],
+      "post": true,
+      "reference": "0a92140f87237efa89c038b78a7858704a4b745564c10f41d0313ab2dcba3ed5",
+      "source": "681e7a7150db5979bd0d507bf159e54b8cca78cb2215045f6bd26337d9306cd9",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "6451084f436cd62c7f465a9aea06b4767755422c6bc8053d681f71b0e83a4074",
+          "scores": {
+            "anchor": {
+              "error": 6.68478,
+              "change": 3.240428,
+              "peak": 3.519313,
+              "severe": 0
+            },
+            "flat": {
+              "error": 40.499378,
+              "change": 44.005017,
+              "peak": 48.200826,
+              "severe": 31909
+            },
+            "slats": {
+              "error": 27.660479,
+              "change": 35.872243,
+              "peak": 40.119951,
+              "severe": 12859
+            },
+            "tilted": {
+              "error": 20.358775,
+              "change": 21.458968,
+              "peak": 24.027442,
+              "severe": 3968
+            },
+            "double": {
+              "error": 46.91623,
+              "change": 54.242249,
+              "peak": 65.258382,
+              "severe": 35931
+            },
+            "bright": {
+              "error": 48.465821,
+              "change": 61.540044,
+              "peak": 71.179589,
+              "severe": 39498
+            },
+            "light": {
+              "error": 18.368132,
+              "change": 35.814779,
+              "peak": 42.099002,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.210242,
+              "change": 0.216978,
+              "peak": 0.262473,
+              "severe": 0
+            },
+            "panel": {
+              "error": 18.938438,
+              "change": 21.446917,
+              "peak": 29.880187,
+              "severe": 4494
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "32c0dbcf797d7e8051a103c27b0164ed657fa9983d8d92d79c7574c63ca1f7d5",
+          "scores": {
+            "anchor": {
+              "error": 6.23811,
+              "change": 3.027444,
+              "peak": 3.262899,
+              "severe": 0
+            },
+            "flat": {
+              "error": 12.237265,
+              "change": 13.543354,
+              "peak": 16.852351,
+              "severe": 2290
+            },
+            "slats": {
+              "error": 26.856373,
+              "change": 33.881154,
+              "peak": 37.424323,
+              "severe": 11604
+            },
+            "tilted": {
+              "error": 20.719357,
+              "change": 22.120023,
+              "peak": 23.938081,
+              "severe": 4159
+            },
+            "double": {
+              "error": 46.915582,
+              "change": 53.911769,
+              "peak": 63.477757,
+              "severe": 36072
+            },
+            "bright": {
+              "error": 48.075272,
+              "change": 60.587729,
+              "peak": 69.957854,
+              "severe": 38338
+            },
+            "light": {
+              "error": 18.368928,
+              "change": 35.816548,
+              "peak": 42.110293,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.21218,
+              "change": 0.220886,
+              "peak": 0.282248,
+              "severe": 0
+            },
+            "panel": {
+              "error": 18.903456,
+              "change": 21.357369,
+              "peak": 29.720153,
+              "severe": 4524
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "reverse",
+      "size": [
+        512,
+        288
+      ],
+      "post": true,
+      "reference": "4c46d28ec3df9da1e92fab74aadcb4a60e7aea4e9e881e02f92b8c72f47c052d",
+      "source": "845fef4dc61370fcb9f3cdfe27d104659e590543d7ccc3b4a0c56890126d5aa6",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "328dbf72723f03d183eee442ddceb122b34a4769c4486b1dc4b19c1b2171385f",
+          "scores": {
+            "anchor": {
+              "error": 5.503168,
+              "change": 2.577205,
+              "peak": 2.760708,
+              "severe": 0
+            },
+            "flat": {
+              "error": 67.309053,
+              "change": 22.872153,
+              "peak": 30.091082,
+              "severe": 130946
+            },
+            "slats": {
+              "error": 19.786824,
+              "change": 21.378711,
+              "peak": 37.596301,
+              "severe": 2808
+            },
+            "tilted": {
+              "error": 57.977562,
+              "change": 37.506447,
+              "peak": 38.418852,
+              "severe": 72851
+            },
+            "double": {
+              "error": 54.845654,
+              "change": 47.431518,
+              "peak": 49.626745,
+              "severe": 52615
+            },
+            "bright": {
+              "error": 64.567427,
+              "change": 69.356605,
+              "peak": 71.520177,
+              "severe": 75253
+            },
+            "light": {
+              "error": 18.359347,
+              "change": 35.80762,
+              "peak": 42.033465,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.146979,
+              "change": 0.156207,
+              "peak": 0.224821,
+              "severe": 0
+            },
+            "panel": {
+              "error": 16.604869,
+              "change": 17.860716,
+              "peak": 26.763889,
+              "severe": 3643
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "4e060f7c4e496df26352927ee5c3e72c65da0f543fca32d578ca2b5ee5af2067",
+          "scores": {
+            "anchor": {
+              "error": 5.367209,
+              "change": 2.371438,
+              "peak": 2.579799,
+              "severe": 0
+            },
+            "flat": {
+              "error": 7.567076,
+              "change": 8.181028,
+              "peak": 11.236822,
+              "severe": 44
+            },
+            "slats": {
+              "error": 19.743919,
+              "change": 21.551268,
+              "peak": 36.289329,
+              "severe": 2808
+            },
+            "tilted": {
+              "error": 57.981178,
+              "change": 37.518875,
+              "peak": 38.424474,
+              "severe": 72883
+            },
+            "double": {
+              "error": 54.845206,
+              "change": 47.441525,
+              "peak": 49.591228,
+              "severe": 52643
+            },
+            "bright": {
+              "error": 64.546836,
+              "change": 69.341993,
+              "peak": 71.57117,
+              "severe": 75299
+            },
+            "light": {
+              "error": 18.360285,
+              "change": 35.809611,
+              "peak": 42.043159,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.148198,
+              "change": 0.158668,
+              "peak": 0.233347,
+              "severe": 0
+            },
+            "panel": {
+              "error": 16.573165,
+              "change": 17.857957,
+              "peak": 26.95565,
+              "severe": 3619
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "reverse",
+      "size": [
+        384,
+        216
+      ],
+      "post": true,
+      "reference": "4c46d28ec3df9da1e92fab74aadcb4a60e7aea4e9e881e02f92b8c72f47c052d",
+      "source": "1f23ccb2ec5a2d5ff716b7ba8633bfc44dbf8584137f69edeef7aeddfe46b26a",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "eff4809c5f8de119d4d9a77d8992e848a515cf907b1c9b73547d51873e994158",
+          "scores": {
+            "anchor": {
+              "error": 4.20529,
+              "change": 3.186382,
+              "peak": 3.710891,
+              "severe": 0
+            },
+            "flat": {
+              "error": 74.759256,
+              "change": 22.699701,
+              "peak": 24.037457,
+              "severe": 170229
+            },
+            "slats": {
+              "error": 17.182017,
+              "change": 10.163786,
+              "peak": 14.0905,
+              "severe": 48
+            },
+            "tilted": {
+              "error": 66.611026,
+              "change": 61.242143,
+              "peak": 64.494233,
+              "severe": 74392
+            },
+            "double": {
+              "error": 59.826613,
+              "change": 57.409256,
+              "peak": 58.911136,
+              "severe": 65820
+            },
+            "bright": {
+              "error": 69.709857,
+              "change": 76.189761,
+              "peak": 78.354106,
+              "severe": 77445
+            },
+            "light": {
+              "error": 18.379806,
+              "change": 35.845397,
+              "peak": 42.04627,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.204595,
+              "change": 0.20469,
+              "peak": 0.209137,
+              "severe": 0
+            },
+            "panel": {
+              "error": 23.444497,
+              "change": 23.400417,
+              "peak": 32.055299,
+              "severe": 6791
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "d5fd24a1ea70216d7c06fcbbb1a4838b9bed1210993e7320b9857d6a0dc1e764",
+          "scores": {
+            "anchor": {
+              "error": 4.334244,
+              "change": 3.157885,
+              "peak": 3.661422,
+              "severe": 0
+            },
+            "flat": {
+              "error": 14.239809,
+              "change": 12.708829,
+              "peak": 16.202358,
+              "severe": 2635
+            },
+            "slats": {
+              "error": 18.181874,
+              "change": 11.449444,
+              "peak": 15.85763,
+              "severe": 323
+            },
+            "tilted": {
+              "error": 66.55422,
+              "change": 60.98353,
+              "peak": 63.977698,
+              "severe": 73976
+            },
+            "double": {
+              "error": 59.791199,
+              "change": 57.407408,
+              "peak": 58.911136,
+              "severe": 65631
+            },
+            "bright": {
+              "error": 69.696197,
+              "change": 76.17257,
+              "peak": 78.352456,
+              "severe": 77392
+            },
+            "light": {
+              "error": 18.380104,
+              "change": 35.845904,
+              "peak": 42.048423,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.204944,
+              "change": 0.205333,
+              "peak": 0.210406,
+              "severe": 0
+            },
+            "panel": {
+              "error": 23.471881,
+              "change": 23.381844,
+              "peak": 32.047042,
+              "severe": 6802
+            }
+          }
+        }
+      }
+    },
+    {
+      "shot": "reverse",
+      "size": [
+        455,
+        255
+      ],
+      "post": true,
+      "reference": "4c46d28ec3df9da1e92fab74aadcb4a60e7aea4e9e881e02f92b8c72f47c052d",
+      "source": "28a6cbfde250e401dbfc2249a3673b16f75fae22c89c282194496ced4c413ed8",
+      "labels": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+      "arms": {
+        "base": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "c503ae9ba97d7d9096569ea9c9ef589b3d592ad384fdd6f268ae46e3ddebd6e9",
+          "scores": {
+            "anchor": {
+              "error": 4.856031,
+              "change": 2.748537,
+              "peak": 3.206042,
+              "severe": 0
+            },
+            "flat": {
+              "error": 69.022476,
+              "change": 23.134931,
+              "peak": 34.414917,
+              "severe": 141724
+            },
+            "slats": {
+              "error": 18.962117,
+              "change": 18.219995,
+              "peak": 23.479068,
+              "severe": 1345
+            },
+            "tilted": {
+              "error": 60.956377,
+              "change": 24.009681,
+              "peak": 32.072914,
+              "severe": 73949
+            },
+            "double": {
+              "error": 55.900908,
+              "change": 40.187491,
+              "peak": 40.995616,
+              "severe": 58249
+            },
+            "bright": {
+              "error": 65.333,
+              "change": 35.552337,
+              "peak": 37.013164,
+              "severe": 74863
+            },
+            "light": {
+              "error": 18.362712,
+              "change": 35.803658,
+              "peak": 42.047287,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.207444,
+              "change": 0.210585,
+              "peak": 0.240097,
+              "severe": 0
+            },
+            "panel": {
+              "error": 18.694573,
+              "change": 20.801559,
+              "peak": 28.267553,
+              "severe": 4520
+            }
+          }
+        },
+        "trial": {
+          "locks": 17,
+          "post": 14,
+          "state": "41593e73681e8880a380230ba32c222569d5a3691eb0c03eb949a6150ea70d50",
+          "output": "6465964b796177c168a39af7726d81cb3619cb1f99a9c818530979a2127b89e9",
+          "scores": {
+            "anchor": {
+              "error": 4.861085,
+              "change": 2.675672,
+              "peak": 3.065243,
+              "severe": 0
+            },
+            "flat": {
+              "error": 17.819755,
+              "change": 12.883452,
+              "peak": 19.773069,
+              "severe": 6289
+            },
+            "slats": {
+              "error": 18.825296,
+              "change": 18.102361,
+              "peak": 23.001763,
+              "severe": 1177
+            },
+            "tilted": {
+              "error": 60.977137,
+              "change": 23.948493,
+              "peak": 31.539643,
+              "severe": 73926
+            },
+            "double": {
+              "error": 55.77591,
+              "change": 40.05014,
+              "peak": 40.842913,
+              "severe": 58051
+            },
+            "bright": {
+              "error": 65.356346,
+              "change": 35.590809,
+              "peak": 36.979012,
+              "severe": 74840
+            },
+            "light": {
+              "error": 18.363141,
+              "change": 35.804604,
+              "peak": 42.052551,
+              "severe": 0
+            },
+            "bias": {
+              "error": 0.207551,
+              "change": 0.210713,
+              "peak": 0.241081,
+              "severe": 0
+            },
+            "panel": {
+              "error": 18.757148,
+              "change": 20.875772,
+              "peak": 28.254916,
+              "severe": 4529
+            }
+          }
+        }
+      }
+    }
+  ]
+}

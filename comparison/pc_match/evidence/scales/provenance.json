@@ -1,0 +1,403 @@
+{
+  "build": {
+    "dlss": "e7125312fe1ef7ac7fd6237be3342350309030d31d490ef9665b0309fd11dafa",
+    "fsr4": "a7cb8eb914377f263f3a94a81f29c6dc7bf974baa512dda449c4e8f2bc94fa32",
+    "metrics": "ba42af45f7343d36eb21f468cd292e3fdf631f522dbf34a66f487e92a314e04a",
+    "recenter": "75e64e1ce4c758a9c023c44c9e28e7aea5d287b48d735b3010316fb5a9c6ee77",
+    "station": "038aed794238b5aad8d89ce1f3d4111e6d2bd516781f2fb6989b20b32f72d9f9",
+    "zero": "71265aba6c8b52be335c39432997114964fa64cf19c637964d86fd07534986b1"
+  },
+  "captures": {
+    "1280x720": {
+      "files": {
+        "halton": {
+          "depth.r32f": "8487d3df53390acd9364fd88a0b670077bc5f07e3bb786b421e7f58642b11f33",
+          "in.rgba": "a66956915ec543f4f80a614ff5ff0f091c44b42d20ac92b0b77067149c6d2375",
+          "ledger.txt": "d83e4ff15d42f213582815dd7768f60049939934db61876fcfdb30ca9d201d33",
+          "motion.rg16f": "61bcbabd177cbd8eaa1c518d6e446559a9d82d2696441d60950093ac97725245",
+          "reactive.r8": "c2dcde02c7069d9baa2937c4778b0a3c02cce190814ab2331a4d5e02db12e9fc",
+          "source.txt": "5ecd9bdf42b3bdf5861f7c377b545b4c98a9d6ad32baef2d33851c100244288f"
+        },
+        "off": {
+          "depth.r32f": "0d256a88d43ead8d3c6fbda0da951d96029bd557fb8fdfed314846aa1449ec82",
+          "in.rgba": "c1e46836a7a45924f33b8cbf2553dd46e3ff8d59e596aae3a633d85e3f062c41",
+          "ledger.txt": "82c91fcee8a7fb6ce0e1d1cec2d0a3e2fa5c0ff8bba129fb59d675a3d1e3e15b",
+          "motion.rg16f": "140bf64e0c6a36809caa68b081f95c4be2cbc5a1dfcdf11585746c04764a0962",
+          "reactive.r8": "20b064bbdc1f3356a8ec6bbe461d779aaa8e0a73a7c4052a08b96dc9f25d8d30",
+          "source.txt": "781dc5f25da99276aff157c43d6cbd51363de1166457420ff31a806a0857acd7"
+        },
+        "rgss": {
+          "depth.r32f": "34b4e6283757c842ad91c30f06b2fbfcbc3392fc90986c5b3e58eb82bd944351",
+          "in.rgba": "e3b298ea5258fc85d01014818f2208c2b810b21acbfc3e7dd63e6319b25b8428",
+          "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+          "motion.rg16f": "28d5582f427ec10d313c6ea378e230c8201b46a2b9a6b2a9db50fd697ad46cf1",
+          "reactive.r8": "e466e5404816d316743295ef1f6d5e7cd6226a01cc78bc79622b0757277ac96c",
+          "source.txt": "11409949d1aed343ddcd3cce6b6ed141b86519eb0f8ea57bdabb80151605e35f"
+        }
+      },
+      "fsr_preset": "quality",
+      "ngx": "2 1280 720 960 540 1920 1080",
+      "report_sha256": "93d8fce4ae207ca9278b944b035b6d850845978f7d38b47b3c4638b854c586e4",
+      "shared": {
+        "attributed": false,
+        "compute_clients": [
+          18,
+          0,
+          18
+        ],
+        "cpu_package_joules": 1853.493362,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_joules": 2826.751,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": [
+          98,
+          100
+        ],
+        "graphics_clients": [
+          18,
+          0,
+          18
+        ],
+        "graphics_mhz": [
+          1935,
+          1935
+        ],
+        "nvml_devices": 1,
+        "repeats_sha256": "0d5d151620a54c95868543a4de593fb5b5aaebcda3356923e0ce95f65f70e326",
+        "seconds": 28.174756284,
+        "timing_sha256": "7849f6c7227f37d4b38efd9a156a7909f4134544481bad2d220db06ea13a1f3b"
+      },
+      "trace_sha256": {
+        "dlss-halton-stdout.txt": "ef7dfa3cf569716172c47f011ece8d00203ef7ef48c7129319d9dfc14df3af27",
+        "dlss-off-stdout.txt": "b4eb29e615e9d83b165f42c0e55a2b7c1cd264ebb1e51e533a7803ff908632c7",
+        "dlss-rgss-stdout.txt": "aa2e46689a8a4cf17fe0d69bc110bd7eafbcbfe0e200d96c5a86310bb4916568",
+        "fsr4-halton-fsr4.log": "42f44af64741c12116bca98c921314da9cfa6e600f457a7006432351b63e1104",
+        "fsr4-halton-stdout.txt": "b830bba07297b16c1c3dd593bba0f6ad5fbb13b9628061e671c8a7bed8f47adb",
+        "fsr4-off-fsr4.log": "55cc21ab1ce0d04dc710fdb87f8c0327973b39a8e08192e3e3d5c7649c4a29db",
+        "fsr4-off-stdout.txt": "26cb3e0ab2e3dbaa1b18269ba9ff45872504f28a6db97e8d1b1c2171e40e56f8",
+        "fsr4-rgss-fsr4.log": "976189eec05126b0abfb5c0bfa9433851444624a5fffcf9cb16ffd7fad50d1db",
+        "fsr4-rgss-stdout.txt": "7a17d411d4f6214f8fafe4d94518ecd6f519b2ed33d878a655efeb39df203bfc"
+      }
+    },
+    "1600x900": {
+      "files": {
+        "halton": {
+          "depth.r32f": "327f273026efee10849764658ffd9f825caf182d5c66d88f717dd7544f4cee7f",
+          "in.rgba": "d951ecaa10acf938c262671f84c5492f81d37edcd5774d2e0cacd824b99ce5fb",
+          "ledger.txt": "3030084212f3ce50626abf9353e41d8148f72a71c8927670f087ce92ca8d5cb5",
+          "motion.rg16f": "0ad36b2014e62c64194586dd13db5e48d72ffc4ba74684c0cced5ab16d784892",
+          "reactive.r8": "285ee4d9fe440a216fa6e0eff645fe03a0c0dac77bbbb2483b35bce5e6bf9508",
+          "source.txt": "62aad12817595ecebb50126ee6ea7130c9707b1d9734d3a02030dad633b0f13f"
+        },
+        "off": {
+          "depth.r32f": "64e3b155a40c1d5b506add01fc687637483c7fff59dd9d495d891ec46725ff4d",
+          "in.rgba": "5622630927f7a6c192a1551582bee2de31803498f82bded5144d43408e4a44ff",
+          "ledger.txt": "82c91fcee8a7fb6ce0e1d1cec2d0a3e2fa5c0ff8bba129fb59d675a3d1e3e15b",
+          "motion.rg16f": "6ed8bdd1edae0de0c32b9ebee017cc906280c1cb4cc21ebd52dd8da62b336152",
+          "reactive.r8": "0790652d8193ee7e8e1e7cc8a3785a2498ceff06f3401e6684802455e38911e1",
+          "source.txt": "da8a5b526fccce8579f756783bdae75cd59e74eb4ae2ce4243f9b74aeee9492b"
+        },
+        "rgss": {
+          "depth.r32f": "a40530f3fbc685da91604a4c705c2bfa0b6823f6c889b491f02c502031b63ce4",
+          "in.rgba": "2a5ea6af14df229aeb959db6240d04e92b9e257826e0443403db578ba5a3c105",
+          "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+          "motion.rg16f": "ec98c3a9097c94103742be157a71542ee20c69ed8edda99b6cabb3b3922e5ce0",
+          "reactive.r8": "3c6527a38f52a401b46be490291ef131dea9bd40ae63415b7caed61ab67250cb",
+          "source.txt": "b083e67de9ed4ceee24147897b742588f3daf454b5b8d227cb8817a80f3f479a"
+        }
+      },
+      "fsr_preset": "native",
+      "ngx": "2 1280 720 960 540 1920 1080",
+      "report_sha256": "b6845836d42a296051e059835af9f1a90c92d352e2ae282a764b7abbd78f406e",
+      "shared": {
+        "attributed": false,
+        "compute_clients": [
+          18,
+          0,
+          18
+        ],
+        "cpu_package_joules": 1774.739233,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_joules": 2713.3940000000002,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": [
+          97,
+          100
+        ],
+        "graphics_clients": [
+          18,
+          0,
+          18
+        ],
+        "graphics_mhz": [
+          1935,
+          1935
+        ],
+        "nvml_devices": 1,
+        "repeats_sha256": "8c42fd383406d920a0e5c5cd90cd6105aceff44d0f353018ad97764302621486",
+        "seconds": 27.331484534999998,
+        "timing_sha256": "97b3b10d6df68de29e142896b22dae1b451716f42a8afd00d30ecfc691b491be"
+      },
+      "trace_sha256": {
+        "dlss-halton-stdout.txt": "6de751b53a75f0e787b7975e7119ec5dc68b4fd7658f8515c9843acbc9bba56f",
+        "dlss-off-stdout.txt": "0f059f58f4de4e4e08c6efb12e479894627e83b75f3e9233a22f950a4c597825",
+        "dlss-rgss-stdout.txt": "e9941dc719574c70286744c163b925fb1e9ca684a846dd1863c1530f110fc760",
+        "fsr4-halton-fsr4.log": "ad55bd90c19d375cd0912b24519db78ed382ad1005dcbd43668d4c3f4f9fdb03",
+        "fsr4-halton-stdout.txt": "e5cfcd90eb96b36894671b9aa7be97d2b020fd697ff6f2f543c3e6497e39e48d",
+        "fsr4-off-fsr4.log": "5029fa2b3684008e79f8d9e0b047cfd7452b0e5514854cd139807580dd65040f",
+        "fsr4-off-stdout.txt": "0145077896e197a759b56977e9d4461f4d9d54fa8f4a0f5ee9f8202e2e61260d",
+        "fsr4-rgss-fsr4.log": "be5a9c7057b5184d78cc74ff1c132bb8011bdff5c8785a6553ef806d0a4905c5",
+        "fsr4-rgss-stdout.txt": "8e0be55c2140f2d95238effcca50f146489b831abb5defc21136fafb20fca8df"
+      }
+    },
+    "1920x1080": {
+      "files": {
+        "halton": {
+          "depth.r32f": "c2b0afb62d17e571f86afe83fa18afbe1250ef3208b2832cd0d46cdd0e111393",
+          "in.rgba": "040fa718d2711cbf99c28de2e5506dc616519c01e9acc373ebc4627fe6b1c7c8",
+          "ledger.txt": "ea01c7c683414479790c9fa3df83aa707d6980ebc38eb36800f62ea7da96dd88",
+          "motion.rg16f": "2b98907d37fb387a1d5ae2caa1c9b4f50943e467da86dcf597b357767c0fdbca",
+          "reactive.r8": "0aab338e28baeb9c369780c8609ca2801a39af089f4ba59d5fd03cf16745ff86",
+          "source.txt": "69d1cf55c5e8da46a21d82a8bdd59bc2fd074e9fd60654dc187028df5e297fe7"
+        },
+        "off": {
+          "depth.r32f": "594bc1bfaa31de8ccd3e88ef5c13e1663e3a457465357e0f197be492af737ab2",
+          "in.rgba": "e9db3157e9065d502e3eff73b09a60b49be25cbaaeb4897749f4c3e0045fcfeb",
+          "ledger.txt": "82c91fcee8a7fb6ce0e1d1cec2d0a3e2fa5c0ff8bba129fb59d675a3d1e3e15b",
+          "motion.rg16f": "8743b724fc0e2eba611c91670911585a16a74cb625ceb9af5ced98d3f48a2530",
+          "reactive.r8": "76b4b586908e9fed791077eb082074aeb6c2de31a1ad8d9ab4a21a0702cc0950",
+          "source.txt": "825dd23c7d1508b64066cc89edfc51e8889e348fa69b0f924a1cfc68b302e6e9"
+        },
+        "rgss": {
+          "depth.r32f": "9fb10458e686989f0c629df0f2c6f3f92fa0080c55821d2a2638e9edb34431a7",
+          "in.rgba": "6adc07ee91da8da5561c5fc253b9fc808277fb2bec61df8276f6fbd389c455f2",
+          "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+          "motion.rg16f": "7ef49f8e9fc566df5981e2efb441a22420c6c67e44bedb76c732aece368968c8",
+          "reactive.r8": "0e8dbfb3966152f2f5ad38d517a9798b4712ece4ec895ed37ddb7dec84216d9f",
+          "source.txt": "0910a616608fc7dfbc921e9461f9b5adf11773bea1e54a15ae1db19d7841e2d0"
+        }
+      },
+      "fsr_preset": "native",
+      "ngx": "5 1920 1080 1901 1069 1920 1080",
+      "report_sha256": "f34c999a21a1cca9d3bf774bfa54ddff95963e15e48a93aa4aae3cadf4b6bff9",
+      "shared": {
+        "attributed": false,
+        "compute_clients": [
+          18,
+          0,
+          18
+        ],
+        "cpu_package_joules": 1960.00011,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_joules": 2879.831,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": [
+          97,
+          100
+        ],
+        "graphics_clients": [
+          18,
+          0,
+          18
+        ],
+        "graphics_mhz": [
+          1935,
+          1935
+        ],
+        "nvml_devices": 1,
+        "repeats_sha256": "1f7657cbd64cf39cf397f36e609a1dd418a9ac88162eb2ea324b136b0ca911b1",
+        "seconds": 29.076344385,
+        "timing_sha256": "59f40074c6119bfd8da299cf9443548fffdbfd7dc166a528c991cf0f8a715236"
+      },
+      "trace_sha256": {
+        "dlss-halton-stdout.txt": "fd7a7f5cd82a89069745599dfe725d04eeba04a850af820501d6c879a30a2d33",
+        "dlss-off-stdout.txt": "d30b05678362f8f4f89c2e5041f9ae6ba4dbb2e7d6dbe07354381a2d893426b6",
+        "dlss-rgss-stdout.txt": "0835d07e9fac8b177c4611e09e3b571d59d90f6e75c852125273081899420c39",
+        "fsr4-halton-fsr4.log": "85c42e9312d43164a567cd63f3c4a3460bf0e05e4f57cff5869c224ec03699fe",
+        "fsr4-halton-stdout.txt": "06a4a50deff3bb7f2ebdac5634b62349f31e930f1431fcca7211f12b4116fc78",
+        "fsr4-off-fsr4.log": "2de34073c04f810dfd96133a204a0bd8f853e9aa4b6934470bb6da165adb722f",
+        "fsr4-off-stdout.txt": "5b7994cc9b3d6580840ff4b20e32e32ca709653e72338e973bea4728ee07bbac",
+        "fsr4-rgss-fsr4.log": "749adfb4834d358b70157990594cc6010d50e81b52d4b69c7fbc44450cceabe0",
+        "fsr4-rgss-stdout.txt": "0571d7d2e14ca3fe0a346a9d5d01f3764f815210319240b3bf1fa093d4dd9563"
+      }
+    },
+    "960x540": {
+      "files": {
+        "halton": {
+          "depth.r32f": "64fc98a1bcfcd1750674f57ea07c080cd7d46ee15846f928057a19e56f680113",
+          "in.rgba": "2b661b3ca761de836e6547ead52ebf8505dd6fc46b3840f799aa3ab522a39df2",
+          "ledger.txt": "cb8084e66c1fe6f5744695a9290e5fc80e69dbf212d14ad3ffb3d07d1dd83031",
+          "motion.rg16f": "9da24fb38c8045eb7d6120d1458ab5497d405e19f125977469c104d513765eaf",
+          "reactive.r8": "54846971c7a917dc1c4ca45e17dfb30266fa3cc1a3b7660881b832a11bd1d072",
+          "source.txt": "46bc66e6689f4767fba0451d25d23ec39f53338517f02107c65548d11fe9ca03"
+        },
+        "off": {
+          "depth.r32f": "76c1c7565ac838712765778612c0dc904fb3d2d2b5bcd8842fb2cb49c3d80ad9",
+          "in.rgba": "91601ae2301e5663f4b07dba096ebb9f02f69ac238bcbabf3815fb502695cbcd",
+          "ledger.txt": "82c91fcee8a7fb6ce0e1d1cec2d0a3e2fa5c0ff8bba129fb59d675a3d1e3e15b",
+          "motion.rg16f": "e4b824d8b6abb8e9cf9b69ecb5382a70690ec693c25b0c63534026f03f385298",
+          "reactive.r8": "55f37b8228010022a572404bc3c6d10301510a6491420e9db7dac46ce7de40c4",
+          "source.txt": "e8eed7cfbd988f53c3b9719fecc1e84b773bc71083e173ac212e313baadb9b3e"
+        },
+        "rgss": {
+          "depth.r32f": "01631e3a65ce433dcaf71565a4e014281550a459458e561f7133bd97533d6502",
+          "in.rgba": "a7ce7a01a599eeb9697e4e78db736e66dcac1e36218c1c72c119dd37c5559dd6",
+          "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+          "motion.rg16f": "6428e03ea9969c750b28a0783e362db27b250bca57c2b89ca09a8a355e86b17b",
+          "reactive.r8": "dd08309e7fe9d341775b27e610c2c5197eb44af0bd5c738c8421d91232d69099",
+          "source.txt": "6b656a630b589283205e1182add10007b3e47cac0d728579c0846ed9aad7a2b3"
+        }
+      },
+      "fsr_preset": "performance",
+      "ngx": "0 960 540 960 540 1920 1080",
+      "report_sha256": "02b2754f9d41ec4724e1622b84f845203cdac051f70e77776e5e65fa42a55344",
+      "shared": {
+        "attributed": false,
+        "compute_clients": [
+          18,
+          0,
+          18
+        ],
+        "cpu_package_joules": 1742.266415,
+        "driver": "620.85.02",
+        "gpu_index": 0,
+        "gpu_joules": 2645.183,
+        "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "gpu_utilization_pct": [
+          99,
+          100
+        ],
+        "graphics_clients": [
+          18,
+          0,
+          18
+        ],
+        "graphics_mhz": [
+          1935,
+          1935
+        ],
+        "nvml_devices": 1,
+        "repeats_sha256": "99abf6a97235bd477fb4f4a7849733607ecdb7f064b655db4dbb2c6aaeb41815",
+        "seconds": 26.308664456,
+        "timing_sha256": "21f80453ad91360d85573b7cb85b5ccfb3248ee6d75a3b5fbb8df5c4d69bd83c"
+      },
+      "trace_sha256": {
+        "dlss-halton-stdout.txt": "48711dd3f805a9ff8e78bfb15d92094888b788aeb054543f0485121175f43428",
+        "dlss-off-stdout.txt": "6b79aaece3d7ffeaecfb83144d16da828cc72b8caa806519eba7a20983bbde08",
+        "dlss-rgss-stdout.txt": "601648811a8f2550143367e7ba0de98f515001b70d9216c0d2e2ca8a1db36098",
+        "fsr4-halton-fsr4.log": "c1057e1246f919ee80935a02ed8b2c79cb364ebeb3d3d3fe5148aeb979155c20",
+        "fsr4-halton-stdout.txt": "72c744f5f952ef3fcf21b229f0367d4f7d77d4ce1d95528ce79b24195aec02c7",
+        "fsr4-off-fsr4.log": "98585031f7f38c28eee1373336c8a483ae10936527885ff7f9073bd48ce20881",
+        "fsr4-off-stdout.txt": "61d90bad9264bdcf3b2a1034bff3e9fd8bfdd16e10350c120f614d1021912668",
+        "fsr4-rgss-fsr4.log": "5c58d2e6efb173dc1892115b7ebaad88ad9140384e591b34a224c832f377a96b",
+        "fsr4-rgss-stdout.txt": "d0a566ef5bb0a07cefb8c1a8039407279d4d76938cd4a832dda5b92ecf0642b0"
+      }
+    }
+  },
+  "common": {
+    "bias": "0",
+    "camera": "walk",
+    "change": 12,
+    "display": [
+      1920,
+      1080
+    ],
+    "effect": "base",
+    "fps": 30.0,
+    "frames": 24,
+    "hud": "blink",
+    "resize": null,
+    "scene": "station",
+    "seed": 7351,
+    "spp": 256,
+    "warm": 12
+  },
+  "driver": {
+    "clips.py": "3d5d6669660989991c0050f0dba6412c6f2c35acc9f960c2027688465da2fba9",
+    "measure.py": "de4f1280770b4a150717082b0b3ed549a0fa560ab843d911af2c86c1c8c75261",
+    "phase.py": "a8564541f5eb9f7b6bd225a4f907c493f2168bfb902e47449d2324fd285a0c6a",
+    "previous.py": "c105b81c4c14e68f7e68a8ce450308607f13fd42372e886aacb7c8aabc7d7a0e",
+    "run.py": "df48495c6f45ec4a29a8934fb70c1423ee31aebc3c54c0e2144fd11a8909fedb",
+    "streams.py": "1ce3a46685642b1efbb08112f0d8733cac9dd3f50c48f8f81af8c44a5b4192bb"
+  },
+  "native": "5cfb291031e3e1cc255e925a78d3748bc41d49af50e5df8fb2b4f51b0efc454d",
+  "phase": "69d588ca44e103e68a1b5afa5d932a3586de5c89f1112eb0445d5916c2852aac",
+  "previous": {
+    "changed": {
+      "fsr4-halton": {
+        "current": "ec73035d8c360e385a58a5bc1e34c1cf7e55d2f1de7a72a7c745a6605eef69bd",
+        "delta": {
+          "detail": 0.0004477425833246951,
+          "flicker": -0.0031301932256564413,
+          "hf_ratio": 0.00016549556405665022,
+          "linear_rmse": -5.0369502001861716e-05,
+          "luma_rmse": -0.009144554127980875,
+          "mae": -0.0027759157450271132,
+          "matched_luma_rmse": -0.009517887295046101,
+          "psnr": 0.010574717088864816,
+          "severe_ppm": -1.4065715020574316
+        },
+        "previous": "d229f532159e1d7db5292713f8bf440af93c816545a1d9a1f79109c4dc958748"
+      }
+    },
+    "report_sha256": "4d4a526e90e3ec8b027dbbaae0cc4bed8ff839e193b4bf73a31eb59b07255f88"
+  },
+  "providers": {
+    "dlss-rgss": {
+      "gpu": "4318 9436 2601861248 NVIDIA GeForce RTX 3080 Laptop GPU",
+      "library": {
+        "binary": "libnvidia-ngx-dlss.so.310.9.16",
+        "binary_sha256": "30982c937afed85c96b8d313323de9a650a2eec6de1bb0f714b21750f4ce98f6"
+      },
+      "provider": "dlss-native libnvidia-ngx-dlss.so.310.9.16",
+      "signals": "all reactive 1"
+    },
+    "fsr4-rgss": {
+      "gpu": "4318 9436 2601861248 NVIDIA GeForce RTX 3080 Laptop GPU",
+      "library": {
+        "adapter_commit": "b0125ea9798633750f83ebabbc00279bcb49d8dd",
+        "aliases": 2347,
+        "amd_sdk_sha256": "d0dcccc74a43c44ba435b7a369b456e0970d8a4464e4bd683119b374f2c9fb46",
+        "binary": "amd_fidelityfx_upscaler_vk.so",
+        "binary_bytes": 12769440,
+        "binary_sha256": "9b9a775933388009a81464cd1de43a853d5964e04337ba3c2e98d4f69bf27c4a",
+        "complete": true,
+        "compressed_payloads": 614,
+        "embedded_stored_bytes": 11182268,
+        "native_catalog_sha256": "b0f8e402784ec22202601d574394812a67ecbd35eb9dcc5c6f5e3b1ae0b889c2",
+        "omitted_shader_tiers": [],
+        "payloads_verified": 618,
+        "private_data_symbol": true,
+        "read_only": true,
+        "spirv_payloads": 614,
+        "windows_payloads": 0
+      },
+      "model": {
+        "passes_per_trace": 12,
+        "profile": "exact",
+        "traced": 3,
+        "transfer": "sRGB"
+      },
+      "provider": "fsr4-vk 4.1.1 Vulkan INT8 17700776144959180801",
+      "signals": "all reactive 1"
+    }
+  },
+  "reference": {
+    "coverage.r8": "c9cc2900f6d04b1c63c0933ace087859da836e9040692965699020f0da5d77a6",
+    "flow.bin": "8743b724fc0e2eba611c91670911585a16a74cb625ceb9af5ced98d3f48a2530",
+    "id.bin": "14d674f4d77f8c817293ac2ba54338b78e3d1485864d69cb19ffeb186a36fc0e",
+    "instance.u32": "ddf8b6e13760d4046a227a32f4a152561bd2c988cfb0c1bd99a65bd2ee1f04d0",
+    "truth.rgb16f": "4293d2e8dfef9cbf642c2d20b42e225ebb54e31fcba7b3cd3b09cfd70b5b45ea",
+    "truth.rgba": "2de2413a54ea4c6d0da4b8416bfad3f6a533f55161a1f43e65b79d67e62bcefb"
+  },
+  "scales_sha256": "f8f2706a34050fac3e0d268d4abc2ccf9ac14c52f9ed957a59a834573982da96",
+  "schema": 1,
+  "tables": {
+    "cycles": "e143eb4b4e53df287d551079d97500a933f5eabafec71ae75507e7b74d2398c0",
+    "dispatch": "b49095bfa6bc32c8a9d3fa38ebdd7c0516b3591dcd37bd20dd5e9c300ee86a46",
+    "quality": "2afed1402d0d4fa9132ef93b17e1ef7bf3450b1c1a24e70f717ee473fb8d0d3c"
+  }
+}

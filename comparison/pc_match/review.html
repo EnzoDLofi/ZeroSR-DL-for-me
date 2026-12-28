@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion comparison</title>
+<style>
+:root{color-scheme:dark;font:15px system-ui,sans-serif;background:#101419;color:#eaf0f2}
+*{box-sizing:border-box}body{margin:0 auto;padding:18px;max-width:2000px}
+header,nav,footer,.group{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+header,footer{justify-content:space-between}h1{font-size:1.15em;margin:0}small,#status{color:#acc0cb}
+button,a{background:#232e37;color:inherit;font:inherit;border:1px solid #3a4650;border-radius:7px;padding:.44em .85em;cursor:pointer}
+button[aria-pressed=true],a{background:#a7ebdd;color:#112924;border-color:#a7ebdd}
+button:disabled{opacity:.5;cursor:default}button:hover:enabled{border-color:#a7ebdd}
+input{accent-color:#a7ebdd;min-width:70px}#time{flex:1}#divider{width:105px}
+input[type=checkbox]{min-width:auto}#issues{display:grid;gap:.45rem;margin-top:.7em;font-size:.9rem}
+#issues label{white-space:nowrap}#progress{color:#a7ebdd}
+nav{margin:12px 0}#status{font-variant-numeric:tabular-nums}
+#stage{overflow:auto;background:#080a0c;border-radius:6px}
+canvas{display:block;width:auto;max-height:68vh;max-width:100%;margin:auto}
+#stage.native canvas{max-height:none;max-width:none}
+#stage.native{max-height:70vh}
+[hidden]{display:none!important}footer{margin-top:8px}#pair{font-weight:650}
+#help{margin:.5em 0 0;line-height:1.5;color:#adc1cd}
+</style>
+<header><div class="group"><h1>Motion comparison</h1> <span id="pair"></span></div><span id="status" role="status">Loading pictures…</span></header>
+<nav aria-label="View">
+  <button id="play">Play</button>
+  <button id="a" aria-pressed="false">A</button><button id="split" aria-pressed="true">Split</button><button id="b" aria-pressed="false">B</button>
+  <input aria-label="A and B divider" id="divider" type="range" min="0" max="100" value="50">
+  <button id="size" aria-pressed="false">Actual pixels</button>
+  <input id="time" aria-label="Frame" type="range" value="0" min="0">
+  <span id="counter"></span>
+</nav>
+<div id="stage"><canvas></canvas></div>
+<div id="issues" aria-label="Optional defects"></div>
+<footer>
+  <span id="progress" role="status">Watch both full views before voting.</span>
+  <div class="group" id="votes">
+    <button data-vote="A">A</button><button data-vote="equal">No preference</button><button data-vote="B">B</button>
+  </div>
+  <a id="save" hidden download="motion-choices.json">Save choices</a>
+</footer>
+<p id="help">A and B play in sequence at normal speed. A missed frame restarts that pass. Once both finish, use A, B or S to compare again. A is on the left in Split. Space pauses and the arrow keys step through frames. Optionally mark any visible problems above.</p>
+<script>
+"use strict";
+const scene = /*SCENE*/null;
+const get = id => document.getElementById(id);
+const canvas = document.querySelector("canvas");
+const ctx = canvas.getContext("2d", {alpha:false});
+const votes = Array.from(document.querySelectorAll("[data-vote]"));
+const defects = ["Shimmer","Lost detail","Trails","Broken edges","HUD noise"];
+const issues = ["A","B"].map(side => {
+  const row=document.createElement("div");
+  row.className="group";
+  row.textContent=side+" ·";
+  get("issues").append(row);
+  return defects.map(name=>{
+    const label=document.createElement("label"), input=document.createElement("input");
+    input.type="checkbox";
+    label.append(input,name);
+    row.append(label);
+    return input;
+  });
+});
+canvas.width = scene.width;
+canvas.height = scene.height;
+get("time").max = scene.frames-1;
+let index=0, frame=0, mode="split", ready=false, running=false, start=0, previous=0, drops=0, played=0;
+let images=[], answers=[];
+let pass=-1, loops=[];
+const complete=()=>loops.length===2;
+const delivered=new Set();
+function draw() {
+  if (!ready) return;
+  const x = mode==="a" ? canvas.width : mode==="b" ? 0 : Math.round(canvas.width*get("divider").value/100);
+  ctx.drawImage(images[1][frame],0,0);
+  if (x>0) ctx.drawImage(images[0][frame],0,0,x,canvas.height,0,0,x,canvas.height);
+  get("counter").textContent = (frame+1)+" / "+scene.frames;
+  get("time").value = frame;
+}
+function status() {
+  get("status").textContent = scene.width+" × "+scene.height+"  ·  "+scene.fps+" fps  ·  "+drops+" skipped";
+  votes.forEach(v => {v.disabled = !ready || !complete()});
+  get("progress").textContent=complete() ? "Which would you keep in motion?" :
+      "Watching "+(loops.length ? "B" : "A")+" · "+loops.length+" of 2 complete";
+  for (const id of ["a","b","split","time","divider","size"]) get(id).disabled=!ready || !complete();
+}
+function tick(now) {
+  if (!running) return;
+  const n = Math.floor((now-start)*scene.fps/1000);
+  if (n>previous) {
+    drops += n-previous-1;
+    if (!complete() && n!==previous+1) pass=-1;
+    played++;
+    frame = n%scene.frames;
+    delivered.add(frame);
+    previous=n;
+    if (!complete()) {
+      if (pass>=0 && n-pass===scene.frames) {
+        loops.push({side:mode.toUpperCase(),steps:scene.frames,missed:0});
+        setMode(complete() ? "split" : "b");
+        pass=n;
+      } else if (frame===0) pass=n;
+    }
+    draw();
+    status();
+  }
+  animation=requestAnimationFrame(tick);
+}
+let animation = 0;
+function play(value) {
+  if (!ready || running===value) return;
+  running=value;
+  get("play").textContent = running ? "Pause" : "Play";
+  if (running) {
+    previous=frame;
+    start=performance.now()-frame*1000/scene.fps;
+    animation=requestAnimationFrame(tick);
+  } else {
+    if (!complete()) pass=-1;
+    cancelAnimationFrame(animation);
+  }
+}
+function setMode(next) {
+  mode=next;
+  for (const id of ["a","b","split"]) get(id).setAttribute("aria-pressed",id===mode);
+  draw();
+}
+async function load() {
+  ready=false;
+  images=[];
+  frame=played=drops=0;
+  pass=-1;
+  loops=[];
+  for (const group of issues) for (const input of group) input.checked=false;
+  delivered.clear();
+  votes.forEach(v => {v.disabled=true});
+  get("status").textContent="Loading both sequences…";
+  get("pair").textContent="Pair "+(index+1)+" of "+scene.pairs.length;
+  try {
+    images=await Promise.all(scene.pairs[index].map(name => Promise.all(
+      Array.from({length:scene.frames},async (_,i) => {
+        const im = new Image();
+        im.src = name+"/"+String(i).padStart(5,"0")+".png";
+        await im.decode();
+        return im;
+      })
+    )));
+    ready=true;
+    delivered.add(frame);
+    get("divider").value=50;
+    setMode("a");
+    status();
+    if (!document.hidden) {
+      pass=0;
+      play(true);
+    }
+  } catch (e) {get("status").textContent="Missing pictures. Keep the track folders beside this page."}
+}
+function vote(value) {
+  if (!ready || !complete()) return;
+  play(false);
+  answers.push({pair:index+1,choice:value,displayedSteps:played,skipped:drops,distinct:delivered.size,
+                loops,issues:issues.map(group=>defects.filter((_,i)=>group[i].checked))});
+  index++;
+  if (index<scene.pairs.length) load();
+  else {
+    get("votes").hidden = true;
+    get("issues").hidden = true;
+    get("progress").hidden = true;
+    get("save").download="motion-choices-"+scene.id+".json";
+    get("save").href=URL.createObjectURL(new Blob([JSON.stringify({id:scene.id,pairs:scene.pairs,answers},null,2)],
+                                               {type:"application/json"}));
+    get("save").hidden=false;
+    get("help").textContent="All pairs complete. Save choices before opening the separate answer key.";
+  }
+}
+for (const id of ["a","b","split"]) get(id).onclick=() => setMode(id);
+get("divider").oninput=() => setMode("split");
+get("size").onclick=() => {
+  const native=get("stage").classList.toggle("native");
+  canvas.style.width = native ? scene.width/window.devicePixelRatio+"px" : "";
+  get("size").setAttribute("aria-pressed",native);
+};
+get("play").onclick=() => play(!running);
+get("time").oninput=() => {play(false);frame=+get("time").value;draw()};
+votes.forEach(button => {button.onclick=() => vote(button.dataset.vote)});
+document.onvisibilitychange=() => {if (document.hidden) play(false)};
+document.onkeydown=event => {
+  if (!ready || event.metaKey || event.ctrlKey || event.altKey) return;
+  const k=event.key.toLowerCase();
+  if (k!==" " && !complete()) return;
+  if (k===" " && event.target?.type==="checkbox") return;
+  if (["a","b","s"].includes(k)) setMode(k==="s" ? "split" : k);
+  else if (k===" ") play(!running);
+  else if (k==="arrowleft" || k==="arrowright") {
+    play(false);
+    frame=(frame + scene.frames + (k==="arrowleft" ? -1 : 1))%scene.frames;
+    draw();
+  } else return;
+  event.preventDefault();
+};
+load();
+</script>
+</html>

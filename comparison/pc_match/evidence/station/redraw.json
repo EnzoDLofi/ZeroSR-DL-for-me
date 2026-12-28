@@ -1,0 +1,100 @@
+{
+  "changed_outputs": {
+    "fsr4-halton": [
+      {
+        "flicker": 4.904745949206902,
+        "linear_rmse": 0.028013741515592265,
+        "mae": 2.358041717571159,
+        "psnr": 30.92932812072703,
+        "severe_ppm": 3432.838220164609,
+        "sha256": "5e1cf28f80a7064654adeac4e5f8f8dfd831d606040d147c383ea199331f7a93"
+      },
+      {
+        "flicker": 4.904152825811616,
+        "linear_rmse": 0.028014592761540374,
+        "mae": 2.3580513760288064,
+        "psnr": 30.929092735826128,
+        "severe_ppm": 3433.84291409465,
+        "sha256": "e70509c2804bd18178863b50176b99bd6dd6ec565ef4daa279ec9bc74e07569b"
+      }
+    ],
+    "fsr4-rgss": [
+      {
+        "flicker": 5.139252574638421,
+        "linear_rmse": 0.028625783749981617,
+        "mae": 2.3816465058084706,
+        "psnr": 30.721870834673865,
+        "severe_ppm": 3701.0111239711932,
+        "sha256": "9e49e002b01fadedf86d8575f41ced7bfd1ce5a5be87c2a71b477447157ef0f8"
+      },
+      {
+        "flicker": 5.150127864193717,
+        "linear_rmse": 0.02864743377029383,
+        "mae": 2.3826208177940673,
+        "psnr": 30.713639783104746,
+        "severe_ppm": 3708.566422325103,
+        "sha256": "8a8bbe72d7163e5e46e9eccb07c20bd2ed74b1fe85c8b048e8626dc3e53de53f"
+      }
+    ],
+    "fsr4-unmasked": [
+      {
+        "flicker": 5.150145262064559,
+        "linear_rmse": 0.02864888098733632,
+        "mae": 2.3826423986196845,
+        "psnr": 30.71321527131871,
+        "severe_ppm": 3708.9682998971193,
+        "sha256": "11dad58b5542027b5a807fc1289ec1012166a20fbc9c9bd94fd0ac22d40638f8"
+      },
+      {
+        "flicker": 5.150127864193717,
+        "linear_rmse": 0.02864743377029383,
+        "mae": 2.3826208177940673,
+        "psnr": 30.713639783104746,
+        "severe_ppm": 3708.566422325103,
+        "sha256": "8a8bbe72d7163e5e46e9eccb07c20bd2ed74b1fe85c8b048e8626dc3e53de53f"
+      }
+    ],
+    "fsr4-zero-motion": [
+      {
+        "flicker": 10.668185278619752,
+        "linear_rmse": 0.03744544467335657,
+        "mae": 3.006397810570988,
+        "psnr": 28.240323003275748,
+        "severe_ppm": 8527.11869855967,
+        "sha256": "c6164100c0d2347406d35376ec75f0bd13178ef044201d61971f7f7e009f8e51"
+      },
+      {
+        "flicker": 10.660202466579825,
+        "linear_rmse": 0.03748139881811239,
+        "mae": 3.008497486925583,
+        "psnr": 28.234176921517722,
+        "severe_ppm": 8580.08616255144,
+        "sha256": "decdfc6438536ef0bf4b220b88314e07737b577e24dcb28c9d7d56e3778c321f"
+      }
+    ]
+  },
+  "changed_references": {
+    "truth.rgb16f": [
+      "a4bba197e11e31fe59ebf9aab5fa05d68ea3b62eb7258777e0ceacfd594a4bb0",
+      "bda06599364b9aa63959568302c0b3bf77cb2a56d99dd253e7de6fe9ec0840a3"
+    ]
+  },
+  "identical_outputs": [
+    "dlss-flat-depth",
+    "dlss-halton",
+    "dlss-neither",
+    "dlss-off",
+    "dlss-rgss",
+    "dlss-unmasked",
+    "dlss-zero-motion",
+    "fsr4-flat-depth",
+    "fsr4-neither",
+    "fsr4-off",
+    "native",
+    "zero-accum",
+    "zero-center",
+    "zero-current"
+  ],
+  "original_report_sha256": "5ef5e67b7cd38c017094def72c8cce94b50a573ca6670f0a1eccf686d1e27825",
+  "redraw_report_sha256": "a73e6c149760b1b8d3260965dfcf287e88dc12770b577a9fdbe08763eeb11a32"
+}

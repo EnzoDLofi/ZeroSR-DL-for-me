@@ -6,3 +6,6 @@
 *.pdf binary
 *.png binary
 *.cmd text eol=crlf
+
+# Context lines in unified diffs include a single space on blank lines.
+comparison/pc_match/baselines/*.patch text eol=lf whitespace=-blank-at-eol

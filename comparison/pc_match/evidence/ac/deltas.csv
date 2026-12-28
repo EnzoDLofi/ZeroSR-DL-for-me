@@ -1,0 +1,302 @@
+condition,reference,psnr,flicker,severe_ppm,matched_luma_rmse,matched_hf_rmse,lost_fraction,worse
+drs/fast/0-47,dlss-rgss,-4.10595,9.366586,12110.1,4.76863,2.234836,0.2029079,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/fast/0-47,fsr4-rgss,-4.40621,9.293884,11969.71,4.862431,2.239229,0.2041838,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/fast/0-47,zero-off,-2.28906,3.92433,7072.077,2.80133,1.355569,0.1136853,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/fast/0-47,zero-rgss,1e-05,-3e-05,-0.51,-1e-05,-9e-06,6e-07,lost_fraction
+drs/fast/12-23,dlss-rgss,-4.48544,10.17497,14413.74,5.4453,2.574938,0.2245096,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/fast/12-23,fsr4-rgss,-4.98961,10.23845,14346.34,5.703154,2.543612,0.2177533,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/fast/12-23,zero-off,-2.38654,4.21676,8567.503,3.079591,1.494954,0.1200975,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/fast/12-23,zero-rgss,0,1e-05,0,0,2e-06,5e-07,flicker matched_hf_rmse lost_fraction
+drs/hold/0-47,dlss-rgss,-3.47942,7.701783,9959.393,3.884833,1.84865,0.1631278,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/hold/0-47,fsr4-rgss,-4.0354,7.837744,10125.66,4.19298,1.873809,0.1675052,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/hold/0-47,zero-off,-1.78047,2.87149,5063.921,2.07604,1.008658,0.083248,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/hold/0-47,zero-rgss,0.01341,-0.03161,-25.01,-0.00189,0.003254,0.0003294,matched_hf_rmse lost_fraction
+drs/hold/12-23,dlss-rgss,-4.14285,8.934847,13994.55,5.020943,2.482282,0.2153244,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/hold/12-23,fsr4-rgss,-4.82593,9.018338,14184.68,5.398445,2.43899,0.2100046,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/hold/12-23,zero-off,-1.84435,3.01816,6477.83,2.3631,1.166889,0.090975,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+drs/hold/12-23,zero-rgss,0.01235,-0.02054,-54.69,-0.00864,0.000407,6.09e-05,matched_hf_rmse lost_fraction
+exposure/fixed/0-23,dlss-rgss,-1.42331,4.499447,3198.885,1.32961,0.981488,0.0744788,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+exposure/fixed/0-23,fsr4-rgss,-2.6618,5.038454,4382.535,2.294914,1.174381,0.0860097,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+exposure/fixed/0-23,zero-off,-1.1876,1.434325,2127.62,1.185966,0.720299,0.0428383,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+exposure/fixed/0-23,zero-rgss,0.06361,-0.213832,-210.926,0.013709,0.010752,-0.0006589,matched_luma_rmse matched_hf_rmse
+exposure/fixed/12-23,dlss-rgss,-0.10586,2.518676,737.807,0.132447,0.28705,0.0369234,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+exposure/fixed/12-23,fsr4-rgss,-1.54701,2.982096,2074.01,1.232444,0.35536,0.0410298,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+exposure/fixed/12-23,zero-off,0.07742,-0.432862,-25.559,0.034867,-0.07933,-0.0125348,matched_luma_rmse
+exposure/fixed/12-23,zero-rgss,0.15776,-0.459186,-429.446,-0.052914,-0.08671,-0.0019029,
+fixed/fixed/0-23,dlss-rgss,-1.96873,5.330078,5514.624,2.040706,1.18013,0.0861494,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+fixed/fixed/0-23,fsr4-rgss,-2.83824,5.722377,6155.217,2.712402,1.284498,0.0854606,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+fixed/fixed/0-23,zero-off,-0.92975,1.135226,2028.296,1.075804,0.636558,0.0369168,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+fixed/fixed/0-23,zero-rgss,0.09308,-0.31534,-280.731,-0.014962,-0.015965,-0.0017813,
+fixed/fixed/12-23,dlss-rgss,-1.46753,3.678126,4319.42,1.468565,0.680325,0.06529609,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+fixed/fixed/12-23,fsr4-rgss,-2.23008,3.969921,4430.298,1.980913,0.61363,0.0539631,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+fixed/fixed/12-23,zero-off,0.13004,-0.66562,-31.427,-0.021163,-0.12801,-0.0078554,
+fixed/fixed/12-23,zero-rgss,0.22292,-0.640653,-584.33,-0.144184,-0.160952,-0.0035745,
+half/fixed/0-23,dlss-rgss,-2.00642,7.217756,8560.992,3.21909,1.136299,0.1078208,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+half/fixed/0-23,fsr4-rgss,-2.33592,6.17672,8634.435,3.40749,1.432795,0.157716,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+half/fixed/0-23,zero-off,-0.52421,0.58246,2852.1,0.76902,0.337429,0.0548739,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+half/fixed/0-23,zero-rgss,0.07704,-0.32636,-413.98,-0.12777,-0.066781,0.0064508,lost_fraction
+half/fixed/12-23,dlss-rgss,-1.77011,5.637499,7209.043,2.607274,1.018583,0.1255806,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+half/fixed/12-23,fsr4-rgss,-2.26161,4.996164,7133.972,2.792892,1.187442,0.1671191,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+half/fixed/12-23,zero-off,0.26805,-1.14963,-147.17,-0.50695,-0.199315,0.0356045,lost_fraction
+half/fixed/12-23,zero-rgss,0.19948,-0.65294,-818.18,-0.33293,-0.179553,0.0090812,lost_fraction
+odd/fixed/0-23,dlss-rgss,-2.29034,6.73212,7724.089,2.950091,1.44335,0.1207928,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+odd/fixed/0-23,fsr4-rgss,-2.92837,6.780915,8161.151,3.435699,1.602574,0.1372093,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+odd/fixed/0-23,zero-off,-0.78735,0.9157,2072.24,1.05928,0.625229,0.0387903,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+odd/fixed/0-23,zero-rgss,0.11065,-0.41776,-683.39,-0.09631,-0.029359,-0.00152,
+odd/fixed/12-23,dlss-rgss,-1.91949,4.927923,6463.681,2.279791,1.114305,0.1156157,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+odd/fixed/12-23,fsr4-rgss,-2.71336,5.072996,6742.142,2.777127,1.192931,0.1174638,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+odd/fixed/12-23,zero-off,0.11687,-1.04661,-735.15,-0.134122,-0.014845,0.0021375,lost_fraction
+odd/fixed/12-23,zero-rgss,0.2626,-0.8586,-1270.21,-0.282762,-0.133837,-0.0047438,
+pan-amd,dlss-rgss,-2.23764,5.960536,4764.178,2.603633,1.426803,0.1050347,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-amd,fsr4-rgss,-2.1446,5.165893,3603.757,2.244201,1.131351,0.0865338,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-amd,gradient-zero-accum,0.48112,-1.18219,-857.165,-0.546116,-0.31477,-0.0166628,
+pan-amd,gradient-zero-center,0.96322,1.684479,-3065.561,-1.066166,-0.354697,-0.0779441,flicker
+pan-amd,gradient-zero-current,0.92184,-2.09032,-2075.979,-1.303426,-0.602563,-0.0688492,
+pan-amd,precision-zero-accum,0.48112,-1.18219,-857.165,-0.546116,-0.31477,-0.0166628,
+pan-amd,precision-zero-center,0.96322,1.684479,-3065.561,-1.066166,-0.354697,-0.0779441,flicker
+pan-amd,precision-zero-current,0.92184,-2.09032,-2075.979,-1.303426,-0.602563,-0.0688492,
+pan-amd,zero-accum,0.48402,-1.18221,-878.223,-0.549226,-0.315857,-0.0165639,
+pan-amd,zero-center,0.96434,1.683946,-3055.681,-1.067726,-0.355554,-0.0779802,flicker
+pan-amd,zero-current,0.92256,-2.0919,-2075.175,-1.304466,-0.603205,-0.0686946,
+pan-bare,dlss-rgss,-2.71565,5.757727,3762.82,2.937657,1.611808,0.1170423,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-bare,fsr4-rgss,-2.02744,4.578566,2450.369,2.0677,1.041976,0.0860116,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-bare,gradient-zero-accum,0.44262,-1.174899,-670.894,-0.47478,-0.249728,-0.0173435,
+pan-bare,gradient-zero-center,0.95951,1.415144,-2073.849,-1.032435,-0.337058,-0.0735946,flicker
+pan-bare,gradient-zero-current,1.04396,-2.268079,-1891.597,-1.366475,-0.660438,-0.0768155,
+pan-bare,precision-zero-accum,0.44262,-1.174899,-670.894,-0.47478,-0.249728,-0.0173435,
+pan-bare,precision-zero-center,0.95951,1.415144,-2073.849,-1.032435,-0.337058,-0.0735946,flicker
+pan-bare,precision-zero-current,1.04396,-2.268079,-1891.597,-1.366475,-0.660438,-0.0768155,
+pan-bare,zero-accum,0.44074,-1.170779,-666.594,-0.472115,-0.24889,-0.0171051,
+pan-bare,zero-center,0.95975,1.413498,-2066.615,-1.032575,-0.337061,-0.0736413,flicker
+pan-bare,zero-current,1.04443,-2.269949,-1894.049,-1.366835,-0.660891,-0.0767371,
+pan-blink,dlss-rgss,-2.25746,5.615292,4670.3,2.588281,1.431228,0.1044496,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-blink,fsr4-rgss,-2.11152,4.72283,3479.979,2.153343,1.134746,0.0888885,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-blink,gradient-zero-accum,0.42522,-1.164783,-929.261,-0.494672,-0.260547,-0.0147151,
+pan-blink,gradient-zero-center,0.91911,1.684688,-3081.355,-1.018427,-0.324362,-0.0798552,flicker
+pan-blink,gradient-zero-current,0.87056,-1.950663,-2046.36,-1.203767,-0.57533,-0.0697087,
+pan-blink,precision-zero-accum,0.42522,-1.164783,-929.261,-0.494672,-0.260547,-0.0147151,
+pan-blink,precision-zero-center,0.91911,1.684688,-3081.355,-1.018427,-0.324362,-0.0798552,flicker
+pan-blink,precision-zero-current,0.87056,-1.950663,-2046.36,-1.203767,-0.57533,-0.0697087,
+pan-blink,zero-accum,0.42436,-1.162553,-928.498,-0.49339,-0.259628,-0.0145118,
+pan-blink,zero-center,0.92028,1.684192,-3071.345,-1.020037,-0.325276,-0.0799006,flicker
+pan-blink,zero-current,0.87129,-1.952233,-2045.878,-1.204837,-0.576018,-0.0695553,
+pan-glass,dlss-rgss,-1.81093,4.351462,3105.629,1.957237,1.14074,0.1115707,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-glass,fsr4-rgss,-1.91406,3.615527,2167.366,1.694238,0.953314,0.0937459,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-glass,gradient-zero-accum,0.40912,-0.993036,-642.12,-0.39529,-0.207097,-0.0128386,
+pan-glass,gradient-zero-center,0.82915,1.518632,-1973.139,-0.763359,-0.252048,-0.0749461,flicker
+pan-glass,gradient-zero-current,0.8594,-1.697509,-1100.823,-0.999989,-0.482393,-0.0709812,
+pan-glass,precision-zero-accum,0.40912,-0.993036,-642.12,-0.39529,-0.207097,-0.0128386,
+pan-glass,precision-zero-center,0.82915,1.518632,-1973.139,-0.763359,-0.252048,-0.0749461,flicker
+pan-glass,precision-zero-current,0.8594,-1.697509,-1100.823,-0.999989,-0.482393,-0.0709812,
+pan-glass,zero-accum,0.41262,-0.995461,-650.077,-0.398324,-0.208839,-0.0129221,
+pan-glass,zero-center,0.83089,1.518133,-1981.578,-0.765394,-0.253156,-0.0749746,flicker
+pan-glass,zero-current,0.86056,-1.699045,-1106.65,-1.001455,-0.483294,-0.0708169,
+pan-grain,dlss-rgss,-2.65928,7.737622,5404.53,3.158384,1.518141,0.118229,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-grain,fsr4-rgss,-2.76696,7.338741,4283.974,3.160109,1.386057,0.0815932,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-grain,gradient-zero-accum,0.82116,-1.94087,-1021.372,-0.7603,-0.388279,-0.0065844,
+pan-grain,gradient-zero-center,1.32399,-0.24254,-3448.194,-1.34441,-0.36303,-0.0414012,
+pan-grain,gradient-zero-current,1.09241,-2.94292,-2248.344,-1.59814,-0.528391,-0.0490304,
+pan-grain,precision-zero-accum,0.82116,-1.94087,-1021.372,-0.7603,-0.388279,-0.0065844,
+pan-grain,precision-zero-center,1.32399,-0.24254,-3448.194,-1.34441,-0.36303,-0.0414012,
+pan-grain,precision-zero-current,1.09241,-2.94292,-2248.344,-1.59814,-0.528391,-0.0490304,
+pan-grain,zero-accum,0.82154,-1.94179,-1022.859,-0.76041,-0.387803,-0.0065176,
+pan-grain,zero-center,1.32399,-0.24255,-3448.034,-1.34441,-0.36303,-0.0414017,
+pan-grain,zero-current,1.09241,-2.94292,-2248.344,-1.59814,-0.528392,-0.0490304,
+pan-hidden,dlss-rgss,-2.31244,5.608912,4693.488,2.632093,1.456001,0.1054582,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-hidden,fsr4-rgss,-2.17083,4.713358,3507.507,2.190744,1.149674,0.0890225,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-hidden,gradient-zero-accum,0.42237,-1.151687,-910.252,-0.49039,-0.26067,-0.0147841,
+pan-hidden,gradient-zero-center,0.94765,1.646,-3130.709,-1.049498,-0.335194,-0.0805402,flicker
+pan-hidden,gradient-zero-current,0.8803,-1.940757,-2044.913,-1.209098,-0.580778,-0.070516,
+pan-hidden,precision-zero-accum,0.42237,-1.151687,-910.252,-0.49039,-0.26067,-0.0147841,
+pan-hidden,precision-zero-center,0.94765,1.646,-3130.709,-1.049498,-0.335194,-0.0805402,flicker
+pan-hidden,precision-zero-current,0.8803,-1.940757,-2044.913,-1.209098,-0.580778,-0.070516,
+pan-hidden,zero-accum,0.42156,-1.149707,-910.011,-0.489184,-0.259863,-0.0146016,
+pan-hidden,zero-center,0.94881,1.645514,-3121.019,-1.051098,-0.336109,-0.0805867,flicker
+pan-hidden,zero-current,0.88103,-1.942327,-2044.431,-1.210168,-0.581468,-0.0703638,
+pan-native,dlss-rgss,-2.22834,5.689885,4701.163,2.584088,1.444784,0.1059856,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-native,fsr4-rgss,-2.0992,4.822613,3513.093,2.171641,1.13541,0.0895011,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-native,gradient-zero-accum,0.42733,-1.181592,-893.173,-0.49117,-0.259574,-0.0140826,
+pan-native,gradient-zero-center,0.9166,1.694646,-3072.873,-1.0147,-0.317043,-0.0778783,flicker
+pan-native,gradient-zero-current,0.89855,-2.113932,-2130.715,-1.25336,-0.577414,-0.0676874,
+pan-native,precision-zero-accum,0.42733,-1.181592,-893.173,-0.49117,-0.259574,-0.0140826,
+pan-native,precision-zero-center,0.9166,1.694646,-3072.873,-1.0147,-0.317043,-0.0778783,flicker
+pan-native,precision-zero-current,0.89855,-2.113932,-2130.715,-1.25336,-0.577414,-0.0676874,
+pan-native,zero-accum,0.4314,-1.183132,-904.426,-0.49568,-0.262496,-0.0139937,
+pan-native,zero-center,0.91775,1.69413,-3062.873,-1.01627,-0.317928,-0.0779185,flicker
+pan-native,zero-current,0.89929,-2.115532,-2129.71,-1.25444,-0.578088,-0.0675338,
+pan-post,dlss-rgss,-2.32272,5.60692,4672.711,2.623419,1.448698,0.1040456,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-post,fsr4-rgss,-2.17016,4.707477,3483.797,2.181346,1.143518,0.0878362,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-post,gradient-zero-accum,0.42566,-1.150763,-906.917,-0.492671,-0.262905,-0.0147453,
+pan-post,gradient-zero-center,0.95223,1.654327,-3118.69,-1.052864,-0.338368,-0.0800649,flicker
+pan-post,gradient-zero-current,0.88472,-1.937153,-2047.928,-1.203854,-0.574215,-0.0693116,
+pan-post,precision-zero-accum,0.42566,-1.150763,-906.917,-0.492671,-0.262905,-0.0147453,
+pan-post,precision-zero-center,0.95223,1.654327,-3118.69,-1.052864,-0.338368,-0.0800649,flicker
+pan-post,precision-zero-current,0.88472,-1.937153,-2047.928,-1.203854,-0.574215,-0.0693116,
+pan-post,zero-accum,0.42488,-1.148833,-906.635,-0.491491,-0.26211,-0.0145585,
+pan-post,zero-center,0.95341,1.653825,-3109.085,-1.054474,-0.339296,-0.0801075,flicker
+pan-post,zero-current,0.88546,-1.938733,-2047.445,-1.204934,-0.574908,-0.0691595,
+pan-shifted,dlss-rgss,-2.27121,5.612177,4704.379,2.605089,1.440187,0.1035801,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-shifted,fsr4-rgss,-2.16184,4.723961,3521.532,2.195353,1.150027,0.0891822,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-shifted,gradient-zero-accum,0.42224,-1.154097,-915.196,-0.491672,-0.258472,-0.0148684,
+pan-shifted,gradient-zero-center,1.0041,1.694996,-3325.019,-1.125566,-0.357552,-0.0831904,flicker
+pan-shifted,gradient-zero-current,0.92538,-2.065997,-2242.638,-1.273356,-0.592793,-0.0706227,
+pan-shifted,precision-zero-accum,0.42224,-1.154097,-915.196,-0.491672,-0.258472,-0.0148684,
+pan-shifted,precision-zero-center,1.0041,1.694996,-3325.019,-1.125566,-0.357552,-0.0831904,flicker
+pan-shifted,precision-zero-current,0.92538,-2.065997,-2242.638,-1.273356,-0.592793,-0.0706227,
+pan-shifted,zero-accum,0.42258,-1.151947,-915.075,-0.491822,-0.258452,-0.0146901,
+pan-shifted,zero-center,1.00526,1.694489,-3314.489,-1.127176,-0.358462,-0.0832336,flicker
+pan-shifted,zero-current,0.92609,-2.067517,-2242.236,-1.274396,-0.593456,-0.0704705,
+pan-soft,dlss-rgss,-0.12619,3.21471,940.153,1.009863,0.121556,-0.0212749,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse
+pan-soft,fsr4-rgss,-0.74763,3.08232,1152.023,0.943991,0.06055,-0.0403106,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse
+pan-soft,gradient-zero-accum,0.12975,-0.015103,-267.489,-0.087907,-0.219852,-0.0226984,
+pan-soft,gradient-zero-center,0.28065,1.321322,-432.34,-0.276636,-0.221402,-0.0636391,flicker
+pan-soft,gradient-zero-current,0.78294,-0.935401,-811.953,-0.685759,-0.654653,-0.0825884,
+pan-soft,precision-zero-accum,0.12975,-0.015103,-267.489,-0.087907,-0.219852,-0.0226984,
+pan-soft,precision-zero-center,0.28065,1.321322,-432.34,-0.276636,-0.221402,-0.0636391,flicker
+pan-soft,precision-zero-current,0.78294,-0.935401,-811.953,-0.685759,-0.654653,-0.0825884,
+pan-soft,zero-accum,0.13208,-0.014962,-264.073,-0.090438,-0.221482,-0.0225819,
+pan-soft,zero-center,0.27957,1.32358,-430.169,-0.275651,-0.22065,-0.0636331,flicker
+pan-soft,zero-current,0.78245,-0.935002,-810.305,-0.685249,-0.654191,-0.0825507,
+pan-sparks,dlss-rgss,-1.62284,3.873416,3913.885,1.984956,1.284574,0.0917344,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-sparks,fsr4-rgss,-1.96194,4.192902,3539.697,2.073733,1.097382,0.0884948,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-sparks,gradient-zero-accum,0.36213,-1.04979,-861.706,-0.416803,-0.207673,-0.011708,
+pan-sparks,gradient-zero-center,0.73884,1.947625,-2722.158,-0.814803,-0.223469,-0.0688912,flicker
+pan-sparks,gradient-zero-current,0.71943,-1.69721,-1726.748,-1.045313,-0.477765,-0.0606183,
+pan-sparks,precision-zero-accum,0.36213,-1.04979,-861.706,-0.416803,-0.207673,-0.011708,
+pan-sparks,precision-zero-center,0.73884,1.947625,-2722.158,-0.814803,-0.223469,-0.0688912,flicker
+pan-sparks,precision-zero-current,0.71943,-1.69721,-1726.748,-1.045313,-0.477765,-0.0606183,
+pan-sparks,zero-accum,0.36354,-1.05045,-866.77,-0.418013,-0.208298,-0.0115911,
+pan-sparks,zero-center,0.73998,1.947063,-2712.028,-0.816393,-0.224347,-0.0689396,flicker
+pan-sparks,zero-current,0.72015,-1.6988,-1726.225,-1.046373,-0.478431,-0.0604822,
+pan-taa,dlss-rgss,-0.15662,2.672679,1586.733,1.068719,0.47611,-0.0208426,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse
+pan-taa,fsr4-rgss,-0.32223,2.494218,1534.73,0.879674,0.43149,-0.0331508,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse
+pan-taa,gradient-zero-accum,0.22457,-0.014523,-296.907,-0.173367,-0.237797,-0.042337,
+pan-taa,gradient-zero-center,0.22282,0.956202,-1790.967,-0.354496,-0.1107,-0.0316229,flicker
+pan-taa,gradient-zero-current,0.56792,-0.754292,-1197.635,-0.546976,-0.507824,-0.1107253,
+pan-taa,precision-zero-accum,0.22457,-0.014523,-296.907,-0.173367,-0.237797,-0.042337,
+pan-taa,precision-zero-center,0.22282,0.956202,-1790.967,-0.354496,-0.1107,-0.0316229,flicker
+pan-taa,precision-zero-current,0.56792,-0.754292,-1197.635,-0.546976,-0.507824,-0.1107253,
+pan-taa,zero-accum,0.22575,-0.013597,-295.902,-0.174886,-0.238653,-0.0423797,
+pan-taa,zero-center,0.22291,0.956308,-1790.123,-0.354647,-0.110762,-0.0316259,flicker
+pan-taa,zero-current,0.5679,-0.75433,-1197.957,-0.546908,-0.507699,-0.1107318,
+pan-tram,dlss-rgss,-2.2275,5.512473,4591.13,2.562144,1.439127,0.1027326,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-tram,fsr4-rgss,-2.00001,4.528106,3352.423,2.040792,1.048288,0.0806492,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-tram,gradient-zero-accum,0.47813,-1.289222,-975.518,-0.543407,-0.292167,-0.0199971,
+pan-tram,gradient-zero-center,1.04657,1.536783,-3259.107,-1.14851,-0.410096,-0.0902296,flicker
+pan-tram,gradient-zero-current,1.04037,-2.287082,-2375.539,-1.39016,-0.678905,-0.0801159,
+pan-tram,precision-zero-accum,0.47813,-1.289222,-975.518,-0.543407,-0.292167,-0.0199971,
+pan-tram,precision-zero-center,1.04657,1.536783,-3259.107,-1.14851,-0.410096,-0.0902296,flicker
+pan-tram,precision-zero-current,1.04037,-2.287082,-2375.539,-1.39016,-0.678905,-0.0801159,
+pan-tram,zero-accum,0.47919,-1.287582,-975.598,-0.544571,-0.292707,-0.0198308,
+pan-tram,zero-center,1.0477,1.536324,-3249.867,-1.15011,-0.41099,-0.0902755,flicker
+pan-tram,zero-current,1.04109,-2.288622,-2374.614,-1.39123,-0.679567,-0.0799208,
+pan-wind,dlss-rgss,-2.6542,5.838726,3808.072,2.912007,1.585674,0.118593,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-wind,fsr4-rgss,-2.09992,4.74604,2560.282,2.163861,1.123003,0.0950495,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+pan-wind,gradient-zero-accum,0.37691,-1.052205,-636.212,-0.412136,-0.205189,-0.0119024,
+pan-wind,gradient-zero-center,0.81145,1.572154,-1928.248,-0.887259,-0.236301,-0.0622826,flicker
+pan-wind,gradient-zero-current,0.89274,-2.093395,-1705.247,-1.220269,-0.554601,-0.0651324,
+pan-wind,precision-zero-accum,0.37691,-1.052205,-636.212,-0.412136,-0.205189,-0.0119024,
+pan-wind,precision-zero-center,0.81145,1.572154,-1928.248,-0.887259,-0.236301,-0.0622826,flicker
+pan-wind,precision-zero-current,0.89274,-2.093395,-1705.247,-1.220269,-0.554601,-0.0651324,
+pan-wind,zero-accum,0.37549,-1.049395,-635.006,-0.409704,-0.203781,-0.0115347,
+pan-wind,zero-center,0.81172,1.570503,-1919.688,-0.887399,-0.236319,-0.0623276,flicker
+pan-wind,zero-current,0.89321,-2.095255,-1707.939,-1.220609,-0.55507,-0.0650741,
+station-brake,dlss-rgss,-1.7264,5.228777,3376.977,1.961512,1.09855,0.102507,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-brake,fsr4-rgss,-1.51264,4.703723,2454.185,1.60863,0.830874,0.0793158,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-brake,gradient-zero-accum,0.32059,-0.589532,-679.294,-0.341463,-0.217316,-0.0090187,
+station-brake,gradient-zero-center,1.30606,-0.315395,-3360.702,-1.513167,-0.731755,-0.1016405,
+station-brake,gradient-zero-current,1.26126,-2.64203,-2459.652,-1.668327,-0.892286,-0.0903642,
+station-brake,precision-zero-accum,0.32059,-0.589532,-679.294,-0.341463,-0.217316,-0.0090187,
+station-brake,precision-zero-center,1.30606,-0.315395,-3360.702,-1.513167,-0.731755,-0.1016405,
+station-brake,precision-zero-current,1.26126,-2.64203,-2459.652,-1.668327,-0.892286,-0.0903642,
+station-brake,zero-accum,0.31691,-0.58612,-686.809,-0.336681,-0.214862,-0.0080995,
+station-brake,zero-center,1.30613,-0.316578,-3352.986,-1.513467,-0.731751,-0.1016952,
+station-brake,zero-current,1.26163,-2.64303,-2455.071,-1.668987,-0.892999,-0.0904535,
+station-cut,dlss-rgss,-0.15141,2.056339,1006.06,0.357805,0.352156,0.0407477,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-cut,fsr4-rgss,-0.98012,2.404111,1560.169,0.964969,0.406175,0.0454079,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-cut,gradient-zero-accum,0.16381,-0.395494,-346.057,-0.123881,-0.068161,0.0015371,lost_fraction
+station-cut,gradient-zero-center,0.39251,-1.021759,-1168.66,-0.353589,-0.133844,-0.0433855,
+station-cut,gradient-zero-current,0.24323,-0.381691,-65.506,-0.359434,-0.212229,-0.0421221,
+station-cut,precision-zero-accum,0.16381,-0.395494,-346.057,-0.123881,-0.068161,0.0015371,lost_fraction
+station-cut,precision-zero-center,0.39251,-1.021759,-1168.66,-0.353589,-0.133844,-0.0433855,
+station-cut,precision-zero-current,0.24323,-0.381691,-65.506,-0.359434,-0.212229,-0.0421221,
+station-cut,zero-accum,0.16293,-0.395063,-341.556,-0.122876,-0.067543,0.0015897,lost_fraction
+station-cut,zero-center,0.3906,-1.018983,-1160.06,-0.351553,-0.132579,-0.0434298,
+station-cut,zero-current,0.24136,-0.378942,-65.104,-0.357386,-0.211271,-0.0418952,
+station-pan,dlss-rgss,-2.21688,5.598375,4680.066,2.567627,1.425642,0.1047295,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-pan,fsr4-rgss,-2.08368,4.702973,3505.177,2.145049,1.128272,0.0893294,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-pan,gradient-zero-accum,0.4167,-1.166519,-928.216,-0.483166,-0.254233,-0.0149913,
+station-pan,gradient-zero-center,0.9046,1.690914,-3082.847,-1.005106,-0.313401,-0.079628,flicker
+station-pan,gradient-zero-current,0.8936,-2.110979,-2150.808,-1.242266,-0.575377,-0.0692202,
+station-pan,precision-zero-accum,0.4167,-1.166519,-928.216,-0.483166,-0.254233,-0.0149913,
+station-pan,precision-zero-center,0.9046,1.690914,-3082.847,-1.005106,-0.313401,-0.079628,flicker
+station-pan,precision-zero-current,0.8936,-2.110979,-2150.808,-1.242266,-0.575377,-0.0692202,
+station-pan,zero-accum,0.41761,-1.164409,-925.001,-0.484006,-0.254502,-0.0148105,
+station-pan,zero-center,0.90576,1.690407,-3072.317,-1.006716,-0.314311,-0.0796712,flicker
+station-pan,zero-current,0.89434,-2.112549,-2150.406,-1.243346,-0.576064,-0.0690676,
+station-still,dlss-rgss,0.30498,0.2098786,-50.717,0.012827,0.145516,0.00668562,flicker matched_luma_rmse matched_hf_rmse lost_fraction
+station-still,fsr4-rgss,1.04091,0.109196,-858.0082,-0.554412,-0.089495,-0.00520982,flicker
+station-still,gradient-zero-accum,0.74817,-1.069814,-285.2527,-0.326728,-0.135094,-0.00644106,
+station-still,gradient-zero-center,6.32124,0.7443039,-8777.046,-5.352963,-2.736603,-0.2434444,flicker
+station-still,gradient-zero-current,6.41908,-11.54833,-8055.596,-5.743043,-3.004663,-0.2250626,
+station-still,precision-zero-accum,0.74817,-1.069814,-285.2527,-0.326728,-0.135094,-0.00644106,
+station-still,precision-zero-center,6.32124,0.7443039,-8777.046,-5.352963,-2.736603,-0.2434444,flicker
+station-still,precision-zero-current,6.41908,-11.54833,-8055.596,-5.743043,-3.004663,-0.2250626,
+station-still,zero-accum,0.74123,-1.073282,-286.1771,-0.32164,-0.132429,-0.00645998,
+station-still,zero-center,6.32104,0.744304,-8776.564,-5.351873,-2.735977,-0.2434742,flicker
+station-still,zero-current,6.41923,-11.54945,-8048.121,-5.743113,-3.004805,-0.2253494,
+station-turn,dlss-rgss,-1.84718,3.168736,3364.157,2.089009,1.305409,0.1087994,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-turn,fsr4-rgss,-2.63521,3.802694,3604.882,2.381542,1.071673,0.105633,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-turn,gradient-zero-accum,0.22615,-0.546102,-518.703,-0.191172,-0.10921,0.0014728,lost_fraction
+station-turn,gradient-zero-center,0.4108,-0.883598,-1091.017,-0.365297,-0.121384,-0.0425785,
+station-turn,gradient-zero-current,0.28872,-0.556729,-118.715,-0.424111,-0.235326,-0.0383151,
+station-turn,precision-zero-accum,0.22615,-0.546102,-518.703,-0.191172,-0.10921,0.0014728,lost_fraction
+station-turn,precision-zero-center,0.4108,-0.883598,-1091.017,-0.365297,-0.121384,-0.0425785,
+station-turn,precision-zero-current,0.28872,-0.556729,-118.715,-0.424111,-0.235326,-0.0383151,
+station-turn,zero-accum,0.22797,-0.545177,-518.663,-0.193057,-0.110229,0.0014141,lost_fraction
+station-turn,zero-center,0.40999,-0.881987,-1089.048,-0.364455,-0.120849,-0.0426112,
+station-turn,zero-current,0.28806,-0.555908,-119.84,-0.423384,-0.235124,-0.0382903,
+station-walk,dlss-rgss,-1.68503,3.960943,5726.715,1.90836,0.996989,0.1005256,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-walk,fsr4-rgss,-2.58731,4.262797,6127.749,2.498538,1.067862,0.1016016,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+station-walk,gradient-zero-accum,0.23456,-0.775423,-906.517,-0.241515,-0.141017,-0.006358,
+station-walk,gradient-zero-center,0.35463,-1.488533,-1917.277,-0.392256,-0.198622,-0.0690009,
+station-walk,gradient-zero-current,0.19259,-0.838523,-446.406,-0.322659,-0.145528,-0.0299054,
+station-walk,precision-zero-accum,0.23456,-0.775423,-906.517,-0.241515,-0.141017,-0.006358,
+station-walk,precision-zero-center,0.35463,-1.488533,-1917.277,-0.392256,-0.198622,-0.0690009,
+station-walk,precision-zero-current,0.19259,-0.838523,-446.406,-0.322659,-0.145528,-0.0299054,
+station-walk,zero-accum,0.23594,-0.777333,-904.347,-0.243028,-0.141902,-0.0063995,
+station-walk,zero-center,0.35488,-1.488833,-1910.927,-0.392497,-0.198739,-0.0690317,
+station-walk,zero-current,0.19246,-0.838103,-451.349,-0.322673,-0.145955,-0.0296689,
+turbine-pan,dlss-rgss,-1.86638,4.211141,5038.875,2.535712,1.375421,0.1095223,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+turbine-pan,fsr4-rgss,-2.61764,4.179027,5525.147,2.965572,0.948457,0.0925899,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+turbine-pan,gradient-zero-accum,0.8942156,-1.57976,-2129.169,-1.220471,-0.5433284,-0.02005289,
+turbine-pan,gradient-zero-center,0.9272585,-1.76772,-4760.574,-1.24688,-0.5928155,-0.06031198,
+turbine-pan,gradient-zero-current,0.6894094,-2.031792,-2197.935,-1.145387,-0.6180968,-0.04602243,
+turbine-pan,precision-zero-accum,0.8942156,-1.57976,-2129.169,-1.220471,-0.5433284,-0.02005289,
+turbine-pan,precision-zero-center,0.9272585,-1.76772,-4760.574,-1.24688,-0.5928155,-0.06031198,
+turbine-pan,precision-zero-current,0.6894094,-2.031792,-2197.935,-1.145387,-0.6180968,-0.04602243,
+turbine-pan,zero-accum,0.89711,-1.580648,-2128.498,-1.22322,-0.544729,-0.0199197,
+turbine-pan,zero-center,0.92348,-1.764198,-4722.958,-1.24082,-0.589557,-0.0603786,
+turbine-pan,zero-current,0.68647,-2.024198,-2188.448,-1.14086,-0.616844,-0.0457788,
+turbine-still,dlss-rgss,0.16147,0.4331462,336.349,0.108869,0.290403,0.0065579,flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+turbine-still,fsr4-rgss,0.55613,0.321906,-1144.235,-0.349625,-0.040793,0.00523882,flicker lost_fraction
+turbine-still,gradient-zero-accum,0.4533899,-1.564081,-242.0195,-0.2654914,-0.1670104,-0.006448753,
+turbine-still,gradient-zero-center,5.403754,1.051836,-11920.92,-5.69729,-2.599093,-0.2152604,flicker
+turbine-still,gradient-zero-current,5.151396,-12.7119,-10282.93,-5.585508,-2.586155,-0.1755293,
+turbine-still,precision-zero-accum,0.4533899,-1.564081,-242.0195,-0.2654914,-0.1670104,-0.006448753,
+turbine-still,precision-zero-center,5.403754,1.051836,-11920.92,-5.69729,-2.599093,-0.2152604,flicker
+turbine-still,precision-zero-current,5.151396,-12.7119,-10282.93,-5.585508,-2.586155,-0.1755293,
+turbine-still,zero-accum,0.46958,-1.579687,-255.415,-0.277575,-0.172616,-0.00653914,
+turbine-still,zero-center,5.39681,1.051836,-11916.9,-5.686704,-2.592254,-0.2154344,flicker
+turbine-still,zero-current,5.14511,-12.70648,-10272.55,-5.576554,-2.582557,-0.1735571,
+turbine-walk,dlss-rgss,-1.39589,3.968557,3936.056,1.938228,1.089961,0.092904,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+turbine-walk,fsr4-rgss,-2.14273,3.932686,4611.545,2.525993,0.942531,0.0891657,psnr flicker severe_ppm matched_luma_rmse matched_hf_rmse lost_fraction
+turbine-walk,gradient-zero-accum,0.3758261,-1.168408,-1334.568,-0.4819951,-0.3218469,-0.007092515,
+turbine-walk,gradient-zero-center,0.649975,-2.437033,-2691.128,-0.8546405,-0.352646,-0.04660077,
+turbine-walk,gradient-zero-current,0.4884689,-1.694567,-1225.057,-0.827323,-0.3233179,-0.04120613,
+turbine-walk,precision-zero-accum,0.3758261,-1.168408,-1334.568,-0.4819951,-0.3218469,-0.007092515,
+turbine-walk,precision-zero-center,0.649975,-2.437033,-2691.128,-0.8546405,-0.352646,-0.04660077,
+turbine-walk,precision-zero-current,0.4884689,-1.694567,-1225.057,-0.827323,-0.3233179,-0.04120613,
+turbine-walk,zero-accum,0.37611,-1.16831,-1315.37,-0.48207,-0.321588,-0.0070518,
+turbine-walk,zero-center,0.64669,-2.42925,-2610.42,-0.84953,-0.349486,-0.0466993,
+turbine-walk,zero-current,0.48493,-1.68857,-1226.4,-0.82241,-0.322046,-0.0404765,
