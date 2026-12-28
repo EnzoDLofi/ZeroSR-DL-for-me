@@ -1,0 +1,109 @@
+{
+  "comparator_sha256": "09379964fba02a19a7b7702ae2af473a35ffa07c0ba569ed9c4882c8272fd62e",
+  "controllers": {
+    "control": {
+      "captures": {
+        "turbine-pan": {
+          "image_sha256": "b21975af7f2b7d7258a37f2185f6d85f2c7ed3a7cd81fe5ef844222ddc2f237a",
+          "report_sha256": "cd6c2e256ea8a922de0f3083ef2aa4e2eb3d296ca84388492bc8f9a274f28ae1"
+        },
+        "turbine-still": {
+          "image_sha256": "4214a93090b0c8d729a71845b7f96e234335c8925db59db531dd2759d3a9bb71",
+          "report_sha256": "5c6524942c7b8805b7a2d7b72cbfe1415c5ea20cbfd5135ecc2b53c8f60e8553"
+        },
+        "turbine-walk": {
+          "image_sha256": "e0702027bbd3704ab83bc6cbbd87e089ec6f47e38c297cefee5cd9651b6bb036",
+          "report_sha256": "b356f1bff3b2a7d42626ee7241f7b963e4967027871b43a93723d9407add0e68"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": false,
+        "sharp": 0.0
+      },
+      "zero_sha256": "bba27e6fba0dd8c3b335822b87fceccbe70a9505bdfa50518da58e19d3543c67"
+    },
+    "preview": {
+      "captures": {
+        "turbine-pan": {
+          "image_sha256": "6766858ef0ce32de72feb7ccd16df257f6cfbad78ab134de9a81fa3cd779c572",
+          "report_sha256": "9b448b1bd24c15b8ec47dd390b6afa8930ca4f1b9113f299ca42e006a82c87ba"
+        },
+        "turbine-still": {
+          "image_sha256": "ff7550c4cbfbec816e08ab1a93655e02c8bdd8d22fa8de34c2a3e4fa7a89c0ae",
+          "report_sha256": "e1ff24709bda2ea4536e4ccf054debde4497c297dc1d7d0e1d1969d2dc5e937d"
+        },
+        "turbine-walk": {
+          "image_sha256": "6ea90f7d86647b0aab2ec413e270935800d4cc5d2f03c2ae7c4a2e67e7b4de3d",
+          "report_sha256": "ceb10431390e35738ae92eb09387eab8417f97678478b00caf995a372a7ad6d5"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": true,
+        "sharp": 0.0
+      },
+      "zero_sha256": "bba27e6fba0dd8c3b335822b87fceccbe70a9505bdfa50518da58e19d3543c67"
+    },
+    "r6": {
+      "captures": {
+        "turbine-pan": {
+          "image_sha256": "346c077c580396a20541ed63c38793c57a8bd88a9976c8d9bcd59ee3c6507405",
+          "report_sha256": "fd071e612b64cdccdc1c3e6e69c44167270dde707fade74d238a65e27b16718f"
+        },
+        "turbine-still": {
+          "image_sha256": "4214a93090b0c8d729a71845b7f96e234335c8925db59db531dd2759d3a9bb71",
+          "report_sha256": "8ec853353a6be4a899d9f80d7f24035a92ec2c062a9a0b5c4ab641d78466a08e"
+        },
+        "turbine-walk": {
+          "image_sha256": "20ac996fd2efb940b2d9ff26a4c319ffbe67ccd3d8b7d7c74db0cd99fcb90733",
+          "report_sha256": "3c30909c01535492475d7f6a87ef7e6a9ee907d75131ce55469b58acee1e0083"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": false,
+        "sharp": 0.0
+      },
+      "zero_sha256": "00977d6810e1379f38068f2f8d1bb7d4b87bea72d892211adf29d4c9fc7d8538"
+    },
+    "refit": {
+      "captures": {
+        "turbine-pan": {
+          "image_sha256": "fce58305a5a0e9c84832188b5f1a0981a78fa5002af836fc811a861f241a210f",
+          "report_sha256": "6d16eaa63557eaac7c13eaaa904379e315e32130c98787718c323f9a86bc1190"
+        },
+        "turbine-still": {
+          "image_sha256": "550cb349624da353d5d3fa5126a191dc7460c509fdf392333330f5a2d6db0db0",
+          "report_sha256": "3cfdf4c45cb0cbdb55fc7eeaa7957ff13e4b926e28eb02b0e4dd35ad02748beb"
+        },
+        "turbine-walk": {
+          "image_sha256": "9a7efcc2dc995621a3560b45d85e9d2dc7c0548909224544f88905d068819c7d",
+          "report_sha256": "334d562946360efe85df03d76c4da15c244273f62ac69ecb71248b85477a7b35"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": false,
+        "sharp": 0.0
+      },
+      "zero_sha256": "731b149a324134490925f2316d2d4b819c5c10d3f38ce093c8b5c6dedfbc70bd"
+    }
+  },
+  "driver": {
+    "clips.py": "9ff352910851912417ace41124464859c9b88967cdc4863fab71ed12593d09c2",
+    "cycles_capture.py": "fbcefd0fb37ff50682b742005537430025cc7b19d29a8af48e373d2eb0b76175",
+    "measure.py": "de4f1280770b4a150717082b0b3ed549a0fa560ab843d911af2c86c1c8c75261",
+    "phase.py": "a8564541f5eb9f7b6bd225a4f907c493f2168bfb902e47449d2324fd285a0c6a",
+    "previous.py": "c105b81c4c14e68f7e68a8ce450308607f13fd42372e886aacb7c8aabc7d7a0e",
+    "run.py": "df48495c6f45ec4a29a8934fb70c1423ee31aebc3c54c0e2144fd11a8909fedb"
+  },
+  "phase_sha256": "69d588ca44e103e68a1b5afa5d932a3586de5c89f1112eb0445d5916c2852aac",
+  "predecessor_index_sha256": "c6002cc1b6c3358e7a4d33746a3832bd61e6444cc50812bfaa9c1f3e9a19bab9",
+  "schema": 1,
+  "tables": {
+    "cycles.csv": "b88e43d4efcbe0c1c6f030adc43f4de0a53168ca1b6c8f43d6d787c353ddf075",
+    "quality.csv": "69014370c3adbd4def5496e003098a68c4670899308b6739d4657746b3bd1068",
+    "windows.csv": "878c2dbf3a68c8bf2ce307d5750e319cc20e91e13081d9b680d15bfd14834d7f"
+  }
+}

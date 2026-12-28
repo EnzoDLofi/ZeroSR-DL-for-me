@@ -1,0 +1,814 @@
+{
+  "captures": {
+    "pan-amd": {
+      "zero-accum": {
+        "display": "0c09264cea411252c2ad795986b1f6511636907f7d1e68c30c4a73013cd38449",
+        "quality": {
+          "flicker": "11.45357",
+          "lost_fraction": "0.2302307",
+          "matched_hf_rmse": "6.467956",
+          "matched_luma_rmse": "10.25309",
+          "psnr": "27.99848",
+          "severe_ppm": "8170.734"
+        }
+      },
+      "zero-center": {
+        "display": "d6e5a7daca60d1dd3c44b5cb56d0bba9ccfa19f2bd057ad936a1b75887db43de",
+        "quality": {
+          "flicker": "8.586901",
+          "lost_fraction": "0.291512",
+          "matched_hf_rmse": "6.507883",
+          "matched_luma_rmse": "10.77314",
+          "psnr": "27.51638",
+          "severe_ppm": "10379.13"
+        }
+      },
+      "zero-current": {
+        "display": "6929c240e8fe4d737cb70797afae95b7372f3192d650b5ed288dcbfef90f8342",
+        "quality": {
+          "flicker": "12.3617",
+          "lost_fraction": "0.2824171",
+          "matched_hf_rmse": "6.755749",
+          "matched_luma_rmse": "11.0104",
+          "psnr": "27.55776",
+          "severe_ppm": "9389.548"
+        }
+      }
+    },
+    "pan-bare": {
+      "zero-accum": {
+        "display": "875631730627999a020ce1b3b55389af8c52cc851ccb18dc51a1e9ce678dd5a6",
+        "quality": {
+          "flicker": "10.62218",
+          "lost_fraction": "0.2272718",
+          "matched_hf_rmse": "6.185514",
+          "matched_luma_rmse": "9.766095",
+          "psnr": "28.61905",
+          "severe_ppm": "6125.86"
+        }
+      },
+      "zero-center": {
+        "display": "f74b9eecc3a2bf9a1b4d4cf945dcc2805f293bff131e2edc86e8c8565d7ff382",
+        "quality": {
+          "flicker": "8.032137",
+          "lost_fraction": "0.2835229",
+          "matched_hf_rmse": "6.272844",
+          "matched_luma_rmse": "10.32375",
+          "psnr": "28.10216",
+          "severe_ppm": "7528.815"
+        }
+      },
+      "zero-current": {
+        "display": "d2576b2293576ea2c2725459ec2c0718f8611eaad089fc087f737d5cb5167120",
+        "quality": {
+          "flicker": "11.71536",
+          "lost_fraction": "0.2867438",
+          "matched_hf_rmse": "6.596224",
+          "matched_luma_rmse": "10.65779",
+          "psnr": "28.01771",
+          "severe_ppm": "7346.563"
+        }
+      }
+    },
+    "pan-blink": {
+      "zero-accum": {
+        "display": "ff0335ce263ae21fd42f0322168751bd5e184ad69965841ccb36104528f97656",
+        "quality": {
+          "flicker": "11.03301",
+          "lost_fraction": "0.2252435",
+          "matched_hf_rmse": "6.296269",
+          "matched_luma_rmse": "9.918245",
+          "psnr": "28.28575",
+          "severe_ppm": "7952.956"
+        }
+      },
+      "zero-center": {
+        "display": "fc3129be3dbbad279bde61c0421538515f4116bce437c529bb1ba218bdf955e4",
+        "quality": {
+          "flicker": "8.183539",
+          "lost_fraction": "0.2903836",
+          "matched_hf_rmse": "6.360084",
+          "matched_luma_rmse": "10.442",
+          "psnr": "27.79186",
+          "severe_ppm": "10105.05"
+        }
+      },
+      "zero-current": {
+        "display": "4fea2b107585a4911baa8cd26106db15551d039b4e8b4386dd82dd474c5b5c55",
+        "quality": {
+          "flicker": "11.81889",
+          "lost_fraction": "0.2802371",
+          "matched_hf_rmse": "6.611052",
+          "matched_luma_rmse": "10.62734",
+          "psnr": "27.84041",
+          "severe_ppm": "9070.055"
+        }
+      }
+    },
+    "pan-glass": {
+      "zero-accum": {
+        "display": "16661c00413b4625f9ba58189ddd0226815375cc9faa6e820aa8add90160e7aa",
+        "quality": {
+          "flicker": "9.085146",
+          "lost_fraction": "0.2307233",
+          "matched_hf_rmse": "5.189618",
+          "matched_luma_rmse": "8.165656",
+          "psnr": "29.93292",
+          "severe_ppm": "5282.962"
+        }
+      },
+      "zero-center": {
+        "display": "ccd416b9f36bd2cffec20ab148cdab62a2f8bf82971d1ede47a1b346b125b304",
+        "quality": {
+          "flicker": "6.573478",
+          "lost_fraction": "0.2928308",
+          "matched_hf_rmse": "5.234569",
+          "matched_luma_rmse": "8.533725",
+          "psnr": "29.51289",
+          "severe_ppm": "6613.981"
+        }
+      },
+      "zero-current": {
+        "display": "99ab7c39c622267bcc72254564ec949179d5e461032938d12531bca5b2029ef7",
+        "quality": {
+          "flicker": "9.789619",
+          "lost_fraction": "0.2888659",
+          "matched_hf_rmse": "5.464914",
+          "matched_luma_rmse": "8.770355",
+          "psnr": "29.48264",
+          "severe_ppm": "5741.665"
+        }
+      }
+    },
+    "pan-grain": {
+      "zero-accum": {
+        "display": "9719bea9094f2e4b1e7822d16e2eda6324298cc5dd704ac7b4d7aa7e25d4ed04",
+        "quality": {
+          "flicker": "14.3551",
+          "lost_fraction": "0.2366132",
+          "matched_hf_rmse": "7.191149",
+          "matched_luma_rmse": "11.88111",
+          "psnr": "26.41413",
+          "severe_ppm": "9209.788"
+        }
+      },
+      "zero-center": {
+        "display": "5790478a1ce2aafcd08d0f56953a058cf43c305a16b0dc89b979b2217f9a61f7",
+        "quality": {
+          "flicker": "12.65677",
+          "lost_fraction": "0.27143",
+          "matched_hf_rmse": "7.1659",
+          "matched_luma_rmse": "12.46522",
+          "psnr": "25.9113",
+          "severe_ppm": "11636.61"
+        }
+      },
+      "zero-current": {
+        "display": "cf84dff78dabab06cb2b0bcdcd15834f37c1db599b8c3bb9f39717cd3ce264d3",
+        "quality": {
+          "flicker": "15.35715",
+          "lost_fraction": "0.2790592",
+          "matched_hf_rmse": "7.331261",
+          "matched_luma_rmse": "12.71895",
+          "psnr": "26.14288",
+          "severe_ppm": "10436.76"
+        }
+      }
+    },
+    "pan-hidden": {
+      "zero-accum": {
+        "display": "5ad0d0ed779a8db0efba532bdbd67bf8663c36f1ad3b8873264c4e677e41ca6f",
+        "quality": {
+          "flicker": "10.97505",
+          "lost_fraction": "0.2236515",
+          "matched_hf_rmse": "6.266176",
+          "matched_luma_rmse": "9.839442",
+          "psnr": "28.34945",
+          "severe_ppm": "7791.803"
+        }
+      },
+      "zero-center": {
+        "display": "b0fbeb8cfde2159123cf3c87cf90a19803301b4e206a70bbe6b373c63c17a697",
+        "quality": {
+          "flicker": "8.177363",
+          "lost_fraction": "0.2894076",
+          "matched_hf_rmse": "6.3407",
+          "matched_luma_rmse": "10.39855",
+          "psnr": "27.82417",
+          "severe_ppm": "10012.26"
+        }
+      },
+      "zero-current": {
+        "display": "5ad9c57738339254989557461a2be5214995e8438026d3d3a9bc1648f2037e50",
+        "quality": {
+          "flicker": "11.76412",
+          "lost_fraction": "0.2793834",
+          "matched_hf_rmse": "6.586284",
+          "matched_luma_rmse": "10.55815",
+          "psnr": "27.89152",
+          "severe_ppm": "8926.464"
+        }
+      }
+    },
+    "pan-native": {
+      "zero-accum": {
+        "display": "f1e14d57988c69648589b1d18dd4886c482af4fdf08f042321c84bdd90331363",
+        "quality": {
+          "flicker": "11.13484",
+          "lost_fraction": "0.2281591",
+          "matched_hf_rmse": "6.35965",
+          "matched_luma_rmse": "10.05837",
+          "psnr": "28.16924",
+          "severe_ppm": "8133.64"
+        }
+      },
+      "zero-center": {
+        "display": "1d1a04745887c9fa81cb732dcc17cdb8093a6ec11eed99945fb694735d2bdc8f",
+        "quality": {
+          "flicker": "8.258602",
+          "lost_fraction": "0.2919548",
+          "matched_hf_rmse": "6.417119",
+          "matched_luma_rmse": "10.5819",
+          "psnr": "27.67997",
+          "severe_ppm": "10313.34"
+        }
+      },
+      "zero-current": {
+        "display": "b697d2b1429df0037661aff6d520f42af61aa7fc74438430671943ba27fad4d3",
+        "quality": {
+          "flicker": "12.06718",
+          "lost_fraction": "0.2817639",
+          "matched_hf_rmse": "6.67749",
+          "matched_luma_rmse": "10.82056",
+          "psnr": "27.69802",
+          "severe_ppm": "9371.182"
+        }
+      }
+    },
+    "pan-post": {
+      "zero-accum": {
+        "display": "3eac4d2620a56cfe5bf1c095c09404e3c9d5f61a6fca95b899e3e96134bb167f",
+        "quality": {
+          "flicker": "10.9579",
+          "lost_fraction": "0.2201056",
+          "matched_hf_rmse": "6.236302",
+          "matched_luma_rmse": "9.812707",
+          "psnr": "28.37516",
+          "severe_ppm": "7757.443"
+        }
+      },
+      "zero-center": {
+        "display": "b4a9cf1ede86f81ba5efbd50cade1702fbb99cc4e020d2356b52d5204e3a5ae3",
+        "quality": {
+          "flicker": "8.15281",
+          "lost_fraction": "0.2854252",
+          "matched_hf_rmse": "6.311765",
+          "matched_luma_rmse": "10.3729",
+          "psnr": "27.84859",
+          "severe_ppm": "9969.216"
+        }
+      },
+      "zero-current": {
+        "display": "fb494cdf0658c6067259da0d50897d0daffeb223362fb3c94130f67e60e203c7",
+        "quality": {
+          "flicker": "11.74429",
+          "lost_fraction": "0.2746719",
+          "matched_hf_rmse": "6.547612",
+          "matched_luma_rmse": "10.52389",
+          "psnr": "27.9161",
+          "severe_ppm": "8898.454"
+        }
+      }
+    },
+    "pan-shifted": {
+      "zero-accum": {
+        "display": "0f632b286ee28ff888168588284a9af4d119f0f2089ea420c5387f17e8fc850a",
+        "quality": {
+          "flicker": "11.01128",
+          "lost_fraction": "0.2241163",
+          "matched_hf_rmse": "6.300593",
+          "matched_luma_rmse": "9.897566",
+          "psnr": "28.30722",
+          "severe_ppm": "7886.767"
+        }
+      },
+      "zero-center": {
+        "display": "6a8c4f8c46704256ab6640c97456c4deb0d55be08a315aff562e2f4b36e833bc",
+        "quality": {
+          "flicker": "8.162187",
+          "lost_fraction": "0.2924383",
+          "matched_hf_rmse": "6.399673",
+          "matched_luma_rmse": "10.53146",
+          "psnr": "27.72536",
+          "severe_ppm": "10296.59"
+        }
+      },
+      "zero-current": {
+        "display": "a0e3ed642959124b0b86e9ec3fb2c854cb44ac8ae514a45115287f979a85d741",
+        "quality": {
+          "flicker": "11.92318",
+          "lost_fraction": "0.2798706",
+          "matched_hf_rmse": "6.634914",
+          "matched_luma_rmse": "10.67925",
+          "psnr": "27.80408",
+          "severe_ppm": "9214.209"
+        }
+      }
+    },
+    "pan-soft": {
+      "zero-accum": {
+        "display": "ce0d9fd0997e2c97e7ba9100aca1f7977822aa6753fe04f8cb9122072d4db3b9",
+        "quality": {
+          "flicker": "6.964706",
+          "lost_fraction": "0.1655724",
+          "matched_hf_rmse": "5.398618",
+          "matched_luma_rmse": "7.329445",
+          "psnr": "30.85755",
+          "severe_ppm": "3525.551"
+        }
+      },
+      "zero-center": {
+        "display": "23c2941490779c81bfcb3f305b7e07066a2004ef533e9221f0d70177aef660d5",
+        "quality": {
+          "flicker": "5.628281",
+          "lost_fraction": "0.2065131",
+          "matched_hf_rmse": "5.400168",
+          "matched_luma_rmse": "7.518174",
+          "psnr": "30.70665",
+          "severe_ppm": "3690.402"
+        }
+      },
+      "zero-current": {
+        "display": "ab2a3abc7083e26f1936d8063b52951f269b2522f41d2cd03329ae6343d22291",
+        "quality": {
+          "flicker": "7.885004",
+          "lost_fraction": "0.2254624",
+          "matched_hf_rmse": "5.833419",
+          "matched_luma_rmse": "7.927297",
+          "psnr": "30.20436",
+          "severe_ppm": "4070.015"
+        }
+      }
+    },
+    "pan-sparks": {
+      "zero-accum": {
+        "display": "b9e9cc02fd2c9c7f3c0da5295d9428525f3f1a19f138c5867e240a447ea26d79",
+        "quality": {
+          "flicker": "11.56382",
+          "lost_fraction": "0.2318947",
+          "matched_hf_rmse": "6.54252",
+          "matched_luma_rmse": "10.29601",
+          "psnr": "27.97634",
+          "severe_ppm": "8830.978"
+        }
+      },
+      "zero-center": {
+        "display": "9fad9da591e9ebe4706e8176ead4b67c8ed5db40d7035a5fad0b83d62b257c51",
+        "quality": {
+          "flicker": "8.566405",
+          "lost_fraction": "0.2890779",
+          "matched_hf_rmse": "6.558316",
+          "matched_luma_rmse": "10.69401",
+          "psnr": "27.59963",
+          "severe_ppm": "10691.43"
+        }
+      },
+      "zero-current": {
+        "display": "f10ddd60caf5273935960e729b066c8485bf841e29bf36807f86cbcf8f2b49c3",
+        "quality": {
+          "flicker": "12.21124",
+          "lost_fraction": "0.280805",
+          "matched_hf_rmse": "6.812612",
+          "matched_luma_rmse": "10.92452",
+          "psnr": "27.61904",
+          "severe_ppm": "9696.02"
+        }
+      }
+    },
+    "pan-taa": {
+      "zero-accum": {
+        "display": "cccf1207e89b193a2a2e48cc5b125c7a2327e82491cad172202ac95ccd97e20f",
+        "quality": {
+          "flicker": "6.48298",
+          "lost_fraction": "0.2573133",
+          "matched_hf_rmse": "6.335452",
+          "matched_luma_rmse": "9.290468",
+          "psnr": "28.59769",
+          "severe_ppm": "5618.811"
+        }
+      },
+      "zero-center": {
+        "display": "ebfd5659d892311df36e23e580412a313a43560b6c1ff8d101ce6efcfda5b0b2",
+        "quality": {
+          "flicker": "5.512255",
+          "lost_fraction": "0.2465992",
+          "matched_hf_rmse": "6.208355",
+          "matched_luma_rmse": "9.471597",
+          "psnr": "28.59944",
+          "severe_ppm": "7112.871"
+        }
+      },
+      "zero-current": {
+        "display": "66f70116c9635b6a9415b54a05b18e55b68203659d91cbda41f4b0ed5bc227c2",
+        "quality": {
+          "flicker": "7.222749",
+          "lost_fraction": "0.3257016",
+          "matched_hf_rmse": "6.605479",
+          "matched_luma_rmse": "9.664077",
+          "psnr": "28.25434",
+          "severe_ppm": "6519.539"
+        }
+      }
+    },
+    "pan-tram": {
+      "zero-accum": {
+        "display": "d4198e5f97514ec93c9fe69b11dfd96b5c38405e6d43ebb019788f38c9f20d03",
+        "quality": {
+          "flicker": "10.91617",
+          "lost_fraction": "0.2214852",
+          "matched_hf_rmse": "6.259998",
+          "matched_luma_rmse": "9.906827",
+          "psnr": "28.31374",
+          "severe_ppm": "7958.181"
+        }
+      },
+      "zero-center": {
+        "display": "28b5bc87282bf1dbb430b605a2f4d423594b432c3a755905d6e718f7ff71dfd7",
+        "quality": {
+          "flicker": "8.090165",
+          "lost_fraction": "0.2917177",
+          "matched_hf_rmse": "6.377927",
+          "matched_luma_rmse": "10.51193",
+          "psnr": "27.7453",
+          "severe_ppm": "10241.77"
+        }
+      },
+      "zero-current": {
+        "display": "1ff43f24703ac1fb2442fc8b4cb2f5ad9cc44362ae04b743087376b65994cd80",
+        "quality": {
+          "flicker": "11.91403",
+          "lost_fraction": "0.281604",
+          "matched_hf_rmse": "6.646736",
+          "matched_luma_rmse": "10.75358",
+          "psnr": "27.7515",
+          "severe_ppm": "9358.202"
+        }
+      }
+    },
+    "pan-wind": {
+      "zero-accum": {
+        "display": "5971b391c825fbf221b8ae9a1b912dbbb5e132ed7b0ed4a4c43be0eb96f9e2b7",
+        "quality": {
+          "flicker": "10.72813",
+          "lost_fraction": "0.2341206",
+          "matched_hf_rmse": "6.261206",
+          "matched_luma_rmse": "9.867497",
+          "psnr": "28.51647",
+          "severe_ppm": "6281.266"
+        }
+      },
+      "zero-center": {
+        "display": "29ce26423d68ce8510b409e2c21f74dc55e11935e91b94906456e811f3ce122c",
+        "quality": {
+          "flicker": "8.103771",
+          "lost_fraction": "0.2845008",
+          "matched_hf_rmse": "6.292318",
+          "matched_luma_rmse": "10.34262",
+          "psnr": "28.08193",
+          "severe_ppm": "7573.302"
+        }
+      },
+      "zero-current": {
+        "display": "d6c01f09d43c1ba7c2746512a1c74826a52c42a60aab0a970db5772aaab92d74",
+        "quality": {
+          "flicker": "11.76932",
+          "lost_fraction": "0.2873506",
+          "matched_hf_rmse": "6.610618",
+          "matched_luma_rmse": "10.67563",
+          "psnr": "28.00064",
+          "severe_ppm": "7350.301"
+        }
+      }
+    },
+    "station-brake": {
+      "zero-accum": {
+        "display": "8b039c8403bf407553ef3f299be637f8567ffa03a58da102fee3fb1f8d14be71",
+        "quality": {
+          "flicker": "9.882262",
+          "lost_fraction": "0.2005043",
+          "matched_hf_rmse": "6.024376",
+          "matched_luma_rmse": "9.476916",
+          "psnr": "28.85486",
+          "severe_ppm": "6438.601"
+        }
+      },
+      "zero-center": {
+        "display": "ae735a5729cb5e04614003c2b0e49ef02b1c567ef0d79d2e401d1d337d9d7d00",
+        "quality": {
+          "flicker": "9.608125",
+          "lost_fraction": "0.2931261",
+          "matched_hf_rmse": "6.538815",
+          "matched_luma_rmse": "10.64862",
+          "psnr": "27.86939",
+          "severe_ppm": "9120.009"
+        }
+      },
+      "zero-current": {
+        "display": "1657edfab8234b7c8aa6a3e551b0013b2f3efec4ade6f49b0372d2dcef884ae4",
+        "quality": {
+          "flicker": "11.93476",
+          "lost_fraction": "0.2818498",
+          "matched_hf_rmse": "6.699346",
+          "matched_luma_rmse": "10.80378",
+          "psnr": "27.91419",
+          "severe_ppm": "8218.959"
+        }
+      }
+    },
+    "station-cut": {
+      "zero-accum": {
+        "display": "75bf520a93c6112aaf2a049f808097da07f8a8bfdf615bfc777ec6065132ca43",
+        "quality": {
+          "flicker": "9.249149",
+          "lost_fraction": "0.2286153",
+          "matched_hf_rmse": "5.333013",
+          "matched_luma_rmse": "8.395005",
+          "psnr": "29.71382",
+          "severe_ppm": "6060.073"
+        }
+      },
+      "zero-center": {
+        "display": "361946e6757281a25b8ff3e2ff0e069b9fefe5be7dea9ac5ddcb94eb25529593",
+        "quality": {
+          "flicker": "9.875414",
+          "lost_fraction": "0.2735379",
+          "matched_hf_rmse": "5.398696",
+          "matched_luma_rmse": "8.624713",
+          "psnr": "29.48512",
+          "severe_ppm": "6882.676"
+        }
+      },
+      "zero-current": {
+        "display": "0830ebc55c47a8f0bf0f7816089cc30384b92084f7d7dfa2ef11d38e1ad449cd",
+        "quality": {
+          "flicker": "9.235346",
+          "lost_fraction": "0.2722745",
+          "matched_hf_rmse": "5.477081",
+          "matched_luma_rmse": "8.630558",
+          "psnr": "29.6344",
+          "severe_ppm": "5779.522"
+        }
+      }
+    },
+    "station-pan": {
+      "zero-accum": {
+        "display": "7b69a827a2856e1c33423fcc0e1d601a558fbd9bc1654146e8f75d03443497e8",
+        "quality": {
+          "flicker": "11.01962",
+          "lost_fraction": "0.2278016",
+          "matched_hf_rmse": "6.340505",
+          "matched_luma_rmse": "10.00952",
+          "psnr": "28.21326",
+          "severe_ppm": "8141.959"
+        }
+      },
+      "zero-center": {
+        "display": "6a8c4f8c46704256ab6640c97456c4deb0d55be08a315aff562e2f4b36e833bc",
+        "quality": {
+          "flicker": "8.162187",
+          "lost_fraction": "0.2924383",
+          "matched_hf_rmse": "6.399673",
+          "matched_luma_rmse": "10.53146",
+          "psnr": "27.72536",
+          "severe_ppm": "10296.59"
+        }
+      },
+      "zero-current": {
+        "display": "61cfb0877bad5b302a008360276c8d85114b1c23b93874c1aefb55c19452b592",
+        "quality": {
+          "flicker": "11.96408",
+          "lost_fraction": "0.2820305",
+          "matched_hf_rmse": "6.661649",
+          "matched_luma_rmse": "10.76862",
+          "psnr": "27.73636",
+          "severe_ppm": "9364.551"
+        }
+      }
+    },
+    "station-still": {
+      "zero-accum": {
+        "display": "46ab94f08e95e253adb952f8b54a031aca67a5490f0296f9de83ffec29f35e4f",
+        "quality": {
+          "flicker": "1.814586",
+          "lost_fraction": "0.06505511",
+          "matched_hf_rmse": "3.715",
+          "matched_luma_rmse": "5.074675",
+          "psnr": "33.64055",
+          "severe_ppm": "641.5975"
+        }
+      },
+      "zero-center": {
+        "display": "c7520c1454c5db224cc100ee4db3bb0be0ea2df6f922b117e2fa16d709fa7526",
+        "quality": {
+          "flicker": "0.0004681954",
+          "lost_fraction": "0.3020584",
+          "matched_hf_rmse": "6.316509",
+          "matched_luma_rmse": "10.10091",
+          "psnr": "28.06748",
+          "severe_ppm": "9133.391"
+        }
+      },
+      "zero-current": {
+        "display": "0615b1ed2363bf97c42b72034764ad03b1dec8f9d4db0e979b9937fcc8bc59a7",
+        "quality": {
+          "flicker": "12.2931",
+          "lost_fraction": "0.2836766",
+          "matched_hf_rmse": "6.584569",
+          "matched_luma_rmse": "10.49099",
+          "psnr": "27.96964",
+          "severe_ppm": "8411.941"
+        }
+      }
+    },
+    "station-turn": {
+      "zero-accum": {
+        "display": "0f5866de4992f530879a29a08e4c1903249737e37a4fe47fe77e972b58866b04",
+        "quality": {
+          "flicker": "9.346226",
+          "lost_fraction": "0.2321358",
+          "matched_hf_rmse": "5.461541",
+          "matched_luma_rmse": "8.557344",
+          "psnr": "29.50368",
+          "severe_ppm": "6608.595"
+        }
+      },
+      "zero-center": {
+        "display": "a1805a79cd18a3fbdc3584b1ad9768385b919b4944dd986e4bf4645cadec9b72",
+        "quality": {
+          "flicker": "9.683722",
+          "lost_fraction": "0.2761871",
+          "matched_hf_rmse": "5.473715",
+          "matched_luma_rmse": "8.731469",
+          "psnr": "29.31903",
+          "severe_ppm": "7180.909"
+        }
+      },
+      "zero-current": {
+        "display": "b00bfdb0f41e0424af14173e5e4a90ea8db76756726afe907fab98e58eba79fd",
+        "quality": {
+          "flicker": "9.356853",
+          "lost_fraction": "0.2719237",
+          "matched_hf_rmse": "5.587657",
+          "matched_luma_rmse": "8.790283",
+          "psnr": "29.44111",
+          "severe_ppm": "6208.607"
+        }
+      }
+    },
+    "station-walk": {
+      "zero-accum": {
+        "display": "c5eedfcdc2def64480f105380dd318a6985bdf422743a9a5ac808fd01490909e",
+        "quality": {
+          "flicker": "10.12879",
+          "lost_fraction": "0.2399117",
+          "matched_hf_rmse": "5.995497",
+          "matched_luma_rmse": "9.590443",
+          "psnr": "28.42678",
+          "severe_ppm": "10211.55"
+        }
+      },
+      "zero-center": {
+        "display": "2e59b095fe437b48d7c2cdf4bcdc9072e9778a4b057d82c1c4884a2903ec6b07",
+        "quality": {
+          "flicker": "10.8419",
+          "lost_fraction": "0.3025546",
+          "matched_hf_rmse": "6.053102",
+          "matched_luma_rmse": "9.741184",
+          "psnr": "28.30671",
+          "severe_ppm": "11222.31"
+        }
+      },
+      "zero-current": {
+        "display": "6898ee4a95a3e84b7c09f22600890931f3842e700f04eb2084e1d4bb45190a11",
+        "quality": {
+          "flicker": "10.19189",
+          "lost_fraction": "0.2634591",
+          "matched_hf_rmse": "6.000008",
+          "matched_luma_rmse": "9.671587",
+          "psnr": "28.46875",
+          "severe_ppm": "9751.439"
+        }
+      }
+    },
+    "turbine-pan": {
+      "zero-accum": {
+        "display": "b147898728518d43ca846c4de01de493f27e4fc74ddffa4128530cf91f01869f",
+        "quality": {
+          "flicker": "11.577042019411131",
+          "lost_fraction": "0.25465328523120306",
+          "matched_hf_rmse": "8.05699543309216",
+          "matched_luma_rmse": "12.45769092921835",
+          "psnr": "26.322344446802294",
+          "severe_ppm": "11966.351237425697"
+        }
+      },
+      "zero-center": {
+        "display": "5cfb072fb2e9ae1f3ca40bfef60d7d3ff5ed4da0e711bc40e63b36bac373f868",
+        "quality": {
+          "flicker": "11.765001848859844",
+          "lost_fraction": "0.2949123847796541",
+          "matched_hf_rmse": "8.106482549342108",
+          "matched_luma_rmse": "12.484099899811504",
+          "psnr": "26.289301453947967",
+          "severe_ppm": "14597.756272862369"
+        }
+      },
+      "zero-current": {
+        "display": "297903114f5c10b2c32d912269bfe9ed815dc9b5423d8c0b7fec1d11b63c969d",
+        "quality": {
+          "flicker": "12.029073763619255",
+          "lost_fraction": "0.28062282736423516",
+          "matched_hf_rmse": "8.131763813628856",
+          "matched_luma_rmse": "12.38260729962699",
+          "psnr": "26.527150584936415",
+          "severe_ppm": "12035.116955304069"
+        }
+      }
+    },
+    "turbine-still": {
+      "zero-accum": {
+        "display": "0013e7587ca18bb745d37370d982f41c98d8778192ea7a247bf8e70eea7989b9",
+        "quality": {
+          "flicker": "2.6159166133800773",
+          "lost_fraction": "0.09909156332282841",
+          "matched_hf_rmse": "5.532600388778295",
+          "matched_luma_rmse": "6.841897447268246",
+          "psnr": "31.352810112007873",
+          "severe_ppm": "1659.4194744513031"
+        }
+      },
+      "zero-center": {
+        "display": "aed8837ba61c4d9e7f00d71f5f200fc70373faf5ebd73d7ba31fa4bc064853ab",
+        "quality": {
+          "flicker": "0.0",
+          "lost_fraction": "0.3079032456104449",
+          "matched_hf_rmse": "7.96468272374731",
+          "matched_luma_rmse": "12.27369586794343",
+          "psnr": "26.40244590077846",
+          "severe_ppm": "13338.316615226337"
+        }
+      },
+      "zero-current": {
+        "display": "18518c7cf43aab590de2e7feb8f3f63c62b8200848d830cf08822c62d26d7900",
+        "quality": {
+          "flicker": "13.763734906565649",
+          "lost_fraction": "0.26817214423116276",
+          "matched_hf_rmse": "7.9517447299760295",
+          "matched_luma_rmse": "12.161914360615981",
+          "psnr": "26.654803541659305",
+          "severe_ppm": "11700.33061128258"
+        }
+      }
+    },
+    "turbine-walk": {
+      "zero-accum": {
+        "display": "4f8a879a1f8b87b87c6d9cf8711c91e48b87ecca26dca775471f5d616182e9dc",
+        "quality": {
+          "flicker": "11.762898475010363",
+          "lost_fraction": "0.2516323146773613",
+          "matched_hf_rmse": "7.915585851988397",
+          "matched_luma_rmse": "11.805975087358451",
+          "psnr": "26.811113949516326",
+          "severe_ppm": "11598.968157007315"
+        }
+      },
+      "zero-center": {
+        "display": "27bd7534a4736382708e4c38c3cc55c4628367e1b0802f735122c77b73222368",
+        "quality": {
+          "flicker": "13.031522558456981",
+          "lost_fraction": "0.291140568014769",
+          "matched_hf_rmse": "7.946384950891951",
+          "matched_luma_rmse": "12.178620509491491",
+          "psnr": "26.53696500040205",
+          "severe_ppm": "12955.528227880659"
+        }
+      },
+      "zero-current": {
+        "display": "07bcc58caeae60f105132e7214e1da97507b2308559d94482517249b6b83c2ce",
+        "quality": {
+          "flicker": "12.28905668115741",
+          "lost_fraction": "0.2857459284801166",
+          "matched_hf_rmse": "7.917056850445322",
+          "matched_luma_rmse": "12.151303019551362",
+          "psnr": "26.698471107244348",
+          "severe_ppm": "11489.456518632831"
+        }
+      }
+    }
+  },
+  "compositor": "2e710348a7a3ccc23f39132ac64cb87f7d12b26069045eb048725adec11abcf0",
+  "revision": "6a5cd43495ab05d4247796b3e8b9974bd27db1cb",
+  "station": "4e60707baab7362c85779b3de13d58a7089d2562df07c018758bba87341297ce",
+  "turbine": "c6002cc1b6c3358e7a4d33746a3832bd61e6444cc50812bfaa9c1f3e9a19bab9",
+  "worker": "ffbf74b268c2e76779313e1ca369531639dedf0b1426828b0abeb055ec0a5f7e"
+}

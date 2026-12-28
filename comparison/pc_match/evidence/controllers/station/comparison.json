@@ -1,0 +1,122 @@
+{
+  "comparator_sha256": "09379964fba02a19a7b7702ae2af473a35ffa07c0ba569ed9c4882c8272fd62e",
+  "controllers": {
+    "control": {
+      "captures": {
+        "station-brake": {
+          "image_sha256": "6eea6a00a9a694e8890c2cc9fe046e1bce68f375ba5582471a7e2d41985ca785",
+          "report_sha256": "a6f42b549c55e85fd65c27b6e0242153b65a5b0aef09a1c9b46211a37f1ea2f9"
+        },
+        "station-cut": {
+          "image_sha256": "e405fa1845d0c2ad06a82af03dc007bda74954db1bc3cc5a66f83f079430ee31",
+          "report_sha256": "7fc5d08ad884b391b3431acc412d8f57891c85c4882989871dcb2e2d4d698b81"
+        },
+        "station-pan": {
+          "image_sha256": "373d8c7f6b1d21a0b5d4130b7c722b50990cc8b239c40fc45e21c19ed86f2666",
+          "report_sha256": "77dc734b30ac267c6c0580fb1345a9d9b135f7b6029a828aa1a6164bd2fafb0a"
+        },
+        "station-still": {
+          "image_sha256": "c7e51bbede6ae85ef06723af6b6fbd93ae966ecf8b9cded9aca13f17ae5b99b6",
+          "report_sha256": "1ab5e0d4155143a759a81bbc0be3d5e1ba4e246a6f55513c2e583c65d71c2220"
+        },
+        "station-turn": {
+          "image_sha256": "090d9775bb9ff732676cf9f6bbdba33108239f0430cb8bb15c88aef613b5470f",
+          "report_sha256": "ce1c411b7c734bba3dddd483086d27fc58bbc5aeefcba9506f28f6cf459dd102"
+        },
+        "station-walk": {
+          "image_sha256": "c330c596d91057454d5a1f0a82e3f872a3943d3bca368143fb036e4c595a67cf",
+          "report_sha256": "b273fba2b4fa1e2298de8f0fdcee4e5f8e58af68a4771c5e4d9775dcefd558db"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": false,
+        "sharp": 0.0
+      },
+      "zero_sha256": "bba27e6fba0dd8c3b335822b87fceccbe70a9505bdfa50518da58e19d3543c67"
+    },
+    "r6": {
+      "captures": {
+        "station-brake": {
+          "image_sha256": "6eea6a00a9a694e8890c2cc9fe046e1bce68f375ba5582471a7e2d41985ca785",
+          "report_sha256": "c6577f0ddeb10a2ea52dcc094e69dc4d39d2aaaab0075b4e0f696217ec85435f"
+        },
+        "station-cut": {
+          "image_sha256": "e405fa1845d0c2ad06a82af03dc007bda74954db1bc3cc5a66f83f079430ee31",
+          "report_sha256": "df2932e660194c1ce81cd2a1409a36401a4dc3e9f4e1aa965865b92df6d628e2"
+        },
+        "station-pan": {
+          "image_sha256": "c609ffa273eccb8a6bc6e554733b0af8dde852929484fd95a915f5d551fa33d9",
+          "report_sha256": "a8481aae6fb78ba72968fc7719f32ac2bcde43159975add3d455fddcac8a042d"
+        },
+        "station-still": {
+          "image_sha256": "c7e51bbede6ae85ef06723af6b6fbd93ae966ecf8b9cded9aca13f17ae5b99b6",
+          "report_sha256": "d52e3f8e0587c49df486f6c1d3bf2bbce3acf21452052b72d274bf896f898568"
+        },
+        "station-turn": {
+          "image_sha256": "090d9775bb9ff732676cf9f6bbdba33108239f0430cb8bb15c88aef613b5470f",
+          "report_sha256": "cd102625ba2156a3bb3011862628908db83b7e5b30bef4fd872444b0cf35fdef"
+        },
+        "station-walk": {
+          "image_sha256": "c330c596d91057454d5a1f0a82e3f872a3943d3bca368143fb036e4c595a67cf",
+          "report_sha256": "a62ed880149f8d1588b3d15837ae4e00b7bdda1e90555c62bfda39e62b60d50a"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": false,
+        "sharp": 0.0
+      },
+      "zero_sha256": "00977d6810e1379f38068f2f8d1bb7d4b87bea72d892211adf29d4c9fc7d8538"
+    },
+    "refit": {
+      "captures": {
+        "station-brake": {
+          "image_sha256": "cd23c9af4dd3d12cce51c04e9afab1e8bc0a4af1c43f43b0949e17834b6ec6d2",
+          "report_sha256": "fa6401a209ee326ef695d62912bc2db622b12aee20be9be3fcead44f27d9e5c8"
+        },
+        "station-cut": {
+          "image_sha256": "c5e37616fc2c0ea704251d8a822e0effbc6c29b880257da1829da6c128c14512",
+          "report_sha256": "ae63475c89621801f3a9231c08e18c2a3b1c2af769650c92e90dbe434ea8b6c1"
+        },
+        "station-pan": {
+          "image_sha256": "42d7392bf2c928a6c4a6ef311f78253443c41ab1d9691621befac93dcece9f9c",
+          "report_sha256": "a5b68ab80bbb1bbb9dec3f4dd50dfbdb06fbcd1803606c83c43266d6684f9723"
+        },
+        "station-still": {
+          "image_sha256": "da0b406246f06e5a60205e087af523f6f447769c1ce28a245ed666b4ea2ba554",
+          "report_sha256": "c623982dbcc28a94230709b0a208b77602819b2a62f6bc75fa3c6411816bd93e"
+        },
+        "station-turn": {
+          "image_sha256": "a38e9905b82fee1bbf18f32ae756f6f0f789e7383960d013bfd7d8022d9b5a42",
+          "report_sha256": "91789b60c24983472cc4b57eaf711d42ddcdf63417c1e6d6e35a636fafc7af91"
+        },
+        "station-walk": {
+          "image_sha256": "84769c8a8acda0ef3fe9f43b404fdc6e845c83b3bcf618348d8e25f48ff56fa3",
+          "report_sha256": "7bc6192ff77e4569353efef43646cea1d20223f7d6c2e9103a6ad640d6149d42"
+        }
+      },
+      "options": {
+        "grid": "any",
+        "recenter_option": false,
+        "sharp": 0.0
+      },
+      "zero_sha256": "731b149a324134490925f2316d2d4b819c5c10d3f38ce093c8b5c6dedfbc70bd"
+    }
+  },
+  "driver": {
+    "clips.py": "9ff352910851912417ace41124464859c9b88967cdc4863fab71ed12593d09c2",
+    "measure.py": "de4f1280770b4a150717082b0b3ed549a0fa560ab843d911af2c86c1c8c75261",
+    "phase.py": "a8564541f5eb9f7b6bd225a4f907c493f2168bfb902e47449d2324fd285a0c6a",
+    "run.py": "df48495c6f45ec4a29a8934fb70c1423ee31aebc3c54c0e2144fd11a8909fedb",
+    "station_cache.py": "5d7455eaa31b9515d6fdd09fcb225121d5b88dea2ed1264cb1287e063f8e0311"
+  },
+  "phase_sha256": "69d588ca44e103e68a1b5afa5d932a3586de5c89f1112eb0445d5916c2852aac",
+  "predecessor_index_sha256": "4e60707baab7362c85779b3de13d58a7089d2562df07c018758bba87341297ce",
+  "schema": 1,
+  "tables": {
+    "cycles.csv": "1b32ceb4d0b90bc86a63cafb6056e42a7deab4515262cfff72339b01022a3fed",
+    "quality.csv": "7e6313686da6fe4d820b667e666601dc0982cd3f425ef00edd1a1e9fd7be1ceb",
+    "windows.csv": "e73a8ba025365ee48e4847a73f977b28b72b6709620abf2d6bc864847d4cc3e3"
+  }
+}

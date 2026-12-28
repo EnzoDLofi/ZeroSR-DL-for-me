@@ -1,0 +1,1382 @@
+{
+  "executables": {
+    "diagnostic": "11812f762fdfd7327cbad348e67b32110016d6e50ca1fd364360e202dc98a272",
+    "metrics": "d84bc7bd63caf3662ccf456ca39dd998a6d7a690990ea53951ff4a711e925cdb",
+    "ordinary": "1e6c97b11fc528e2197e86163d0c3ae823ff6014557387b426e3e57bc0521ac9"
+  },
+  "export": "b5214e8a570087384ff08561f0c88a3620e485a703a5a184cf131aea390f0544",
+  "inputs": {
+    "driver": {
+      "shaders": "abda7aa518caa4bf975dcc6b9c80203aefdefd44f51cc0441273d359e5c3f2f2",
+      "waylandcomp/generated": "edf4825d591a2838c46e14f3f382549bdb6be4f6eefb2c7d4d38cb9f775eda2a",
+      "waylandcomp/src": "1fbc81553c8aad097c30e1847b5f4df452f34325d9905ee33df11163a0c155d5"
+    },
+    "headers": "96d0f1004487e1c228b5b4e05f52585fefab1f344fa719d308ac258fa3349795",
+    "replay": {
+      "layer/jitter_shm.h": "b2036d8e95b2c1ae02f57fbe9b800254bdd6de629f3c9ae334d417f9fad89c00",
+      "npu_sr/zsr_npu_proto.h": "7e7ce3e9f4a242e70de2ba11a8affa0d899c663e748a3f65ac95db2ebeb4085f",
+      "temporal_bench/build_chain.sh": "6aead0b0128829fd5ff300e5b0f0a9b433545ea27575943a9d9ad229ebd17b12",
+      "temporal_bench/chain_replay.c": "37630cadc1dd5c2c20d0c6f1abea4f5389c8f69511a58954210a72f244be47e8"
+    },
+    "study": {
+      "build.py": "aa1875560679c0a3c38aa5f361029b5af47d38ffc9f14068559e4c590d9001a8",
+      "clips.py": "d5ea4df65b16313619399644f7cb9a2d7c431d94b0fc56b06176d3ab5e7d8809",
+      "flow_control.py": "11a8a671d23694f175c106cc9a8a79ceb0bf18e569aa56baaebc49087b888a7c",
+      "flow_intervention.h": "0d25494d3aae442afdc13c94bcbd79b43f0fc6456f24d06c292ba8e00efc27ee",
+      "measure.py": "de4f1280770b4a150717082b0b3ed549a0fa560ab843d911af2c86c1c8c75261",
+      "metrics.cpp": "fdc76494e83c7d5d6325ab8bedb6f78a8ad198a2b2278ef8437c451132d5c95c"
+    }
+  },
+  "receipt": "a49abf8922f366b8d6701bb39ac6e8986e47d78e5cdfae9b262cef6e1ead314b",
+  "scenes": {
+    "station-pan": {
+      "arms": {
+        "copy": {
+          "cells": 3225600,
+          "display": "46d9fbac3ca1c5fee94aadbc0f62db0a15683f2ed6de06e86e9e22a103bc37d3",
+          "eligible": 0,
+          "inserted": 14,
+          "plane": "8532d2aee60559ea03308c59fef4a469efcee31c4945f08d3609c9e681a877c0",
+          "rows": "0b77356b3990bdeb7a41247861eec7be22e49aa0257881c8ec0e88295645cd6e",
+          "scores": {
+            "flicker": 9.96156897015224,
+            "linear_rmse": 0.03590490423823916,
+            "lost_fraction": 0.21333242957596207,
+            "matched_hf_rmse": 6.098191887544622,
+            "pixels": 24883200,
+            "psnr": 28.604469145761993,
+            "severe_ppm": 7292.992862654321,
+            "tracked": 23499630,
+            "worst32": [
+              21,
+              14.830729,
+              480,
+              864
+            ]
+          },
+          "state": "9cf9abdbb21e5380822f9ea773ad1c9d2681f6bf4d4cad45d8f5ea3913cfdbd7"
+        },
+        "empty": {
+          "cells": 3225600,
+          "display": "46d9fbac3ca1c5fee94aadbc0f62db0a15683f2ed6de06e86e9e22a103bc37d3",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "0b77356b3990bdeb7a41247861eec7be22e49aa0257881c8ec0e88295645cd6e",
+          "scores": {
+            "flicker": 9.96156897015224,
+            "linear_rmse": 0.03590490423823916,
+            "lost_fraction": 0.21333242957596207,
+            "matched_hf_rmse": 6.098191887544622,
+            "pixels": 24883200,
+            "psnr": 28.604469145761993,
+            "severe_ppm": 7292.992862654321,
+            "tracked": 23499630,
+            "worst32": [
+              21,
+              14.830729,
+              480,
+              864
+            ]
+          },
+          "state": "9cf9abdbb21e5380822f9ea773ad1c9d2681f6bf4d4cad45d8f5ea3913cfdbd7"
+        },
+        "large": {
+          "cells": 3225600,
+          "display": "c5039901906aa03b315fafa73e0763baf74220a17bdee7e23d7beecb2bde7d9d",
+          "eligible": 1198752,
+          "inserted": 14,
+          "plane": "76b367e0b5a906e37ff5e1518d918400e16ea977b511bbe7475626c44b08864d",
+          "rows": "06fd6651af1e9c242b63cce64266dd8e150f188e2edcccf7e96ce26efc5acaef",
+          "scores": {
+            "flicker": 9.00396959370681,
+            "linear_rmse": 0.03420501998843644,
+            "lost_fraction": 0.19386599788621192,
+            "matched_hf_rmse": 5.7750531294576115,
+            "pixels": 24883200,
+            "psnr": 29.053864378734353,
+            "severe_ppm": 6464.723186728395,
+            "tracked": 23499630,
+            "worst32": [
+              20,
+              13.973307,
+              1344,
+              960
+            ]
+          },
+          "state": "583a8dd89055993ae2a9fc9e941a5af2dde67574c0b27e3ae74839c9f50feeef"
+        },
+        "moving": {
+          "cells": 3225600,
+          "display": "1d11d2c25609380db40bff7460b6c9d639cea76d9334aa4d01ff9ed7a629d9c5",
+          "eligible": 2489968,
+          "inserted": 14,
+          "plane": "5e46fb6ac1e9bf81a053d1f3cc13b7ab44988abc0d3a0d26d134dd4a1c0f8153",
+          "rows": "ad68ec641269da43c8dbfb3f36c131a3dc33698fe992db2d82ff0537bb871453",
+          "scores": {
+            "flicker": 8.940768163518763,
+            "linear_rmse": 0.03348140751503245,
+            "lost_fraction": 0.18454976565069275,
+            "matched_hf_rmse": 5.631329057060558,
+            "pixels": 24883200,
+            "psnr": 29.211201515672066,
+            "severe_ppm": 6111.151298868313,
+            "tracked": 23499630,
+            "worst32": [
+              21,
+              14.814453,
+              480,
+              864
+            ]
+          },
+          "state": "520227ec983654dad83ddb2a62b879df9a8af5f714c8edfaa405d007eacd926a"
+        },
+        "small": {
+          "cells": 3225600,
+          "display": "632de7b55af7d530f0fb68c67ce2efada2058615319d5ed4ec71e320efde0f8a",
+          "eligible": 1847650,
+          "inserted": 14,
+          "plane": "383e4d532142a2fee9c50a7f06b53a302433d2b6d032e663d663fd7a0e39cf28",
+          "rows": "38e8c0eb0729e0bf9b42e2ddf9a4519cd04b6d32c9617ecb10c3bd1295902b2c",
+          "scores": {
+            "flicker": 9.47240144968532,
+            "linear_rmse": 0.0344666667513952,
+            "lost_fraction": 0.19663099335487288,
+            "matched_hf_rmse": 5.82277464277347,
+            "pixels": 24883200,
+            "psnr": 28.935540247478073,
+            "severe_ppm": 6598.347479423868,
+            "tracked": 23499630,
+            "worst32": [
+              21,
+              14.829427,
+              480,
+              864
+            ]
+          },
+          "state": "5f735872ac19ff108243d6df23f09e486f0004185aa76368dfd58e29db166ff7"
+        },
+        "unchanged": {
+          "cells": 3225600,
+          "classes": {
+            "actor": {
+              "flicker": 6.971377938901317,
+              "linear_rmse": 0.0311955301488503,
+              "lost_fraction": 0.152370313642619,
+              "matched_hf_rmse": 3.88397259323759,
+              "pixels": 6170028,
+              "psnr": 30.866170021789998,
+              "severe_ppm": 7832.865588292306,
+              "tracked": 5894878
+            },
+            "foliage": {
+              "flicker": 5.9690401390313585,
+              "linear_rmse": 0.020570918701716616,
+              "lost_fraction": 0.1700078757070237,
+              "matched_hf_rmse": 5.627058234338127,
+              "pixels": 2126048,
+              "psnr": 31.103957402957466,
+              "severe_ppm": 1871.077228736134,
+              "tracked": 2064758
+            },
+            "hud": {
+              "flicker": 7.989206290500303,
+              "linear_rmse": 0.06957831894921049,
+              "lost_fraction": 0.34918095238095237,
+              "matched_hf_rmse": 8.681086986349186,
+              "pixels": 323376,
+              "psnr": 24.340950721671234,
+              "severe_ppm": 25020.409677898173,
+              "tracked": 323376
+            },
+            "live": {
+              "flicker": 24.34786420961506,
+              "linear_rmse": 0.1434102215337299,
+              "lost_fraction": 0.22361111111111112,
+              "matched_hf_rmse": 16.258193739072485,
+              "pixels": 3357,
+              "psnr": 19.701772265690995,
+              "severe_ppm": 94429.55019362525,
+              "tracked": 3357
+            },
+            "opaque": {
+              "flicker": 7.252878685652991,
+              "linear_rmse": 0.026069674482782773,
+              "lost_fraction": 0.21186150428384665,
+              "matched_hf_rmse": 4.967086825004039,
+              "pixels": 10962975,
+              "psnr": 30.94560941079959,
+              "severe_ppm": 2452.9837931765783,
+              "tracked": 10097244
+            },
+            "sky": {
+              "flicker": 4.176779395591602,
+              "linear_rmse": 0.023780718978310297,
+              "lost_fraction": 0.20328106603457283,
+              "matched_hf_rmse": 3.7021922361293127,
+              "pixels": 4030567,
+              "psnr": 33.80893286616304,
+              "severe_ppm": 2134.9353577300662,
+              "tracked": 3886082
+            },
+            "wire": {
+              "flicker": 33.13394841741025,
+              "linear_rmse": 0.10440706586927001,
+              "lost_fraction": 0.26894374511399355,
+              "matched_hf_rmse": 17.971458346222825,
+              "pixels": 1266849,
+              "psnr": 19.01629465578666,
+              "severe_ppm": 67301.62789724742,
+              "tracked": 1229935
+            }
+          },
+          "display": "46d9fbac3ca1c5fee94aadbc0f62db0a15683f2ed6de06e86e9e22a103bc37d3",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "0b77356b3990bdeb7a41247861eec7be22e49aa0257881c8ec0e88295645cd6e",
+          "scores": {
+            "flicker": 9.96156897015224,
+            "linear_rmse": 0.03590490423823916,
+            "lost_fraction": 0.21333242957596207,
+            "matched_hf_rmse": 6.098191887544622,
+            "pixels": 24883200,
+            "psnr": 28.604469145761993,
+            "severe_ppm": 7292.992862654321,
+            "tracked": 23499630,
+            "worst32": [
+              21,
+              14.830729,
+              480,
+              864
+            ]
+          },
+          "state": "9cf9abdbb21e5380822f9ea773ad1c9d2681f6bf4d4cad45d8f5ea3913cfdbd7"
+        },
+        "visible": {
+          "cells": 3225600,
+          "classes": {
+            "actor": {
+              "flicker": 5.435223452155165,
+              "linear_rmse": 0.028420904070394996,
+              "lost_fraction": 0.10856859888638733,
+              "matched_hf_rmse": 3.4183111282958634,
+              "pixels": 6170028,
+              "psnr": 31.732916400258766,
+              "severe_ppm": 6180.198858092703,
+              "tracked": 5894878
+            },
+            "foliage": {
+              "flicker": 5.6472875148739075,
+              "linear_rmse": 0.020157021999916452,
+              "lost_fraction": 0.15976498174267917,
+              "matched_hf_rmse": 5.496044993488325,
+              "pixels": 2126048,
+              "psnr": 31.392201106284816,
+              "severe_ppm": 1802.8755700717952,
+              "tracked": 2064758
+            },
+            "hud": {
+              "flicker": 5.802415005791636,
+              "linear_rmse": 0.06770262014656553,
+              "lost_fraction": 0.34864761904761904,
+              "matched_hf_rmse": 8.556969700371955,
+              "pixels": 323376,
+              "psnr": 24.5577672561526,
+              "severe_ppm": 23322.69556182277,
+              "tracked": 323376
+            },
+            "live": {
+              "flicker": 23.45246192358135,
+              "linear_rmse": 0.13461560353437502,
+              "lost_fraction": 0.1875,
+              "matched_hf_rmse": 15.172696274132313,
+              "pixels": 3357,
+              "psnr": 20.132023353192075,
+              "severe_ppm": 78939.52934167412,
+              "tracked": 3357
+            },
+            "opaque": {
+              "flicker": 5.71976715642288,
+              "linear_rmse": 0.022617617289143868,
+              "lost_fraction": 0.16677216918962068,
+              "matched_hf_rmse": 4.379706829092232,
+              "pixels": 10962975,
+              "psnr": 32.11689245004632,
+              "severe_ppm": 1721.7041906964123,
+              "tracked": 10097244
+            },
+            "sky": {
+              "flicker": 3.6745482187186744,
+              "linear_rmse": 0.022691600740966666,
+              "lost_fraction": 0.1831798582467193,
+              "matched_hf_rmse": 3.4792957925135672,
+              "pixels": 4030567,
+              "psnr": 34.29850170171178,
+              "severe_ppm": 1732.2624831692415,
+              "tracked": 3886082
+            },
+            "wire": {
+              "flicker": 28.10113273890821,
+              "linear_rmse": 0.09320192814828743,
+              "lost_fraction": 0.2194734281019161,
+              "matched_hf_rmse": 15.459033817785107,
+              "pixels": 1266849,
+              "psnr": 19.9590722666569,
+              "severe_ppm": 50734.53900188578,
+              "tracked": 1229935
+            }
+          },
+          "display": "0a7284060483c90566269d481e06262fd92217f79d8d737d1caaf8d08443a33e",
+          "eligible": 3046402,
+          "inserted": 14,
+          "plane": "3bcbf6303c6cadcb853de77062b9c55a471260bf86987c10d3808864d59233fe",
+          "rows": "8226cb64fb9c01ccc81636265dc12ba41360693d7e07db47e9284c3949176365",
+          "scores": {
+            "flicker": 8.26891040110501,
+            "linear_rmse": 0.03237363401569359,
+            "lost_fraction": 0.1737709527359999,
+            "matched_hf_rmse": 5.41567392475679,
+            "pixels": 24883200,
+            "psnr": 29.50806302836551,
+            "severe_ppm": 5622.347608024691,
+            "tracked": 23499630,
+            "worst32": [
+              14,
+              13.046549,
+              160,
+              960
+            ]
+          },
+          "state": "f6ecf2cf0059bbfdb56c76ae5cb5275034b95ae5c8bcfb92b925b4241aab4dd1"
+        }
+      },
+      "changes": {
+        "large": {
+          "flicker": -0.9575993764454296,
+          "linear_rmse": -0.001699884249802719,
+          "lost_fraction": -0.019466431689750152,
+          "matched_hf_rmse": -0.3231387580870102,
+          "psnr": 0.4493952329723605,
+          "severe_ppm": -828.2696759259252
+        },
+        "moving": {
+          "flicker": -1.020800806633476,
+          "linear_rmse": -0.002423496723206707,
+          "lost_fraction": -0.02878266392526932,
+          "matched_hf_rmse": -0.46686283048406363,
+          "psnr": 0.6067323699100733,
+          "severe_ppm": -1181.841563786008
+        },
+        "small": {
+          "flicker": -0.48916752046691947,
+          "linear_rmse": -0.001438237486843956,
+          "lost_fraction": -0.01670143622108919,
+          "matched_hf_rmse": -0.2754172447711518,
+          "psnr": 0.33107110171608056,
+          "severe_ppm": -694.6453832304524
+        },
+        "visible": {
+          "flicker": -1.6926585690472287,
+          "linear_rmse": -0.0035312702225455683,
+          "lost_fraction": -0.03956147683996217,
+          "matched_hf_rmse": -0.6825179627878315,
+          "psnr": 0.9035938826035164,
+          "severe_ppm": -1670.6452546296296
+        }
+      },
+      "provenance": "4e60707baab7362c85779b3de13d58a7089d2562df07c018758bba87341297ce",
+      "streams": {
+        "flow.bin": "84144821870a2b1205e19ec22792e7d9518c587068d159d3d1d4b837237090d6",
+        "id.bin": "78e73a251944c5bcaca5f3d8aec01c7727775dec5ba76742e954c9a3583f5f24",
+        "in.rgba": "f134ff30b7c9508f8bdd0e5bac38f970791689614ac51fe48caaf48fde4c4fa3",
+        "instance.u32": "e012a83b9065a9a2b957b65d5d25efd716643c500a0b34f0442b13fe6a9a50eb",
+        "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+        "truth.rgb16f": "bda06599364b9aa63959568302c0b3bf77cb2a56d99dd253e7de6fe9ec0840a3",
+        "truth.rgba": "92e964e562663f4fa67a05acb78d992d269309177ef0a235ed3918ba11a71ffc"
+      }
+    },
+    "station-walk": {
+      "arms": {
+        "copy": {
+          "cells": 3225600,
+          "display": "a25064287185b1aba44b0d1a7d6e4e40e057753d7f93085b3c4e159e8a1823bd",
+          "eligible": 0,
+          "inserted": 14,
+          "plane": "d76884b350bc362cd6758abd6f6fa1c7ac41d0718908d8e3e6cf61f9dffa1762",
+          "rows": "367fcb7570c8a7fc0e2fe98393ed0804ab11c8aec119cd3e4b3c07b4a582417b",
+          "scores": {
+            "flicker": 9.421990615053199,
+            "linear_rmse": 0.036510636661468907,
+            "lost_fraction": 0.2345715000032329,
+            "matched_hf_rmse": 5.868002017452,
+            "pixels": 24883200,
+            "psnr": 28.648005032181153,
+            "severe_ppm": 9359.246399176955,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              17.458984,
+              576,
+              736
+            ]
+          },
+          "state": "c3048113f892573cfa385d992088308bcefb69b57877cfe82932378395109ae8"
+        },
+        "empty": {
+          "cells": 3225600,
+          "display": "a25064287185b1aba44b0d1a7d6e4e40e057753d7f93085b3c4e159e8a1823bd",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "367fcb7570c8a7fc0e2fe98393ed0804ab11c8aec119cd3e4b3c07b4a582417b",
+          "scores": {
+            "flicker": 9.421990615053199,
+            "linear_rmse": 0.036510636661468907,
+            "lost_fraction": 0.2345715000032329,
+            "matched_hf_rmse": 5.868002017452,
+            "pixels": 24883200,
+            "psnr": 28.648005032181153,
+            "severe_ppm": 9359.246399176955,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              17.458984,
+              576,
+              736
+            ]
+          },
+          "state": "c3048113f892573cfa385d992088308bcefb69b57877cfe82932378395109ae8"
+        },
+        "large": {
+          "cells": 3225600,
+          "display": "74d4347ce4f1105b1a7f2e040214ece3534347401d8f6eb806f94977459e115d",
+          "eligible": 1316418,
+          "inserted": 14,
+          "plane": "2a6190da92e698a9959ff341815bebb2cbc27ab653a9ff0f11e03a51a1bf5ece",
+          "rows": "e9d75b0d9a485915a6de0301798333d91abd24f11fa1bf7dbe535bb185151e07",
+          "scores": {
+            "flicker": 8.578798170234036,
+            "linear_rmse": 0.03468105706616935,
+            "lost_fraction": 0.21219063793835496,
+            "matched_hf_rmse": 5.603401665412692,
+            "pixels": 24883200,
+            "psnr": 29.11031375146741,
+            "severe_ppm": 8137.498392489712,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              16.778646,
+              576,
+              736
+            ]
+          },
+          "state": "b1e5367f837f803baaeb688ced6f9ea2b9de0f4bca97419e3fab4c862ba4e699"
+        },
+        "moving": {
+          "cells": 3225600,
+          "display": "ecd597360b5007a3e84e7528a5e52c4002abfcdf0018ff2aad85c7e23102db10",
+          "eligible": 2358316,
+          "inserted": 14,
+          "plane": "390e217184398ae7a7bd0051f464bb2bc86f4d6ca7be92fa816bafc5e0327b30",
+          "rows": "824ebd63c9f08a3c609c3a657a85f2fac58c38cde7c90349fca28a16a3901274",
+          "scores": {
+            "flicker": 8.237608746758788,
+            "linear_rmse": 0.03384296400393739,
+            "lost_fraction": 0.20299571747859277,
+            "matched_hf_rmse": 5.466573032169783,
+            "pixels": 24883200,
+            "psnr": 29.336126410009967,
+            "severe_ppm": 7706.6052597736625,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              17.137044,
+              576,
+              736
+            ]
+          },
+          "state": "ad03d811c68e7764dfba7951e3a50852c8038f751e3fdc8608c9ae6d3b2ec5c2"
+        },
+        "small": {
+          "cells": 3225600,
+          "display": "1ba8c0ada03925982fd3ce90c7b729740e6e6409bd7ed3ffbe52a1042303fb91",
+          "eligible": 1708184,
+          "inserted": 14,
+          "plane": "24d9c3f002964cd210d6e6d6da4f75cf09b1ad7a334b526db887c6bcad4c6662",
+          "rows": "86445e498dca45baeb1836b30cb4aa86c46bd48e3b918612968c01e34e65539e",
+          "scores": {
+            "flicker": 8.901273156142357,
+            "linear_rmse": 0.035372959361144665,
+            "lost_fraction": 0.219586446800394,
+            "matched_hf_rmse": 5.683752428738317,
+            "pixels": 24883200,
+            "psnr": 28.945675545317965,
+            "severe_ppm": 8667.896412037036,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              17.437174,
+              576,
+              736
+            ]
+          },
+          "state": "1873b340a7895f55b08932a1b7a20db66ca583fa979760d1063cb2516b4181bd"
+        },
+        "unchanged": {
+          "cells": 3225600,
+          "classes": {
+            "actor": {
+              "flicker": 7.992091265431751,
+              "linear_rmse": 0.034650972897304184,
+              "lost_fraction": 0.22658909860179155,
+              "matched_hf_rmse": 4.2548813535604815,
+              "pixels": 7531312,
+              "psnr": 29.827720755497516,
+              "severe_ppm": 11401.200746961485,
+              "tracked": 7308075
+            },
+            "foliage": {
+              "flicker": 6.313881174219406,
+              "linear_rmse": 0.02114016606157638,
+              "lost_fraction": 0.17411375700311033,
+              "matched_hf_rmse": 5.739511556086634,
+              "pixels": 1900094,
+              "psnr": 30.970642720058272,
+              "severe_ppm": 2609.870880072249,
+              "tracked": 1828928
+            },
+            "hud": {
+              "flicker": 12.815548572572752,
+              "linear_rmse": 0.08003648290971019,
+              "lost_fraction": 0.3598596147567744,
+              "matched_hf_rmse": 8.906505750844584,
+              "pixels": 107792,
+              "psnr": 23.63696392352629,
+              "severe_ppm": 30493.914205135818,
+              "tracked": 80844
+            },
+            "live": {
+              "flicker": 29.172814135680387,
+              "linear_rmse": 0.11845567146664572,
+              "lost_fraction": 0.3243679397525551,
+              "matched_hf_rmse": 15.432136789044083,
+              "pixels": 4119,
+              "psnr": 20.20816971848644,
+              "severe_ppm": 82787.08424374848,
+              "tracked": 3765
+            },
+            "opaque": {
+              "flicker": 8.973271830094713,
+              "linear_rmse": 0.033209233973168814,
+              "lost_fraction": 0.2567245163270388,
+              "matched_hf_rmse": 5.599857263331434,
+              "pixels": 10047692,
+              "psnr": 29.22458477134514,
+              "severe_ppm": 6705.520033854541,
+              "tracked": 9192763
+            },
+            "sky": {
+              "flicker": 4.784804454941632,
+              "linear_rmse": 0.024196806414538776,
+              "lost_fraction": 0.20979395045967092,
+              "matched_hf_rmse": 3.8362040029935485,
+              "pixels": 4052325,
+              "psnr": 33.55005917072529,
+              "severe_ppm": 2170.1122195282956,
+              "tracked": 3719265
+            },
+            "wire": {
+              "flicker": 24.039429160375462,
+              "linear_rmse": 0.08555799502705791,
+              "lost_fraction": 0.23924314681917175,
+              "matched_hf_rmse": 14.781032453600057,
+              "pixels": 1239866,
+              "psnr": 20.801907684799854,
+              "severe_ppm": 50219.94312288586,
+              "tracked": 1192666
+            }
+          },
+          "display": "a25064287185b1aba44b0d1a7d6e4e40e057753d7f93085b3c4e159e8a1823bd",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "367fcb7570c8a7fc0e2fe98393ed0804ab11c8aec119cd3e4b3c07b4a582417b",
+          "scores": {
+            "flicker": 9.421990615053199,
+            "linear_rmse": 0.036510636661468907,
+            "lost_fraction": 0.2345715000032329,
+            "matched_hf_rmse": 5.868002017452,
+            "pixels": 24883200,
+            "psnr": 28.648005032181153,
+            "severe_ppm": 9359.246399176955,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              17.458984,
+              576,
+              736
+            ]
+          },
+          "state": "c3048113f892573cfa385d992088308bcefb69b57877cfe82932378395109ae8"
+        },
+        "visible": {
+          "cells": 3225600,
+          "classes": {
+            "actor": {
+              "flicker": 6.296833106885264,
+              "linear_rmse": 0.03145216877366337,
+              "lost_fraction": 0.16522201231155714,
+              "matched_hf_rmse": 3.72486128575824,
+              "pixels": 7531312,
+              "psnr": 30.707462558425398,
+              "severe_ppm": 9542.162109337656,
+              "tracked": 7308075
+            },
+            "foliage": {
+              "flicker": 6.012868131404321,
+              "linear_rmse": 0.020824237401089546,
+              "lost_fraction": 0.16351220086539311,
+              "matched_hf_rmse": 5.665892181820275,
+              "pixels": 1900094,
+              "psnr": 31.279945514717042,
+              "severe_ppm": 2485.666498604806,
+              "tracked": 1828928
+            },
+            "hud": {
+              "flicker": 10.194688165430156,
+              "linear_rmse": 0.07906862056046707,
+              "lost_fraction": 0.3600228534116879,
+              "matched_hf_rmse": 8.874068320271101,
+              "pixels": 107792,
+              "psnr": 23.699452024142648,
+              "severe_ppm": 29946.563752412054,
+              "tracked": 80844
+            },
+            "live": {
+              "flicker": 19.866374995675265,
+              "linear_rmse": 0.1010821994659751,
+              "lost_fraction": 0.28348574502420654,
+              "matched_hf_rmse": 12.664909644242991,
+              "pixels": 4119,
+              "psnr": 21.71636903565556,
+              "severe_ppm": 45399.36877882981,
+              "tracked": 3765
+            },
+            "opaque": {
+              "flicker": 7.4391286413761994,
+              "linear_rmse": 0.03033889920371267,
+              "lost_fraction": 0.21539878046661917,
+              "matched_hf_rmse": 5.152274682467489,
+              "pixels": 10047692,
+              "psnr": 30.07936069837266,
+              "severe_ppm": 5035.086664678814,
+              "tracked": 9192763
+            },
+            "sky": {
+              "flicker": 4.481807068133933,
+              "linear_rmse": 0.02365193789673065,
+              "lost_fraction": 0.20316812758096842,
+              "matched_hf_rmse": 3.8028421516734734,
+              "pixels": 4052325,
+              "psnr": 33.82111674891829,
+              "severe_ppm": 1910.014621235957,
+              "tracked": 3719265
+            },
+            "wire": {
+              "flicker": 20.70361421206322,
+              "linear_rmse": 0.07551196826569241,
+              "lost_fraction": 0.19374542255138225,
+              "matched_hf_rmse": 13.283851874774742,
+              "pixels": 1239866,
+              "psnr": 21.832612886678945,
+              "severe_ppm": 36162.77888094359,
+              "tracked": 1192666
+            }
+          },
+          "display": "439e7fa83d813b0cd6cb27a7847927b9fa7d5caabbd363a32522be713eda7cbb",
+          "eligible": 3024602,
+          "inserted": 14,
+          "plane": "44daf4af9dd6a17b72df60096e16d5df87c7de536b53a3a526ebf4ced8b45454",
+          "rows": "4a8a2f30fdb0120a33a21e7ef33f218933c24159fc1a0abacf3759a24cb39669",
+          "scores": {
+            "flicker": 7.912601780221461,
+            "linear_rmse": 0.033289496096888145,
+            "lost_fraction": 0.19433907569092568,
+            "matched_hf_rmse": 5.381693321173752,
+            "pixels": 24883200,
+            "psnr": 29.490715970963535,
+            "severe_ppm": 7361.231674382716,
+            "tracked": 23326306,
+            "worst32": [
+              19,
+              16.702799,
+              576,
+              736
+            ]
+          },
+          "state": "3583c5542acb7135aa19a4994938d95b1dd8d3aeb9150d700cb419a71dc244f0"
+        }
+      },
+      "changes": {
+        "large": {
+          "flicker": -0.843192444819163,
+          "linear_rmse": -0.0018295795952995575,
+          "lost_fraction": -0.022380862064877938,
+          "matched_hf_rmse": -0.26460035203930765,
+          "psnr": 0.4623087192862556,
+          "severe_ppm": -1221.7480066872422
+        },
+        "moving": {
+          "flicker": -1.1843818682944107,
+          "linear_rmse": -0.0026676726575315182,
+          "lost_fraction": -0.031575782524640134,
+          "matched_hf_rmse": -0.4014289852822168,
+          "psnr": 0.6881213778288142,
+          "severe_ppm": -1652.641139403292
+        },
+        "small": {
+          "flicker": -0.5207174589108412,
+          "linear_rmse": -0.0011376773003242413,
+          "lost_fraction": -0.01498505320283891,
+          "matched_hf_rmse": -0.18424958871368258,
+          "psnr": 0.29767051313681137,
+          "severe_ppm": -691.3499871399181
+        },
+        "visible": {
+          "flicker": -1.5093888348317375,
+          "linear_rmse": -0.0032211405645807614,
+          "lost_fraction": -0.040232424312307224,
+          "matched_hf_rmse": -0.4863086962782477,
+          "psnr": 0.8427109387823819,
+          "severe_ppm": -1998.0147247942386
+        }
+      },
+      "provenance": "4e60707baab7362c85779b3de13d58a7089d2562df07c018758bba87341297ce",
+      "streams": {
+        "flow.bin": "8743b724fc0e2eba611c91670911585a16a74cb625ceb9af5ced98d3f48a2530",
+        "id.bin": "14d674f4d77f8c817293ac2ba54338b78e3d1485864d69cb19ffeb186a36fc0e",
+        "in.rgba": "e3b298ea5258fc85d01014818f2208c2b810b21acbfc3e7dd63e6319b25b8428",
+        "instance.u32": "ddf8b6e13760d4046a227a32f4a152561bd2c988cfb0c1bd99a65bd2ee1f04d0",
+        "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+        "truth.rgb16f": "4293d2e8dfef9cbf642c2d20b42e225ebb54e31fcba7b3cd3b09cfd70b5b45ea",
+        "truth.rgba": "2de2413a54ea4c6d0da4b8416bfad3f6a533f55161a1f43e65b79d67e62bcefb"
+      }
+    },
+    "turbine-pan": {
+      "arms": {
+        "copy": {
+          "cells": 1161216,
+          "display": "d334649ff5470e8dd992c863f6201828819dea035c1b57bc9359871b814c094e",
+          "eligible": 0,
+          "inserted": 14,
+          "plane": "e6c519a5f76116e693a0e6cf57e2fadbcb919870768bd6b9df66442f1045bd07",
+          "rows": "f704e42e72fa7412ee45bad2398586dc719cbce2db716b04ddde79bd91415d64",
+          "scores": {
+            "flicker": 10.287595795987572,
+            "linear_rmse": 0.037447879170495385,
+            "lost_fraction": 0.2391158999038717,
+            "matched_hf_rmse": 7.597641102794534,
+            "pixels": 8957952,
+            "psnr": 26.848609471486462,
+            "severe_ppm": 10197.755022576588,
+            "tracked": 8495731,
+            "worst32": [
+              18,
+              18.630859,
+              32,
+              384
+            ]
+          },
+          "state": "f2ddd62a5453c578489b876118b0f614955d8b1e8de8d58cc9bfd43477a396d4"
+        },
+        "empty": {
+          "cells": 1161216,
+          "display": "d334649ff5470e8dd992c863f6201828819dea035c1b57bc9359871b814c094e",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "f704e42e72fa7412ee45bad2398586dc719cbce2db716b04ddde79bd91415d64",
+          "scores": {
+            "flicker": 10.287595795987572,
+            "linear_rmse": 0.037447879170495385,
+            "lost_fraction": 0.2391158999038717,
+            "matched_hf_rmse": 7.597641102794534,
+            "pixels": 8957952,
+            "psnr": 26.848609471486462,
+            "severe_ppm": 10197.755022576588,
+            "tracked": 8495731,
+            "worst32": [
+              18,
+              18.630859,
+              32,
+              384
+            ]
+          },
+          "state": "f2ddd62a5453c578489b876118b0f614955d8b1e8de8d58cc9bfd43477a396d4"
+        },
+        "large": {
+          "cells": 1161216,
+          "display": "9178a4adb77dfce6b6a0facfbf7114d850ff27745b8d96f24a9fb5beb35143f2",
+          "eligible": 393579,
+          "inserted": 14,
+          "plane": "89b06599f289a6e643dbd2641de22a109c288cb044359976a528a544e557dd03",
+          "rows": "301220d79da4666a01fa5db607db0153a7e94fad9a1e20554d88d8842c16b8d0",
+          "scores": {
+            "flicker": 9.18003829081336,
+            "linear_rmse": 0.03527245766729973,
+            "lost_fraction": 0.2138605289423344,
+            "matched_hf_rmse": 7.295506172987944,
+            "pixels": 8957952,
+            "psnr": 27.590281432303723,
+            "severe_ppm": 9477.277842078189,
+            "tracked": 8495731,
+            "worst32": [
+              21,
+              16.533203,
+              640,
+              32
+            ]
+          },
+          "state": "da5494d87410c5d55dce36e3fb4abd73fa2cc43dbef9a0e26b447f8231f9c137"
+        },
+        "moving": {
+          "cells": 1161216,
+          "display": "e994170b876a24cecb8de524e93e54e9f3b4f31f2227f82ac441f7553724cecf",
+          "eligible": 999734,
+          "inserted": 14,
+          "plane": "2fb3895b6966f6fca38e2ce6db37608adb77901624790248501a4ea5d725cdd9",
+          "rows": "119ef1e609c5aee92cec4d44d12116f1b7c5fddb87630a506dcb8f7dec60d30d",
+          "scores": {
+            "flicker": 9.377031293589269,
+            "linear_rmse": 0.03568457099543244,
+            "lost_fraction": 0.21214038414522474,
+            "matched_hf_rmse": 7.230918097341938,
+            "pixels": 8957952,
+            "psnr": 27.33744960808704,
+            "severe_ppm": 8959.190672153634,
+            "tracked": 8495731,
+            "worst32": [
+              18,
+              18.0625,
+              32,
+              384
+            ]
+          },
+          "state": "97ee1568f3647977eef8a39ce5863ec0883d97ed08d9b58b7450dad4b5a1e7dd"
+        },
+        "small": {
+          "cells": 1161216,
+          "display": "56902f39209fbc90015ac41b6d12bc058402dcded9ae564c0d45d59800545b8e",
+          "eligible": 707970,
+          "inserted": 14,
+          "plane": "14b22c4e20b0ec2bf32273b759c5f0105a01669c97898d1a0a81f00461e51a0d",
+          "rows": "ac1fd314df81ce6f0bfda23f1ad172e4ca1fd734796743e17887ff0bc3532ad1",
+          "scores": {
+            "flicker": 9.760749313315069,
+            "linear_rmse": 0.03630348298577766,
+            "lost_fraction": 0.22639751906574143,
+            "matched_hf_rmse": 7.384812612943807,
+            "pixels": 8957952,
+            "psnr": 27.141586986768846,
+            "severe_ppm": 9283.48354623914,
+            "tracked": 8495731,
+            "worst32": [
+              18,
+              18.516927,
+              32,
+              384
+            ]
+          },
+          "state": "918ae6d2d2b37e448f17fd96d2c5fb59f6a88cae67b6dc7e057ccf62cc04cb2a"
+        },
+        "unchanged": {
+          "cells": 1161216,
+          "classes": {
+            "actor": {
+              "flicker": 6.994593359155642,
+              "linear_rmse": 0.034143684720725404,
+              "lost_fraction": 0.1731101011037937,
+              "matched_hf_rmse": 7.119541441004578,
+              "pixels": 925004,
+              "psnr": 29.00205224021446,
+              "severe_ppm": 6454.026144751807,
+              "tracked": 902409
+            },
+            "held": {
+              "flicker": 6.18632568021205,
+              "linear_rmse": 0.03563573228093595,
+              "lost_fraction": 0.2917579639305579,
+              "matched_hf_rmse": 5.064528508736847,
+              "pixels": 120051,
+              "psnr": 28.36394807209057,
+              "severe_ppm": 20449.642235383297,
+              "tracked": 118285
+            },
+            "opaque": {
+              "flicker": 9.385958721290452,
+              "linear_rmse": 0.034369208579895984,
+              "lost_fraction": 0.22638495938669345,
+              "matched_hf_rmse": 6.952730630303342,
+              "pixels": 5510164,
+              "psnr": 27.743910045170523,
+              "severe_ppm": 10054.147208685621,
+              "tracked": 5200559
+            },
+            "wire": {
+              "flicker": 13.133404497495484,
+              "linear_rmse": 0.0448004229817942,
+              "lost_fraction": 0.2678454513230051,
+              "matched_hf_rmse": 9.149890861775445,
+              "pixels": 2402733,
+              "psnr": 24.827980871511365,
+              "severe_ppm": 11456.121008867818,
+              "tracked": 2274478
+            }
+          },
+          "display": "d334649ff5470e8dd992c863f6201828819dea035c1b57bc9359871b814c094e",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "f704e42e72fa7412ee45bad2398586dc719cbce2db716b04ddde79bd91415d64",
+          "scores": {
+            "flicker": 10.287595795987572,
+            "linear_rmse": 0.037447879170495385,
+            "lost_fraction": 0.2391158999038717,
+            "matched_hf_rmse": 7.597641102794534,
+            "pixels": 8957952,
+            "psnr": 26.848609471486462,
+            "severe_ppm": 10197.755022576588,
+            "tracked": 8495731,
+            "worst32": [
+              18,
+              18.630859,
+              32,
+              384
+            ]
+          },
+          "state": "f2ddd62a5453c578489b876118b0f614955d8b1e8de8d58cc9bfd43477a396d4"
+        },
+        "visible": {
+          "cells": 1161216,
+          "classes": {
+            "actor": {
+              "flicker": 6.228053351627023,
+              "linear_rmse": 0.03199351964211813,
+              "lost_fraction": 0.15378907336981726,
+              "matched_hf_rmse": 6.814517154178834,
+              "pixels": 925004,
+              "psnr": 29.55378559784282,
+              "severe_ppm": 5415.111718435812,
+              "tracked": 902409
+            },
+            "held": {
+              "flicker": 5.864189510945355,
+              "linear_rmse": 0.03537290320056018,
+              "lost_fraction": 0.2715321085454239,
+              "matched_hf_rmse": 4.918865858903524,
+              "pixels": 120051,
+              "psnr": 28.490168196618086,
+              "severe_ppm": 19033.57739627325,
+              "tracked": 118285
+            },
+            "opaque": {
+              "flicker": 8.297506906861265,
+              "linear_rmse": 0.032171853980050444,
+              "lost_fraction": 0.19688600894405403,
+              "matched_hf_rmse": 6.540282187344986,
+              "pixels": 5510164,
+              "psnr": 28.38037194379933,
+              "severe_ppm": 8797.015841996717,
+              "tracked": 5200559
+            },
+            "wire": {
+              "flicker": 9.77904544025643,
+              "linear_rmse": 0.03835700499480727,
+              "lost_fraction": 0.21347192393502784,
+              "matched_hf_rmse": 8.27740988625564,
+              "pixels": 2402733,
+              "psnr": 26.71477820383567,
+              "severe_ppm": 8644.739136641483,
+              "tracked": 2274478
+            }
+          },
+          "display": "5ca7a58948e75122f52effd71873e317c9c0f59b5fa2f2606608269f466e333b",
+          "eligible": 1101549,
+          "inserted": 14,
+          "plane": "4d636ef55c764fd5675d78453233e82b60538d83469814783c69ec44442ece38",
+          "rows": "7faa19c593baa83178c0deb1a24d65e72661e91988ff1cd704902339efe580d9",
+          "scores": {
+            "flicker": 8.505629764381272,
+            "linear_rmse": 0.033966921732509196,
+            "lost_fraction": 0.20017297839172157,
+            "matched_hf_rmse": 7.056136676987809,
+            "pixels": 8957952,
+            "psnr": 27.964098631206397,
+            "severe_ppm": 8544.140446387746,
+            "tracked": 8495731,
+            "worst32": [
+              21,
+              16.34375,
+              640,
+              32
+            ]
+          },
+          "state": "0083f179e2eee9d9c7aacb28b34abfce3f565fe3e5c8b668c1a47b2ad82db926"
+        }
+      },
+      "changes": {
+        "large": {
+          "flicker": -1.1075575051742117,
+          "linear_rmse": -0.0021754215031956556,
+          "lost_fraction": -0.025255370961537293,
+          "matched_hf_rmse": -0.3021349298065905,
+          "psnr": 0.7416719608172606,
+          "severe_ppm": -720.4771804983993
+        },
+        "moving": {
+          "flicker": -0.9105645023983033,
+          "linear_rmse": -0.0017633081750629484,
+          "lost_fraction": -0.026975515758646956,
+          "matched_hf_rmse": -0.36672300545259606,
+          "psnr": 0.48884013660057946,
+          "severe_ppm": -1238.5643504229538
+        },
+        "small": {
+          "flicker": -0.5268464826725037,
+          "linear_rmse": -0.0011443961847177261,
+          "lost_fraction": -0.012718380838130261,
+          "matched_hf_rmse": -0.2128284898507271,
+          "psnr": 0.29297751528238436,
+          "severe_ppm": -914.2714763374479
+        },
+        "visible": {
+          "flicker": -1.7819660316063004,
+          "linear_rmse": -0.003480957437986189,
+          "lost_fraction": -0.03894292151215012,
+          "matched_hf_rmse": -0.5415044258067248,
+          "psnr": 1.1154891597199352,
+          "severe_ppm": -1653.614576188842
+        }
+      },
+      "provenance": "c6002cc1b6c3358e7a4d33746a3832bd61e6444cc50812bfaa9c1f3e9a19bab9",
+      "streams": {
+        "flow.bin": "57284b6981e7d0e46725e80546204d1115b6e6d13f8a37973e8f2d363225b860",
+        "id.bin": "af10e1effec7afeea902389fb9be55d608f03ccaba03422c13c501134b4fa698",
+        "in.rgba": "cb47c21fdc3e746fd4385ff0aff778143a4d1ca68c162db372febc9a9ad55587",
+        "instance.u32": "d10da4289ab4e2852be3c72f283efa596d761b28449043c49e31a996b6f3c404",
+        "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+        "truth.rgb16f": "c8dcbb8f6f897b85a6e5f5698e7d329f27c0b69a60acc587aa50259631d0a8c1",
+        "truth.rgba": "e14d218f8541c4b8a7373dd605bef159ef256fbe452442e3305cb260eaf15824"
+      }
+    },
+    "turbine-walk": {
+      "arms": {
+        "copy": {
+          "cells": 1161216,
+          "display": "ce281f86ca18625e5f59a2cec446e5730c5a4b89d3161da6b392d6e3f743cad4",
+          "eligible": 0,
+          "inserted": 14,
+          "plane": "c9390635a144b6befaad40434bce37fd917a3506826b2518f617cf5d87c85c54",
+          "rows": "2f5b9476f174bd6e6d29a37c0e45437f9be9938ba541524cd04b95c37c463b6e",
+          "scores": {
+            "flicker": 10.715921480360478,
+            "linear_rmse": 0.036111867514063783,
+            "lost_fraction": 0.24552706903004978,
+            "matched_hf_rmse": 7.634555608442875,
+            "pixels": 8957952,
+            "psnr": 27.144608373033773,
+            "severe_ppm": 10425.48564671925,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              16.07487,
+              672,
+              32
+            ]
+          },
+          "state": "b3015c923b78eabfd7d90137eef0b1a90bde0e17408ce97f1fa2a54adc96be80"
+        },
+        "empty": {
+          "cells": 1161216,
+          "display": "ce281f86ca18625e5f59a2cec446e5730c5a4b89d3161da6b392d6e3f743cad4",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "2f5b9476f174bd6e6d29a37c0e45437f9be9938ba541524cd04b95c37c463b6e",
+          "scores": {
+            "flicker": 10.715921480360478,
+            "linear_rmse": 0.036111867514063783,
+            "lost_fraction": 0.24552706903004978,
+            "matched_hf_rmse": 7.634555608442875,
+            "pixels": 8957952,
+            "psnr": 27.144608373033773,
+            "severe_ppm": 10425.48564671925,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              16.07487,
+              672,
+              32
+            ]
+          },
+          "state": "b3015c923b78eabfd7d90137eef0b1a90bde0e17408ce97f1fa2a54adc96be80"
+        },
+        "large": {
+          "cells": 1161216,
+          "display": "ec5730ec272ef62c31016a824221766b214403380bd8d197424e89119fb04a67",
+          "eligible": 510410,
+          "inserted": 14,
+          "plane": "2c6504c5b99c1c416eee1de64a5f8413abcd734f69201cdc6f6bc6381dab869f",
+          "rows": "4503c11e580059201c55edd797d587b7da02fe339f28b5a008cc1f4deb2cdf01",
+          "scores": {
+            "flicker": 9.699809781034983,
+            "linear_rmse": 0.034388850414013225,
+            "lost_fraction": 0.21253993769087368,
+            "matched_hf_rmse": 7.304904141291537,
+            "pixels": 8957952,
+            "psnr": 27.62698055171891,
+            "severe_ppm": 9490.003965192043,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              14.007161,
+              672,
+              32
+            ]
+          },
+          "state": "1b0484948e9e9d4a68bed98c8b8e522739e98a73af0e6a4d5cfd3a484b09cd88"
+        },
+        "moving": {
+          "cells": 1161216,
+          "display": "b9f69d1478b031fa031374f0287f84f8b954ec6a778067570104ed942181e363",
+          "eligible": 984604,
+          "inserted": 14,
+          "plane": "dc0a3f98a319f9a3f59c2e4337f7623720f6fef7ae64996fbb95caa13d5c5c54",
+          "rows": "d9338b780de01b21ec4b40aae749a52c7f6b51e3ea23eaf4460d358670107595",
+          "scores": {
+            "flicker": 9.366961726644565,
+            "linear_rmse": 0.03345621445668752,
+            "lost_fraction": 0.20435078989384303,
+            "matched_hf_rmse": 7.151274060583254,
+            "pixels": 8957952,
+            "psnr": 27.832142120111058,
+            "severe_ppm": 9131.88639546182,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              14.472331,
+              672,
+              32
+            ]
+          },
+          "state": "5ae9ff3f1e30cbf0cccb67f2a149e320ef09f021757c745751b048da968d9406"
+        },
+        "small": {
+          "cells": 1161216,
+          "display": "80e9d0f4ce0f155fd068db57dd2ec13105bee1baa8045f39e83f5919dc6d8293",
+          "eligible": 566149,
+          "inserted": 14,
+          "plane": "83a694715232732ec1be092ea33b85269844a07cfef41afa9d4f5e8bdf0ffc5c",
+          "rows": "cff3ba264a7de4231ddf5a1fb535e524b04143d5d62b7cf2b1d5c76880a13abd",
+          "scores": {
+            "flicker": 10.219522169012794,
+            "linear_rmse": 0.03496497441942268,
+            "lost_fraction": 0.23272350189585372,
+            "matched_hf_rmse": 7.424793308528519,
+            "pixels": 8957952,
+            "psnr": 27.42151453334593,
+            "severe_ppm": 9673.193158436214,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              16.028971,
+              672,
+              32
+            ]
+          },
+          "state": "c19a02e02d0bd9fd5cb5fb083c63cd9ee0c3ebe9fae3bbc0cc21996dc61daa5f"
+        },
+        "unchanged": {
+          "cells": 1161216,
+          "classes": {
+            "actor": {
+              "flicker": 7.93426794319294,
+              "linear_rmse": 0.0360734967699954,
+              "lost_fraction": 0.20639480655150544,
+              "matched_hf_rmse": 7.127904829682786,
+              "pixels": 970096,
+              "psnr": 28.714582515205432,
+              "severe_ppm": 7346.695584766869,
+              "tracked": 942628
+            },
+            "held": {
+              "flicker": 6.264663516767603,
+              "linear_rmse": 0.03039975573396305,
+              "lost_fraction": 0.2083041099733483,
+              "matched_hf_rmse": 4.273934062270635,
+              "pixels": 137248,
+              "psnr": 29.89357008630425,
+              "severe_ppm": 14222.4294707391,
+              "tracked": 135326
+            },
+            "opaque": {
+              "flicker": 9.815440156652187,
+              "linear_rmse": 0.033422422282393685,
+              "lost_fraction": 0.2285592158310423,
+              "matched_hf_rmse": 6.944606917126854,
+              "pixels": 5405003,
+              "psnr": 27.82015144014879,
+              "severe_ppm": 9835.147177531631,
+              "tracked": 4917492
+            },
+            "wire": {
+              "flicker": 13.417763689879633,
+              "linear_rmse": 0.04171082171864831,
+              "lost_fraction": 0.27318308347586945,
+              "matched_hf_rmse": 9.266893734217943,
+              "pixels": 2445605,
+              "psnr": 25.486137235946256,
+              "severe_ppm": 12738.36126439061,
+              "tracked": 2301124
+            }
+          },
+          "display": "ce281f86ca18625e5f59a2cec446e5730c5a4b89d3161da6b392d6e3f743cad4",
+          "eligible": 0,
+          "inserted": 0,
+          "plane": null,
+          "rows": "2f5b9476f174bd6e6d29a37c0e45437f9be9938ba541524cd04b95c37c463b6e",
+          "scores": {
+            "flicker": 10.715921480360478,
+            "linear_rmse": 0.036111867514063783,
+            "lost_fraction": 0.24552706903004978,
+            "matched_hf_rmse": 7.634555608442875,
+            "pixels": 8957952,
+            "psnr": 27.144608373033773,
+            "severe_ppm": 10425.48564671925,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              16.07487,
+              672,
+              32
+            ]
+          },
+          "state": "b3015c923b78eabfd7d90137eef0b1a90bde0e17408ce97f1fa2a54adc96be80"
+        },
+        "visible": {
+          "cells": 1161216,
+          "classes": {
+            "actor": {
+              "flicker": 6.569455135219878,
+              "linear_rmse": 0.03258038160874785,
+              "lost_fraction": 0.17389844420400702,
+              "matched_hf_rmse": 6.621855298174918,
+              "pixels": 970096,
+              "psnr": 29.578841403531854,
+              "severe_ppm": 5672.634460919332,
+              "tracked": 942628
+            },
+            "held": {
+              "flicker": 6.127579977832212,
+              "linear_rmse": 0.030236215540811892,
+              "lost_fraction": 0.21447608360218826,
+              "matched_hf_rmse": 4.257756171341207,
+              "pixels": 137248,
+              "psnr": 29.96850719844594,
+              "severe_ppm": 13464.67708090464,
+              "tracked": 135326
+            },
+            "opaque": {
+              "flicker": 8.60937683403704,
+              "linear_rmse": 0.031216116396984177,
+              "lost_fraction": 0.19263238679969302,
+              "matched_hf_rmse": 6.563662754929059,
+              "pixels": 5405003,
+              "psnr": 28.40277076843932,
+              "severe_ppm": 9037.922828164943,
+              "tracked": 4917492
+            },
+            "wire": {
+              "flicker": 10.911253675361221,
+              "linear_rmse": 0.03711447765905563,
+              "lost_fraction": 0.20765838280175739,
+              "matched_hf_rmse": 8.336936249702969,
+              "pixels": 2445605,
+              "psnr": 26.631305443970803,
+              "severe_ppm": 9127.393835063307,
+              "tracked": 2301124
+            }
+          },
+          "display": "be8a2750687a291e253ba6ae5d342e1c8de01adf8b6513bb9139e0a987aaddbe",
+          "eligible": 1076559,
+          "inserted": 14,
+          "plane": "f87e172471514eaa2545100950df1d7b042779bab9cfeab72d270a67237dd52d",
+          "rows": "570b06ff02bc1df599918fdcc8b198b8722cebfea864e77271ca4fd09d22f82a",
+          "scores": {
+            "flicker": 9.081281512729166,
+            "linear_rmse": 0.033060279131320584,
+            "lost_fraction": 0.1974382016783323,
+            "matched_hf_rmse": 7.069274732906041,
+            "pixels": 8957952,
+            "psnr": 27.960617679490632,
+            "severe_ppm": 8765.731274291267,
+            "tracked": 8296570,
+            "worst32": [
+              12,
+              14.037109,
+              672,
+              32
+            ]
+          },
+          "state": "83de4e84882a647a2fc34bb566b4b4311df0de79d284435c7915ac38a627e68f"
+        }
+      },
+      "changes": {
+        "large": {
+          "flicker": -1.0161116993254957,
+          "linear_rmse": -0.0017230171000505584,
+          "lost_fraction": -0.03298713133917611,
+          "matched_hf_rmse": -0.3296514671513382,
+          "psnr": 0.4823721786851358,
+          "severe_ppm": -935.4816815272061
+        },
+        "moving": {
+          "flicker": -1.3489597537159135,
+          "linear_rmse": -0.0026556530573762643,
+          "lost_fraction": -0.04117627913620675,
+          "matched_hf_rmse": -0.4832815478596215,
+          "psnr": 0.6875337470772855,
+          "severe_ppm": -1293.5992512574303
+        },
+        "small": {
+          "flicker": -0.4963993113476839,
+          "linear_rmse": -0.0011468930946411035,
+          "lost_fraction": -0.012803567134196059,
+          "matched_hf_rmse": -0.20976229991435602,
+          "psnr": 0.27690616031215853,
+          "severe_ppm": -752.2924882830357
+        },
+        "visible": {
+          "flicker": -1.634639967631312,
+          "linear_rmse": -0.003051588382743199,
+          "lost_fraction": -0.048088867351717496,
+          "matched_hf_rmse": -0.5652808755368346,
+          "psnr": 0.8160093064568592,
+          "severe_ppm": -1659.7543724279822
+        }
+      },
+      "provenance": "c6002cc1b6c3358e7a4d33746a3832bd61e6444cc50812bfaa9c1f3e9a19bab9",
+      "streams": {
+        "flow.bin": "0bab89777c2784925c634c1f5798f1d39b5f16b2892c32a2c3c93a891991ff19",
+        "id.bin": "e99c915ea800185c5e69b49ed687965e08e1ed04c3e49e536ea127dfd94397c9",
+        "in.rgba": "5a88a0d98da3c534af4e25393fd79c8c0114aae52db90e49612209ab2884af5f",
+        "instance.u32": "ac562da49f79ca8c5a9aee551bbe65ff55073bac40eac11506398f4b55e17097",
+        "ledger.txt": "e41813cce1bb57350ac8d8225be6ffc76a9121fc8145b55e30c91d2402405503",
+        "truth.rgb16f": "7d6ca41a96a7adeaa0b1430741c64708307f62733cb61eafbf1f7fe23a8abfd1",
+        "truth.rgba": "53749ff2d6fea6a866d75ab32a6f260ce518683ed48c164ce40991c5f6c075cc"
+      }
+    }
+  },
+  "schema": 1
+}

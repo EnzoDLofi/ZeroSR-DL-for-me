@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "worker_source": "309b9d3c",
+  "study_source": "10bd2fbd",
+  "timing_worker": "peer",
+  "workers": {
+    "trial": "bd1f55dcad91c1119a1ba51107183c5f7a469c97fa156b04d07ff89fc997eeb6",
+    "off": "b4ed4b3dd9df900c552bdcf8a39f5eb103e735f50a23afaea2f65435a82d85d9",
+    "peer": "44937ec6b9e92717bc37a4d7ef9ce2841121849c2eb020094093f7800893da95"
+  },
+  "public_receipt": "1a77698337398247f559e03b2c88eb732bc6ca864682db16ae5967aca3eef536",
+  "prior_receipt": "7fc481cc6cb066f2554e2094f4c8bf03e32615f653c8f47054ca11939ee85aa1",
+  "fixed_indexed_off": "ede27e3c646b2eddb54c344f61dcde790541964f6861f478861ce885ddef82ed",
+  "auxiliary": "a7575fc8e04f9f97a68f1085290d91588c01ce05dd813a73e00f745e683f22c8",
+  "context": {
+    "game_rgb_truth": false,
+    "stock_radeon": false,
+    "isolated_timing": false,
+    "unseen_game_takes": 0
+  },
+  "off_minimum_columns": [
+    "scene",
+    "arm",
+    "filter",
+    "alpha",
+    "gradient",
+    "change",
+    "over16_ppm",
+    "over32_ppm",
+    "phase4_rms",
+    "alternating_rms",
+    "range16",
+    "one_step_extra16",
+    "eight_steps_extra16"
+  ],
+  "off_minimum": [
+    [
+      "pilot",
+      "off",
+      "minimum",
+      0.3709583282470703,
+      2.5751385461605065,
+      2.0378515243739828,
+      12393.948900710542,
+      1131.116603996291,
+      1.075182625349964,
+      0.5941316152091835,
+      1652,
+      3,
+      15
+    ],
+    [
+      "turbine-pan",
+      "off",
+      "minimum",
+      0.1699542999267578,
+      4.845852250929982,
+      3.8466855161983147,
+      71710.61205294411,
+      28516.811341280994,
+      2.207243840121524,
+      1.1755072739195997,
+      21663,
+      38,
+      -11
+    ],
+    [
+      "turbine-walk",
+      "off",
+      "minimum",
+      0.1923885345458984,
+      4.4639855061331755,
+      3.6323337515373155,
+      65461.846588957815,
+      26224.427309649767,
+      2.2631876372183184,
+      1.3846187739209088,
+      20228,
+      32,
+      43
+    ],
+    [
+      "turbine-still",
+      "off",
+      "minimum",
+      0.1733188629150391,
+      5.484998069136337,
+      0.5236870634578376,
+      3246.231932253719,
+      854.7223873778548,
+      1.4470600830332867,
+      0.7768676403729112,
+      9246,
+      0,
+      0
+    ]
+  ],
+  "auxiliary_drift": {
+    "scene": "turbine-pan",
+    "arm": "peer",
+    "extra_repeat": "d5a87460550ed1e1543acd7bf6af330ac3a7fa9541de178067531474306658c1",
+    "archive": "0171484a195d8cf93e06744ada8097d17794aebcf38cce2db3d92c92da4df171",
+    "different_raw_pairs": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "timing_versus_baseline": {
+    "probe": {
+      "ratios": [
+        1.0305647840531562,
+        0.8423876592890678,
+        1.0059743954480798,
+        1.0254285714285714
+      ],
+      "median": 1.0157014834383256,
+      "range": [
+        0.8423876592890678,
+        1.0305647840531562
+      ],
+      "leave_one_out": [
+        1.0059743954480798,
+        1.0254285714285714,
+        1.0254285714285714,
+        1.0059743954480798
+      ],
+      "above_one": 3,
+      "common_endpoint_clock": [
+        [
+          0,
+          1545,
+          1.0305647840531562
+        ],
+        [
+          2,
+          1935,
+          1.0059743954480798
+        ],
+        [
+          3,
+          1935,
+          1.0254285714285714
+        ]
+      ]
+    },
+    "late": {
+      "ratios": [
+        1.11585225969259,
+        1.052169284003194,
+        1.1017642546663258,
+        1.1032851847117473
+      ],
+      "median": 1.1025247196890366,
+      "range": [
+        1.052169284003194,
+        1.11585225969259
+      ],
+      "leave_one_out": [
+        1.1017642546663258,
+        1.1032851847117473,
+        1.1032851847117473,
+        1.1017642546663258
+      ],
+      "above_one": 4,
+      "common_endpoint_clock": [
+        [
+          0,
+          1545,
+          1.11585225969259
+        ],
+        [
+          2,
+          1935,
+          1.1017642546663258
+        ],
+        [
+          3,
+          1935,
+          1.1032851847117473
+        ]
+      ]
+    }
+  },
+  "clock_clients": [
+    32,
+    0
+  ],
+  "files": {
+    "bounds.json": "40d33ca94b35187eab220ee4c38e385d0dce90f4adb215f95eee80fedc4e5b7f",
+    "rows.csv": "14cef91e39a124742477bebbe67e7de78bc57924f6d88fd6483a7dec9cf5bada",
+    "tail.csv": "be4793b5d17003aad2c3e6f9da27582804d733efa9aaa3aaf709ba930e25185f",
+    "world.csv": "74bb67efb50799838f772f2628028814c3fdcd1d2c91f31f8cac899eae4d620d",
+    "station-off.csv": "4708600474f395df5875ba29b95b80be186c0bab78f81af2154c3f758e3357c7",
+    "station-on.csv": "ff262589e286ddd43c59479a941550ef41b981554a37099d62d85a51eef41070",
+    "coverage.csv": "01f63648aab6302f210f2c2461f207d4eab8419444f9a0e5b51fc4c2703f0f1d"
+  }
+}

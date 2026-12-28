@@ -1,0 +1,63 @@
+{
+  "controls": {
+    "bd93d7d586cca2747a9e094d156fa9b0956215faa220fa40cb0f0fbb6b72ac03": {
+      "captures": {
+        "forest-turn": {
+          "zero-center": "b4cadd22122ed7d1eef4f272b123d34ffc78f43b713cf4f5e2d88946d3480959",
+          "zero-current": "038ffc7af1a1b2890f0da7ad5a4b42574a2d3cbfbcb91aca8489664e5d84f7fc"
+        },
+        "forest-walk": {
+          "zero-center": "1ca234dc62571c74cb6a1b33715c04f2104fc0dac7ebd7b9b0ff5f86a7b5aaf3",
+          "zero-current": "6f982e20aea9284a291616f23ca98f49d186e770e9a51aed36ff44cb97b84bb6"
+        },
+        "mix-strafe": {
+          "zero-center": "20109634a808ae62a8ff7d66ade96b8a9f7398c7f0b81a941d7dd443f682a593",
+          "zero-current": "84f348b23b926b960f29cf5e8953742037d8f3368e94b5bd0d378151b5df750a"
+        },
+        "scrub-stopgo": {
+          "zero-center": "f88f9ba95102b4a690391877dbad6fbc4bd8d122c239614da61060f19054bbbd",
+          "zero-current": "96cd10dffb987ac1b37253d61e63a7888f86ad6087ebcb8711608de2afdfa207"
+        },
+        "town-cut": {
+          "zero-center": "fdaf6f89764567864088b012b2b517095b48891f83f75b08c372808aaba2f8d8",
+          "zero-current": "0bb819c63e5aba0dfd747e7d425952b6e2060bf887c6d09f7674ceb42eb7e826"
+        },
+        "town-pan": {
+          "zero-center": "287de56459aa3f093cffee2d5adab62a7bab83939cef76dbcdbc737f14950fee",
+          "zero-current": "e9692ad2544f874491c988faf30d5b5dc8ff9a13a48fe2ca95177e74370fbdd5"
+        }
+      },
+      "worker": "ffbf74b268c2e76779313e1ca369531639dedf0b1426828b0abeb055ec0a5f7e"
+    },
+    "e82ad66455bfaf18374135a4f8f1b8f40e0e8ced272cdd4a71ea984449322aad": {
+      "captures": {
+        "forest-turn": {
+          "zero-center": "b4cadd22122ed7d1eef4f272b123d34ffc78f43b713cf4f5e2d88946d3480959",
+          "zero-current": "038ffc7af1a1b2890f0da7ad5a4b42574a2d3cbfbcb91aca8489664e5d84f7fc"
+        },
+        "forest-walk": {
+          "zero-center": "1ca234dc62571c74cb6a1b33715c04f2104fc0dac7ebd7b9b0ff5f86a7b5aaf3",
+          "zero-current": "6f982e20aea9284a291616f23ca98f49d186e770e9a51aed36ff44cb97b84bb6"
+        },
+        "mix-strafe": {
+          "zero-center": "20109634a808ae62a8ff7d66ade96b8a9f7398c7f0b81a941d7dd443f682a593",
+          "zero-current": "84f348b23b926b960f29cf5e8953742037d8f3368e94b5bd0d378151b5df750a"
+        },
+        "scrub-stopgo": {
+          "zero-center": "f88f9ba95102b4a690391877dbad6fbc4bd8d122c239614da61060f19054bbbd",
+          "zero-current": "96cd10dffb987ac1b37253d61e63a7888f86ad6087ebcb8711608de2afdfa207"
+        },
+        "town-cut": {
+          "zero-center": "fdaf6f89764567864088b012b2b517095b48891f83f75b08c372808aaba2f8d8",
+          "zero-current": "0bb819c63e5aba0dfd747e7d425952b6e2060bf887c6d09f7674ceb42eb7e826"
+        },
+        "town-pan": {
+          "zero-center": "287de56459aa3f093cffee2d5adab62a7bab83939cef76dbcdbc737f14950fee",
+          "zero-current": "e9692ad2544f874491c988faf30d5b5dc8ff9a13a48fe2ca95177e74370fbdd5"
+        }
+      },
+      "worker": "675757c8b741d6d8b54ec1c1aaa863ef06bdb01f32aa2eb591e959a23709cfd6"
+    }
+  },
+  "world": "64f162cc3f9c4e7538791cb17c9f0b4b131cef00c8428828f52133a44d0ce0cc"
+}

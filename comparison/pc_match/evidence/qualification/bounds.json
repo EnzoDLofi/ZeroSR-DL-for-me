@@ -1,0 +1,63 @@
+{
+  "receipt": "1a77698337398247f559e03b2c88eb732bc6ca864682db16ae5967aca3eef536",
+  "worker": "bd1f55dcad91c1119a1ba51107183c5f7a469c97fa156b04d07ff89fc997eeb6",
+  "clock": null,
+  "motion": {
+    "suite": "6085e3e46dce5ad1792d443d61fefbaec1bbab25ad2b7bade48febd10d494b14",
+    "rows": "14cef91e39a124742477bebbe67e7de78bc57924f6d88fd6483a7dec9cf5bada",
+    "profiles": "873d2aaa61a6e4d4e7d3e84d8825aaa1d7e7686fb0215e1d15cc155980c2f764",
+    "footprints": "583cce951cb17431e5816580f1d67e11ba9ed1fd75bbce0ae31670880acfc889",
+    "edges": "2fc3b619af20045c8f4a78469d3e59f4500eb763aba41c72568d0ba5f3dc161b",
+    "tail": "be4793b5d17003aad2c3e6f9da27582804d733efa9aaa3aaf709ba930e25185f",
+    "overlap": {
+      "pilot": "c17ae7cd35a4a10c67f7fef27f55c8867c9349ba71a674ea3729bf78b215f3e9",
+      "turbine-pan": "68c05116d42442c0c4485b060f1b47bbd4b947a564ab8746f3ba21a6c856ebf0",
+      "turbine-still": "4733e5e4232e32c8c608d0658b8e2fc41961b677bb37ec88e3b4f811d2582c60",
+      "turbine-walk": "3271af8e1a5872d317106ade86e45570e74ff4f3c4dbfb4074bf5b6c93ab1288"
+    },
+    "flow": {
+      "pilot": {
+        "state": "4f1deaa421294d9c4370eda647d5b49bdfb0679a7ff2e4917d9c70e241c9c6b6",
+        "source": "6ab394aca4f7763ecc30e3c533a4c9dbbbac0542c5973df69270f8641766338f",
+        "moving_edge_count": 1181108,
+        "median": 0.16993309948559537,
+        "p90": 0.612916469510811,
+        "over_1": 58719
+      },
+      "turbine-pan": {
+        "state": "81f6bbc9749d5008d1b097a93537a6240371129916c106881ae158737a48248d",
+        "source": "6ab394aca4f7763ecc30e3c533a4c9dbbbac0542c5973df69270f8641766338f",
+        "moving_edge_count": 1564929,
+        "median": 0.7271244070717288,
+        "p90": 4.744677322076287,
+        "over_1": 644865
+      },
+      "turbine-still": {
+        "state": "9cfe4088e7aaf6b4cd41df1d19062d751366069b4ba032b27444ae6e26de8d1e",
+        "source": "6ab394aca4f7763ecc30e3c533a4c9dbbbac0542c5973df69270f8641766338f",
+        "moving_edge_count": 0,
+        "median": null,
+        "p90": null,
+        "over_1": 0
+      },
+      "turbine-walk": {
+        "state": "8912d85fe57455c79693d4dd16fb918dc00b5420d52031dfe03870c4385d1e70",
+        "source": "6ab394aca4f7763ecc30e3c533a4c9dbbbac0542c5973df69270f8641766338f",
+        "moving_edge_count": 1453389,
+        "median": 1.3539115469818481,
+        "p90": 9.65101660314715,
+        "over_1": 840140
+      }
+    }
+  },
+  "classes": "38f72ba12acc64c6ae3fed3b333fbdd0f69e0c815c2d22c90f30bb5035d93fbf",
+  "world_reports": {
+    "forest-walk": "4d0d5b835b2729c9fddb1c670c0e507b1d83e1d09ee04633899338aefe1b2d1d",
+    "town-pan": "5d4dd6bd83382a568761829f5232ba894d4cd8c9858c8097667979d30d481746",
+    "forest-turn": "b9fd4ed9354202c52667278bd649d3aefc937f2b1110acf655f20035b92c38a1",
+    "mix-strafe": "c9dbe21c63ddaf9c22681e032bdf4e2914999799d293fdf494fab51bf782a3cd",
+    "scrub-stopgo": "777dd93962aeb1d27a102a744f530bca176b3368512c01aa0b9cf3a6a82ecf1c",
+    "town-cut": "94ded1c001ef6e1a8aea6f063977ccf73885e7c1d9ec3077c077f504376509ec"
+  },
+  "world": "74bb67efb50799838f772f2628028814c3fdcd1d2c91f31f8cac899eae4d620d"
+}

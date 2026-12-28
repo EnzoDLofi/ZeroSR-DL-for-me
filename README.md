@@ -9,8 +9,18 @@ ZeroSR turns a small, aliased game picture into a large, steady one. For every r
 
 ## Where each part lives
 
-ZeroSR is spread over two repositories. **This one holds the networks**, how they were trained, and an offline laboratory. **What runs on
-a device is in the Neuron+ repository**, because the two are built into DroidDeck together.
+This repository holds the reference networks, their training code and the desktop
+laboratory. The Android runtime lives in Neuron+, where both projects build into
+DroidDeck together. The [continuous GPU and NPU models](https://github.com/daniel-h-0/zerofg-neuron-plus/tree/main/integration/droiddeck-dev/zerosr/spatial)
+and [their training and export tools](https://github.com/daniel-h-0/zerofg-neuron-plus/blob/main/integration/droiddeck-dev/zerosr/spatial/TRAINING.md)
+live alongside the runtime headers they generate.
+
+For development builds, see [comparisons across render sizes](https://github.com/daniel-h-0/zerofg-neuron-plus/blob/main/integration/droiddeck-dev/zerosr/measurements/RATIOS.md)
+and [the grid and grain investigation](https://github.com/daniel-h-0/zerofg-neuron-plus/blob/main/integration/droiddeck-dev/zerosr/measurements/SURFACES.md).
+For desktop tests, start with [matched PC replay](comparison/pc_match/README.md)
+and the [surface motion results](comparison/pc_match/SURFACE_MOTION.md).
+Keep a full Neuron+ checkout for rebuilding the historical controls. The Zero 13
+downloads above are unchanged.
 
 | Stage | What it does | Source |
 |---|---|---|
